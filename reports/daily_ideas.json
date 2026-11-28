@@ -1,398 +1,396 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "ideas": [
     {
-      "title": "Crash Trucks for Gold 🚚",
-      "scope": "large",
-      "genre": "Simulation · Physics",
-      "mechanics": [
-        "Break / mine / dig",
-        "Race / drive"
-      ],
-      "theme": "Vehicles",
-      "hook": "Drive a heavy truck full speed into walls of rock and ore. The harder you crash, the more ore breaks loose and falls into your truck bed.",
-      "core_loop": [
-        "Pick a truck and a mine tunnel",
-        "Build up speed down the ramp",
-        "Smash into ore walls and keep the truck alive",
-        "Haul the loose ore back before the truck falls apart",
-        "Sell ore and upgrade the bumper, engine and frame"
-      ],
-      "twist": "Your truck takes real crash damage. Every hit breaks more ore, but if you lose a wheel you have to limp home with whatever stayed in the bed.",
-      "monetization": [
-        "2x ore multiplier pass",
-        "VIP garage with a bonus truck slot",
-        "Armour plating bundles (developer product)",
-        "Truck paint and smoke-trail skins"
-      ],
-      "retention": [
-        "Deeper tunnels with rarer ore unlocked by depth",
-        "Weekly mine event with a limited ore",
-        "Codes for repair kits on updates",
-        "Server leaderboard for the biggest single crash"
-      ],
-      "why_now": "Break / mine / dig + Race / drive is a top pair (9 new games, 136,366 new-game CCU). Break / mine / dig is at 1.71 (up 0.23 this week), Physics Sim is the top subgenre at 2.65, and realistic art is at 1.96. Crash Engine (42,364 CCU) and BloxNG [CRASH PHYSICS] 💥 (29,750) show crash physics pulls players.",
-      "inspired_by": [
-        "Crash Engine",
-        "BloxNG [CRASH PHYSICS] 💥"
-      ],
-      "differentiator": "Crashing is how you mine, not just a show, so how you hit the wall decides what you earn.",
-      "art_style": "realistic",
-      "map_style": "linear_course"
-    },
-    {
-      "title": "Tunnel for Flags 🚩",
-      "scope": "large",
-      "genre": "PvP · Team",
-      "mechanics": [
-        "Break / mine / dig",
-        "Fight / battle"
-      ],
-      "theme": "Military / war",
-      "hook": "Two armies dig tunnels under a blocky battlefield to reach the enemy flag from below, while defenders dig counter-tunnels to cut them off.",
-      "core_loop": [
-        "Join a team and grab a shovel or drill",
-        "Dig toward the enemy base under the surface",
-        "Fight enemy diggers when your tunnels meet",
-        "Pop up under their flag and run it home",
-        "Spend war points on better drills and gear"
-      ],
-      "twist": "The ground is shared. Every tunnel you dig is also a path the enemy can use, and tunnels can collapse onto whoever is inside.",
-      "monetization": [
-        "VIP pass with a faster drill",
-        "2x war points multiplier",
-        "Drill and shovel skins",
-        "Extra loadout slot (storage)"
-      ],
-      "retention": [
-        "Ranked weekly ladder",
-        "New map layout every week",
-        "Limited event drills",
-        "Daily first-win bonus"
-      ],
-      "why_now": "Break / mine / dig + Fight / battle is a top pair (9 new games, 154,102 CCU). Military / war is at 1.69 with Voxel Wars (29,969 CCU), Break / mine / dig is at 1.71, and Voxel / blocky is the fastest rising art style at 2.34.",
-      "inspired_by": [
-        "Voxel Wars"
-      ],
-      "differentiator": "The fight happens underground, so map control is about where you dig, not where you stand.",
-      "art_style": "voxel_blocky",
-      "map_style": "arena"
-    },
-    {
-      "title": "Grow Aliens for Cash 👽",
-      "scope": "medium",
-      "genre": "Simulation · Grow",
-      "mechanics": [
-        "Grow / farm",
-        "Collect / index"
-      ],
-      "theme": "Space",
-      "hook": "Plant alien seeds in craters on your own moon plot. They hatch into little aliens that make cash, and the low gravity means a careless harvest floats away.",
-      "core_loop": [
-        "Plant alien seeds in craters",
-        "Water them with space goo until they hatch",
-        "Collect cash from grown aliens",
-        "Sell or keep them to fill the alien index",
-        "Buy rarer seeds and bigger craters"
-      ],
-      "twist": "Meteor showers hit random plots. A hit can mutate an alien into a rare glowing form or knock it into space.",
-      "monetization": [
-        "2x cash multiplier",
-        "Luck pass for rare mutations",
-        "VIP crater with extra space",
-        "Storage pass for more alien slots"
-      ],
-      "retention": [
-        "Alien index with rewards per page",
-        "Hourly meteor shower",
-        "Offline growth",
-        "Codes on updates"
-      ],
-      "why_now": "Space is at 2.37 and Grow / farm is at 1.82 with Throw a Seed (44,598 CCU) and [🐜] Ant Evolution (19,077). Collect / index + Grow / farm is a pair (6 new games, 51,141 CCU) and Money / rich is at 1.89.",
-      "inspired_by": [
-        "Throw a Seed",
-        "[🐜] Ant Evolution"
-      ],
-      "differentiator": "Space weather is both the risk and the luck source, so you decide when to protect your plot and when to gamble.",
-      "art_style": "simulator_bright",
-      "map_style": "plot_base"
-    },
-    {
-      "title": "Fish a Flooded Town 🌊",
-      "scope": "medium",
-      "genre": "Simulation · Fishing",
-      "mechanics": [
-        "Fishing",
-        "Collect / index"
-      ],
-      "theme": "Disaster / weather",
-      "hook": "A town has flooded. Paddle a boat through the streets and cast into windows, shops and car parks to reel up cars, safes, pets and furniture.",
-      "core_loop": [
-        "Paddle to a street in the flood",
-        "Cast into buildings and reel up items",
-        "Bring catches back to your rooftop base",
-        "Sell them or keep them for the flood index",
-        "Upgrade your rod, boat and line strength"
-      ],
-      "twist": "The water level changes every few minutes. Low water opens ground-floor shops, high water opens rooftops and the rarest catches.",
-      "monetization": [
-        "2x sell multiplier",
-        "Luck pass for rare catches",
-        "Auto-reel pass",
-        "Bigger boat storage pass"
-      ],
-      "retention": [
-        "Flood index with rewards per street",
-        "Limited storm event with a new catch set",
-        "Mutated catches (muddy, golden)",
-        "Codes on updates"
-      ],
-      "why_now": "Disaster / weather is the top theme at 2.41 with Stop The Tsunami! (16,555 CCU). Fishing is at 1.46 and up 0.54 this week with [🐟] Fish For Sea Animals (37,698) and Cast For Fish! (21,095). Collect / index + Fishing is a pair with 16 new games and 128,080 CCU.",
-      "inspired_by": [
-        "Stop The Tsunami!",
-        "[🐟] Fish For Sea Animals",
-        "Cast For Fish!"
-      ],
-      "differentiator": "You fish a whole town instead of open water, so every building is a different loot pool.",
-      "art_style": "stylized",
-      "map_style": "open_world"
-    },
-    {
-      "title": "Grow Ghosts at Night 👻",
-      "scope": "medium",
-      "genre": "Survival · Grow",
-      "mechanics": [
-        "Grow / farm",
-        "Fight / battle"
-      ],
-      "theme": "Horror",
-      "hook": "Your graveyard plot only grows ghost crops after dark, but the night also brings monsters that try to eat your harvest.",
-      "core_loop": [
-        "Plant ghost seeds at dusk",
-        "Defend the plot with a lantern and tools at night",
-        "Harvest ghost crops at sunrise",
-        "Sell them and buy stronger seeds and defenses",
-        "Push into longer, scarier nights"
-      ],
-      "twist": "The rarest ghosts only grow in the dark corners where monsters spawn, so greed means danger.",
-      "monetization": [
-        "2x harvest multiplier",
-        "Luck pass for rare ghosts",
-        "VIP plot with an extra row",
-        "Lantern and tool skins"
-      ],
-      "retention": [
-        "Nightly boss monster",
-        "Ghost index",
-        "Night streak rewards",
-        "Limited event seeds"
-      ],
-      "why_now": "Horror is up 0.54 this week to 1.28 with Suzy Says! [HORROR] (18,648 CCU) and [🏴‍☠️] Throw a Friend for Monsters (20,424). Grow / farm is at 1.82, and the night-survive format is working for Stay the Night (19,828).",
-      "inspired_by": [
-        "Stay the Night",
-        "Suzy Says! [HORROR]",
-        "Throw a Seed"
-      ],
-      "differentiator": "Farming and survival share one clock: day is safe but nothing grows, night pays but bites.",
-      "art_style": "dark_gritty",
-      "map_style": "plot_base"
-    },
-    {
-      "title": "+1 Kaiju Size 🦖",
+      "title": "Swat Plushies for Prizes 🧸",
       "scope": "small",
-      "genre": "Simulation · +1",
-      "mechanics": [
-        "+1 stat per action",
-        "Break / mine / dig"
-      ],
-      "theme": "Giant / huge",
-      "hook": "You are a tiny kaiju that gets +1 size every second. Stomp through blocky cities and break bigger buildings as you grow.",
-      "core_loop": [
-        "Grow +1 size every second",
-        "Stomp buildings for cash",
-        "Buy size boosters",
-        "Unlock bigger city zones",
-        "Rebirth for a permanent size multiplier"
-      ],
-      "twist": "Each zone has a size gate: too small and you cannot break the towers, too big and you crush the bonus coins too.",
-      "monetization": [
-        "2x size speed pass",
-        "Auto-stomp pass",
-        "VIP pass",
-        "Pet storage pass for baby kaiju"
-      ],
-      "retention": [
-        "Rebirths",
-        "Baby kaiju pets",
-        "Biggest kaiju leaderboard",
-        "Limited city events"
-      ],
-      "why_now": "+1 ___ is a rising title formula at 1.46 with [🧬] +1 Venom Evolution (12,392 CCU). Giant / huge is at 1.70 with Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE] (14,185), and Break / mine / dig is at 1.71.",
-      "inspired_by": [
-        "[🧬] +1 Venom Evolution",
-        "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]"
-      ],
-      "differentiator": "Growth is felt through destruction, so the +1 number turns into bigger buildings falling.",
-      "art_style": "voxel_blocky",
-      "map_style": "zone_progression"
-    },
-    {
-      "title": "Fish Up Outfits 👗",
-      "scope": "small",
-      "genre": "Simulation · Fishing",
-      "mechanics": [
-        "Fishing",
-        "Collect / index"
-      ],
-      "theme": "Fashion / beauty",
-      "hook": "Cast into a sparkly lake and reel up clothes instead of fish. Wear your rarest catches and show them off on the dock.",
-      "core_loop": [
-        "Cast and reel up clothing pieces",
-        "Wear them right away",
-        "Sell duplicates for coins",
-        "Fill the outfit index by set",
-        "Unlock new lakes with rarer sets"
-      ],
-      "twist": "Pieces come in matching sets. Wearing a full set gives a luck bonus for the next set.",
-      "monetization": [
-        "Luck pass",
-        "2x coins pass",
-        "Auto-reel pass",
-        "Wardrobe storage pass"
-      ],
-      "retention": [
-        "Outfit index with set rewards",
-        "Weekly limited set",
-        "Mutated pieces (glitter, gold)",
-        "Codes on updates"
-      ],
-      "why_now": "Fishing + Fashion / beauty is an open gap (score 2.75). Fishing is up 0.54 this week to 1.46 with Fish for Secret Animals! (24,445 CCU) and [EVENT] River Hunter (23,652), and Collect / index is up 0.28 to 1.24.",
-      "inspired_by": [
-        "Fish for Secret Animals!",
-        "[EVENT] River Hunter"
-      ],
-      "differentiator": "Every catch is something you wear, so the index is also your avatar.",
-      "art_style": "stylized",
-      "map_style": "zone_progression"
-    },
-    {
-      "title": "Bat Stars for Pets ⭐",
-      "scope": "small",
-      "genre": "Simulation · Launch",
+      "genre": "Simulation · Incremental",
       "mechanics": [
         "Hit / swing / launch",
         "Collect / index"
       ],
-      "theme": "Space",
-      "hook": "Falling stars drop from the sky. Hit them with your bat and the farther they fly, the rarer the star pet that lands.",
+      "theme": "Toys / plush",
+      "hook": "Grab a giant foam bat and swat stuffed toys down a bright course. Every plush that lands in a prize bin goes into your toy index.",
       "core_loop": [
-        "Wait for a falling star",
-        "Time your swing to bat it",
-        "Collect the star pet where it lands",
-        "Equip pets for swing power",
-        "Unlock new sky zones"
+        "Pick a plush from the claw pile",
+        "Time your swing on the power bar",
+        "Watch it fly down the stepped lanes",
+        "Land it in a rarer bin further out",
+        "Spend tickets on a bigger bat and luckier pile"
       ],
-      "twist": "Each zone's sky has planets in the way. Bounce a star off a planet for a mutation bonus.",
+      "twist": "Plushies bounce off each other. Swat one into a pile already on the course and they chain-bounce further, so a smart setup beats raw power.",
       "monetization": [
-        "2x swing power multiplier",
-        "Luck pass",
-        "VIP pass",
-        "Star shower (developer product)"
+        "2x ticket multiplier pass",
+        "Lucky claw pass (better plush odds)",
+        "VIP lane with a bonus prize bin",
+        "Golden bat skins"
       ],
       "retention": [
-        "Star pet index",
-        "Hourly meteor shower",
-        "Mutations",
-        "Codes"
+        "New prize zones further down the course",
+        "Daily limited plush in the claw",
+        "Index rewards for completing a plush set",
+        "Luck boost event on weekends"
       ],
-      "why_now": "Hit / swing / launch is the top rising mechanic at 1.99 (up 0.44) with Throw a Seed (44,598 CCU) and Hyper Realistic Ragdoll (110,080). Space is at 2.37, and Collect / index + Hit / swing / launch is a pair with 129,948 CCU.",
+      "why_now": "Hit / swing / launch is the top rising mechanic at 2.05 (up 0.30 this week), and Collect / index + Hit / swing / launch is a top pair (8 new games, 267,041 new-game CCU). Hit + Toys / plush is an open gap (score 2.62). Throw a Seed (86,467 CCU) and [🏹] Shoot Arrows For Animals! (84,265) prove launch-for-a-rare-prize sells.",
       "inspired_by": [
         "Throw a Seed",
         "[🏹] Shoot Arrows For Animals!"
       ],
-      "differentiator": "You hit a moving target from the sky instead of throwing from a stand, so timing matters as much as power.",
+      "differentiator": "Plush chain-bounces turn every launch into a little physics puzzle, not just a power meter.",
+      "art_style": "simulator_bright",
+      "map_style": "linear_course"
+    },
+    {
+      "title": "Grow Cactus for Cover 🌵",
+      "scope": "medium",
+      "genre": "Simulation · Farming",
+      "mechanics": [
+        "Grow / farm",
+        "Survive"
+      ],
+      "theme": "Disaster / weather",
+      "hook": "Sandstorms hit your desert plot every few minutes. Grow cactus walls fast enough to shield your crops, then harvest what survived.",
+      "core_loop": [
+        "Plant cactus and crops on your plot",
+        "Water and grow before the storm warning",
+        "Shape cactus into walls that block the wind",
+        "Ride out the sandstorm",
+        "Harvest what survived and sell for upgrades"
+      ],
+      "twist": "Storms drop rare seeds that only land behind a fully sheltered wall, so a good wall pays twice.",
+      "monetization": [
+        "2x harvest multiplier pass",
+        "Extra storage silo",
+        "Storm luck pass (rarer seed drops)",
+        "Watering can and sprinkler skins"
+      ],
+      "retention": [
+        "Bigger storms unlock rarer seeds",
+        "Weekly storm type (dust, hail, heat)",
+        "Offline growth between sessions",
+        "Server leaderboard for longest storm streak"
+      ],
+      "why_now": "Grow / farm + Disaster / weather is the biggest open gap in the data (score 6.01). Grow / farm is at 1.88 and Disaster / weather at 2.37. Stop The Tsunami! (20,231 CCU) shows defend-from-disaster works, and [⚖️] Grow a Garden 🌶️ is a top-25 game.",
+      "inspired_by": [
+        "Stop The Tsunami!",
+        "[⚖️] Grow a Garden 🌶️"
+      ],
+      "differentiator": "Your farm is also your storm defence, so how you plant decides what you keep.",
+      "art_style": "voxel_blocky",
+      "map_style": "plot_base"
+    },
+    {
+      "title": "Paint Doors to Escape 🚪",
+      "scope": "medium",
+      "genre": "Horror · Escape",
+      "mechanics": [
+        "Paint / create",
+        "Escape / run"
+      ],
+      "theme": "Horror",
+      "hook": "You are locked in a dark building with something hunting you. Paint a door on any wall. Some open, some don't, and you only find out when you try.",
+      "core_loop": [
+        "Explore a dark floor and find paint cans",
+        "Paint a door on a wall",
+        "Open it before the monster reaches you",
+        "Collect the key on each floor",
+        "Escape to the roof and spend cans on better brushes"
+      ],
+      "twist": "Doors you paint stay for the whole server, so other players can use your door or get trapped behind a fake one.",
+      "monetization": [
+        "Glow paint pass (doors show if they're real)",
+        "Extra paint can capacity",
+        "VIP brush pack",
+        "Revive developer product"
+      ],
+      "retention": [
+        "New buildings each update",
+        "Nightly floor with a rare monster",
+        "Codes for free paint cans",
+        "Badge for escaping without a fake door"
+      ],
+      "why_now": "Paint / create + Horror is a strong open gap (score 4.71). Paint / create is at 1.59 and interiors are the top rising map style at 1.61. untitled monkey game (38,798 CCU) and Stay the Night (34,372) show indoor horror is pulling new players.",
+      "inspired_by": [
+        "untitled monkey game",
+        "Stay the Night"
+      ],
+      "differentiator": "Drawing your own exits replaces the usual hide-and-run horror loop.",
+      "art_style": "stylized",
+      "map_style": "interior"
+    },
+    {
+      "title": "Catapult Bikes for Cash 🏍️",
+      "scope": "medium",
+      "genre": "Simulation · Physics",
+      "mechanics": [
+        "Hit / swing / launch",
+        "Race / drive"
+      ],
+      "theme": "Vehicles",
+      "hook": "Strap your dirt bike into a giant catapult and send it down a canyon. Land tricks and distance to earn cash, then crash in style.",
+      "core_loop": [
+        "Pick a bike and catapult tier",
+        "Set angle and power",
+        "Steer and flip in the air",
+        "Land on ramps for bonus distance",
+        "Sell crash scrap and upgrade bike and catapult"
+      ],
+      "twist": "Bikes break apart on bad landings. Loose parts keep rolling and still count for distance, so a perfect crash can beat a clean landing.",
+      "monetization": [
+        "2x cash multiplier pass",
+        "VIP canyon with longer ramps",
+        "Bike frame and trail skins",
+        "Instant repair developer product"
+      ],
+      "retention": [
+        "Longer canyons unlocked by distance",
+        "Daily trick challenge",
+        "Server leaderboard for longest launch",
+        "Weekend luck event on rare bikes"
+      ],
+      "why_now": "Hit / swing / launch + Race / drive is the top pair in the data (12 new games, 278,831 new-game CCU). Physics Sim is the top subgenre at 2.67 and realistic art is rising at 1.41. Illegal Bikes (29,691 CCU) and Crash Engine (54,849) show bikes and crash physics both draw players.",
+      "inspired_by": [
+        "Illegal Bikes",
+        "Crash Engine"
+      ],
+      "differentiator": "A launch game where the vehicle physics, not a power bar, decides how far you go.",
+      "art_style": "realistic",
+      "map_style": "linear_course"
+    },
+    {
+      "title": "Crack Comets for Crystals ☄️",
+      "scope": "small",
+      "genre": "Simulation · Incremental",
+      "mechanics": [
+        "Break / mine / dig",
+        "Hit / swing / launch"
+      ],
+      "theme": "Space",
+      "hook": "Comets fly past your space platform. Swing a giant hammer to crack them open before they're gone and grab the crystals inside.",
+      "core_loop": [
+        "Wait for a comet wave",
+        "Swing to crack comets as they pass",
+        "Grab the crystals that spill out",
+        "Sell crystals at the station",
+        "Upgrade hammer reach and platform size"
+      ],
+      "twist": "Cracked comet shards keep flying and can hit other comets, so one big hit can start a chain of breaks.",
+      "monetization": [
+        "2x crystal multiplier pass",
+        "Luck pass for rare comets",
+        "Auto-swing pass",
+        "Hammer skins"
+      ],
+      "retention": [
+        "New orbits with rarer comets",
+        "Meteor shower event every hour",
+        "Crystal index with set rewards",
+        "Daily login hammer chest"
+      ],
+      "why_now": "Space is the top rising theme at 2.42 and Break / mine / dig + Hit / swing / launch is a top pair (11 new games, 229,181 new-game CCU). Break / mine / dig is at 1.69. Hyper Realistic Ragdoll (165,496 CCU) leads both space and hit, and [🛸] Sweep The Moon 🌕 shows space clean-up loops work.",
+      "inspired_by": [
+        "Hyper Realistic Ragdoll",
+        "[🛸] Sweep The Moon 🌕"
+      ],
+      "differentiator": "Moving targets and chain breaks make mining feel like a hitting game.",
       "art_style": "simulator_bright",
       "map_style": "zone_progression"
     },
     {
-      "title": "Shoot Shadows to Survive 🔦",
-      "scope": "medium",
-      "genre": "Survival · Horror",
+      "title": "Build a War Fort 🪖",
+      "scope": "large",
+      "genre": "Shooter · Building",
       "mechanics": [
         "Shooter",
-        "Fight / battle"
-      ],
-      "theme": "Horror",
-      "hook": "Shadow monsters hunt you through a dark building. Your only weapon is a light gun, and it runs out of battery.",
-      "core_loop": [
-        "Enter the building with a crew",
-        "Shoot shadows with light beams",
-        "Find batteries and fuses",
-        "Turn the lights back on room by room",
-        "Escape and spend coins on better guns"
-      ],
-      "twist": "Lit rooms are safe but drain shared power, so the team has to choose which rooms to keep lit.",
-      "monetization": [
-        "VIP pass",
-        "2x coins multiplier",
-        "Light gun skins",
-        "Extra battery slot"
-      ],
-      "retention": [
-        "New floor every update",
-        "Daily challenges",
-        "Limited event monsters",
-        "Crew leaderboards"
-      ],
-      "why_now": "Horror is up 0.54 this week to 1.28, Interiors / corridors is the top rising map style at 1.77, and Shooter is at 1.38. Fight / battle + Survive is a pair (10 new games, 63,953 CCU), with Stay the Night (19,828) and NIGHT WITH OPAH (27,936) showing night-horror pull.",
-      "inspired_by": [
-        "Stay the Night",
-        "NIGHT WITH OPAH"
-      ],
-      "differentiator": "Light is ammo, safety and the score at once, so every shot costs something.",
-      "art_style": "dark_gritty",
-      "map_style": "interior"
-    },
-    {
-      "title": "Build a Battle Blimp 🎈",
-      "scope": "large",
-      "genre": "PvP · Sandbox",
-      "mechanics": [
-        "Paint / create",
         "Fight / battle",
-        "Shooter"
+        "Paint / create"
       ],
       "theme": "Military / war",
-      "hook": "Build your own blimp from balloons, armor and cannons, then fly it into sky battles against other players' builds.",
+      "hook": "Two teams get five minutes to build a fort out of sandbags, walls and towers. Then the walls come down and it's a shootout.",
       "core_loop": [
-        "Build a blimp from unlocked parts",
-        "Fly into a sky arena",
-        "Shoot down rival blimps",
-        "Earn parts and coins",
-        "Build bigger blimps"
+        "Join a team in the arena",
+        "Build your fort with limited blocks",
+        "Place turrets and lookout spots",
+        "Fight to break the enemy flag",
+        "Earn medals for new blocks and guns"
       ],
-      "twist": "Every balloon you lose drops your blimp lower, so damage changes how you fly.",
+      "twist": "Every block can be shot apart, so a fort that looks strong can fall in seconds if the other team finds the weak spot.",
       "monetization": [
-        "VIP with extra build space",
-        "2x coins multiplier",
-        "Part bundles",
-        "Blimp paint skins"
+        "VIP pass with extra build blocks",
+        "Gun skin crates",
+        "2x medal pass",
+        "Private server for clan wars"
       ],
       "retention": [
-        "Ranked weekly ladder",
-        "Save and share designs",
-        "Boss sky fortress raids",
-        "Limited part events"
+        "New arena maps every update",
+        "Ranked seasons with rewards",
+        "Daily build challenges",
+        "Clan leaderboard"
       ],
-      "why_now": "Build a ___ is a rising title formula at 1.23 with Build Your World! 🔨 (30,218 CCU). Paint / create is at 1.59, Sandbox is at 1.86, and Military / war is at 1.69 with Voxel Wars (29,969). Fight / battle + Shooter is a pair with 160,833 CCU.",
+      "why_now": "Fight / battle + Shooter is a top pair (8 new games, 228,673 new-game CCU). Shooter is at 1.44, military at 1.49 and arenas at 1.45. Voxel Wars (35,202 CCU) and [🎉] RIVALS show shooters still pull, and voxel art is the top rising art style at 2.02.",
       "inspired_by": [
-        "Build Your World! 🔨",
         "Voxel Wars",
-        "Draw Your Cart!"
+        "[🎉] RIVALS"
       ],
-      "differentiator": "Your build is your health bar, so design choices show up in every fight.",
-      "art_style": "low_poly",
+      "differentiator": "Every round starts with building, so smart builders can beat better shooters.",
+      "art_style": "voxel_blocky",
       "map_style": "arena"
+    },
+    {
+      "title": "Fish Black Holes for Loot 🕳️",
+      "scope": "medium",
+      "genre": "Simulation · Fishing",
+      "mechanics": [
+        "Fishing",
+        "Collect / index"
+      ],
+      "theme": "Space",
+      "hook": "Drop a fishing line into a black hole and pull out whatever got sucked in: lost satellites, space pets and alien treasure.",
+      "core_loop": [
+        "Fly to a black hole",
+        "Cast your line into the swirl",
+        "Reel in against the gravity pull",
+        "Add the catch to your index",
+        "Sell junk and upgrade your rod and ship"
+      ],
+      "twist": "The deeper you let the line fall, the rarer the catch, but go too deep and the black hole pulls your ship in.",
+      "monetization": [
+        "Luck pass for rare catches",
+        "2x cash multiplier",
+        "Auto-reel pass",
+        "Extra cargo storage"
+      ],
+      "retention": [
+        "New black holes in further galaxies",
+        "Limited weekly catch",
+        "Index rewards",
+        "Mutation catches on events"
+      ],
+      "why_now": "Collect / index + Fishing is a top pair (16 new games, 148,898 new-game CCU). Fishing is at 1.40 and space is the top rising theme at 2.42. [🐟] Fish For Sea Animals (41,773 CCU) and Cast For Fish! (30,196) prove the fishing loop, and the \"___ for ___\" title formula is rising at 1.69.",
+      "inspired_by": [
+        "[🐟] Fish For Sea Animals",
+        "Cast For Fish!"
+      ],
+      "differentiator": "A risk meter on every cast moves fishing from waiting to gambling on depth.",
+      "art_style": "stylized",
+      "map_style": "zone_progression"
+    },
+    {
+      "title": "+1 Sail Size ⛵",
+      "scope": "small",
+      "genre": "Simulation · Incremental",
+      "mechanics": [
+        "+1 stat per action",
+        "Escape / run"
+      ],
+      "theme": "Ocean",
+      "hook": "Every second at sea your sail gets one size bigger. Outrun the storm chasing you across the ocean and reach islands further away.",
+      "core_loop": [
+        "Set sail from the dock",
+        "Gain +1 sail size every second",
+        "Dodge waves and rocks",
+        "Reach the next island before the storm",
+        "Rebirth for a faster boat"
+      ],
+      "twist": "A bigger sail is faster but tips the boat in strong wind, so you have to trim it down in storms.",
+      "monetization": [
+        "2x sail growth pass",
+        "Auto-trim pass",
+        "Boat skins",
+        "Storm shield developer product"
+      ],
+      "retention": [
+        "New islands every update",
+        "Daily storm route",
+        "Rebirth tiers with new boats",
+        "Pets that boost growth"
+      ],
+      "why_now": "The \"+1 ___\" formula is at 1.43 with 35 new games, Escape / run is at 1.15 and ocean at 1.24. Stop The Tsunami! (20,231 CCU) and [🧬] +1 Venom Evolution (17,137) show +1 and run-from-disaster loops both hold players.",
+      "inspired_by": [
+        "Stop The Tsunami!",
+        "[🧬] +1 Venom Evolution"
+      ],
+      "differentiator": "The stat you grow can also sink you, so +1 is a choice, not just a number.",
+      "art_style": "simulator_bright",
+      "map_style": "linear_course"
+    },
+    {
+      "title": "Soak Racers for Cash 💦",
+      "scope": "medium",
+      "genre": "Racing · Shooter",
+      "mechanics": [
+        "Race / drive",
+        "Shooter"
+      ],
+      "theme": "Ocean",
+      "hook": "Race jet boats around a water park while firing water cannons at the other racers. Soak someone and they slow down; win the race and you cash out.",
+      "core_loop": [
+        "Pick a boat and cannon",
+        "Race laps around the park",
+        "Soak rivals to slow them down",
+        "Grab refill rings for more water",
+        "Spend winnings on faster boats and bigger cannons"
+      ],
+      "twist": "Soaked racers fill up with water and sink lower, but a full boat can ram harder, so getting soaked is not always bad.",
+      "monetization": [
+        "VIP boat pass",
+        "Cannon skins",
+        "2x cash pass",
+        "Private race server"
+      ],
+      "retention": [
+        "New tracks each update",
+        "Weekly race cups",
+        "Daily cannon challenges",
+        "Season leaderboard"
+      ],
+      "why_now": "Race / drive + Shooter is a top pair (7 new games, 202,981 new-game CCU). Shooter is at 1.44, Race / drive at 1.19 and Vehicle Sim at 1.53. Illegal Bikes (29,691 CCU) and Volley Bomb (22,054) show bright party-style racing and throwing work.",
+      "inspired_by": [
+        "Illegal Bikes",
+        "Volley Bomb"
+      ],
+      "differentiator": "Non-violent water combat makes racing a party game.",
+      "art_style": "stylized",
+      "map_style": "lobby_rounds"
+    },
+    {
+      "title": "Grow a Golf Course ⛳",
+      "scope": "medium",
+      "genre": "Tycoon · Farming",
+      "mechanics": [
+        "Grow / farm",
+        "Hit / swing / launch"
+      ],
+      "theme": "Sports",
+      "hook": "Grow grass, trees and sand traps on your own plot to build a golf course. Other players pay to play your holes.",
+      "core_loop": [
+        "Plant grass and trees on your plot",
+        "Shape holes with sand and water",
+        "Play your own course to test it",
+        "Earn cash when other players play",
+        "Expand to more holes"
+      ],
+      "twist": "Holes that are too easy pay little and too hard ones scare players off, so you tune your course by watching how others play it.",
+      "monetization": [
+        "2x grow speed pass",
+        "Extra plot space",
+        "Golf club skins",
+        "VIP clubhouse"
+      ],
+      "retention": [
+        "Weekly course contest",
+        "New plant types each update",
+        "Offline earnings from visitors",
+        "Leaderboard for best-rated course"
+      ],
+      "why_now": "Grow / farm + Sports is an open gap (score 4.74). Grow / farm is at 1.88 and Hit / swing / launch at 2.05. Ragdoll Soccer (49,534 CCU) shows sports are rising (1.13), and [💈] Barber Empire (35,362) proves running a business on your plot works.",
+      "inspired_by": [
+        "Ragdoll Soccer",
+        "[💈] Barber Empire"
+      ],
+      "differentiator": "Players grow the course and play each other's, so the content comes from the players.",
+      "art_style": "stylized",
+      "map_style": "plot_base"
     }
   ]
 }
