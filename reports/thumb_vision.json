@@ -1,54 +1,48 @@
 {
   "niches": {
     "mechanic:break_mine": {
-      "art_style": "simulator_bright and stylized mix (7/12); a few dark anime (Sol's RNG, The Forge)",
+      "art_style": "Split between bright stylized (about 7/12) and dark anime/fantasy (about 5/12).",
       "avoid": [
-        "Dark logo-only key art",
-        "Busy UI overlays"
+        "Small subjects lost in a scene"
       ],
-      "date": "2026-11-28",
-      "direction": "Thumbnail: a player mid-swing breaking a big object with chunks flying and glowing loot spilling out on a bright field. Icon: the tool hitting the object close-up.",
+      "date": "2026-11-29",
+      "direction": "Icon: a tool smashing into an oversized target with cracks and debris. Thumbnail: player with a big tool, huge breakable thing, and a rarity/value number.",
       "do": [
-        "Freeze the exact hit frame with flying debris",
-        "Show the reward glowing beside the target",
-        "Use a clean blue sky and green ground",
-        "Add one short banner word at most"
+        "Freeze the exact moment of impact with debris",
+        "Make the target oversized",
+        "Use a glow or crack effect on the hit"
       ],
       "icon_patterns": [
         {
-          "count": "6/12",
-          "pattern": "Character close-up holding a tool or weapon"
-        },
-        {
-          "count": "6/12",
-          "pattern": "Bright sky-blue background"
+          "count": "4/12",
+          "pattern": "Impact moment (bat hitting, punch, explosion)"
         },
         {
           "count": "4/12",
-          "pattern": "Ragdoll or white dummy figure"
+          "pattern": "Dark glowing anime/fantasy art"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Update text badge (NOW!!!, CHAPTER 2, x2 GEMS)"
         }
       ],
-      "members_hash": "6ef52020bb",
-      "newcomer_shift": "NEW games favour physical ragdoll destruction and big machines (excavator, sandworm) over loot chests",
+      "members_hash": "e31f3eb844",
+      "newcomer_shift": "NEW games show heavy machinery (excavator), giant worms and white dummies being smashed.",
       "source": "vision",
-      "summary": "Break/mine games show the object being smashed with visible destruction and a reward close by.",
-      "text_usage": "Little text; occasional 'CHAPTER 2' or 'MULTIPLAYER' banner and a gem multiplier tag",
+      "summary": "Break/mine leaders use a hit-impact moment on a big target, with anime/RNG games using dark glowing art.",
+      "text_usage": "Rarity percentages (0.00001%) and update badges; leaders often no text.",
       "thumbnail_patterns": [
         {
-          "count": "7/12",
-          "pattern": "Impact moment with debris or cracks"
+          "count": "4/12",
+          "pattern": "Dark backgrounds with neon glow and rarity text"
         },
         {
-          "count": "4/12",
-          "pattern": "Reward (eggs, gems, chest) next to the breaker"
-        },
-        {
-          "count": "4/12",
-          "pattern": "White ragdoll dummy being hit"
+          "count": "5/12",
+          "pattern": "Bright sky blocky scene with big tool/vehicle"
         },
         {
           "count": "2/12",
-          "pattern": "Before/after or progression split"
+          "pattern": "Before/after split with red arrow"
         }
       ]
     },
@@ -192,54 +186,48 @@
       ]
     },
     "mechanic:escape_run": {
-      "art_style": "Split: dark/gritty horror about 5/12, bright stylized cartoon about 6/12.",
+      "art_style": "Dark horror about 5/12, bright stylized about 7/12.",
       "avoid": [
-        "Wide shots where the threat is small",
-        "Long titles on the icon"
+        "Calm scenes without a threat"
       ],
-      "date": "2026-11-27",
-      "direction": "Icon: a panicking avatar with the chaser or hazard filling the background. Thumbnail: first-person view of the threat or the escape route with a single YOU! arrow.",
+      "date": "2026-11-29",
+      "direction": "Icon: panicked avatar with the threat looming. Thumbnail: first-person or chase shot with the threat filling one side.",
       "do": [
-        "Show the threat large and close to a panicking avatar",
-        "Use one callout arrow (YOU!)",
-        "Pick either full horror dark or full bright, not mixed",
-        "Show the obstacle the player must beat"
+        "Show the threat close behind a panicking avatar",
+        "Use a countdown badge for launches",
+        "Make the exit/goal visible"
       ],
       "icon_patterns": [
         {
-          "count": "1/12",
-          "pattern": "Hourglass/timer icon with HOURS text"
-        },
-        {
-          "count": "6/12",
-          "pattern": "Scared avatar facing a threat"
-        },
-        {
-          "count": "5/12",
-          "pattern": "Dark horror lighting"
+          "count": "3/12",
+          "pattern": "Hourglass countdown badge (NOW!!, 12 HOURS)"
         },
         {
           "count": "4/12",
-          "pattern": "Bright cartoon obstacle course"
+          "pattern": "Dark horror palette"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Bright water/wave or inflatable scene"
         }
       ],
-      "members_hash": "87d216bba1",
-      "newcomer_shift": "NEW games add puzzle and premise hooks (unscrew every screw, escape rooms, bucket the flooding room) with bright realistic detail.",
+      "members_hash": "d4dd70baa8",
+      "newcomer_shift": "NEW games use countdown hourglass icons and interior settings (bathtub, hotel escape club).",
       "source": "vision",
-      "summary": "Escape games use a single threat or obstacle close-up (monster, tsunami, cop, screws) with a scared avatar, plus timer-hourglass icons for long sessions.",
-      "text_usage": "Light; STAGE number, hours timers, YOU! callouts.",
+      "summary": "Escape niche is split between horror (dark, monster, chase) and bright obby/wave escapes; countdown badges dominate new icons.",
+      "text_usage": "Mostly no text in thumbnails; countdown text on icons.",
       "thumbnail_patterns": [
         {
           "count": "3/12",
-          "pattern": "First-person or over-shoulder threat view"
+          "pattern": "First-person view of threat"
         },
         {
           "count": "4/12",
-          "pattern": "Monster/chaser looming behind the player"
+          "pattern": "Scared avatar face"
         },
         {
           "count": "2/12",
-          "pattern": "Callout labels and arrows (YOU!, YOUR PET)"
+          "pattern": "Giant wave"
         }
       ]
     },
@@ -385,106 +373,112 @@
       ]
     },
     "mechanic:grow_farm": {
-      "art_style": "simulator_bright majority (7/12), with realistic animal-survival outliers",
+      "art_style": "Split: stylized bright simulator about 6/12, realistic animal survival about 4/12.",
       "avoid": [
-        "Plain logo icons",
-        "Realistic muddy palettes for a cozy farm"
+        "Busy collages with many small items"
       ],
-      "date": "2026-11-28",
-      "direction": "Thumbnail: Day 1 tiny sprout vs Day 100 giant glowing harvest with an arrow between. Icon: the happy player holding the big crop.",
+      "date": "2026-11-29",
+      "direction": "Icon: one big grown thing (plant/creature) centred with sparkles on a bright background. Thumbnail: Day 1 tiny vs Day 100 huge split with a red arrow and bold day labels.",
       "do": [
-        "Split the thumbnail: small start left, huge result right",
-        "Label it DAY 1 / DAY 100",
-        "Use a giant glowing crop or creature as the payoff",
-        "Bright sky and green field"
+        "Show the small-to-huge growth as a before/after split",
+        "Use one bold feature headline",
+        "Keep one centred hero subject on the icon"
       ],
       "icon_patterns": [
         {
-          "count": "5/12",
-          "pattern": "Hourglass update timer"
-        },
-        {
-          "count": "6/12",
-          "pattern": "Big creature or character face close-up"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Voxel/blocky crops or characters"
-        }
-      ],
-      "members_hash": "9ddfed844f",
-      "newcomer_shift": "NEW games use Day 1 \u2192 Day 100 splits and colony/tycoon map views",
-      "source": "vision",
-      "summary": "Grow/farm leaders show growth payoff: Day 1 vs Day 7/100 splits, giant crops and big cash text.",
-      "text_usage": "Short banners (GROWS OFFLINE, DAY 1/DAY 7, CHAPTER 2 NOW LIVE)",
-      "thumbnail_patterns": [
-        {
-          "count": "3/12",
-          "pattern": "Day 1 vs Day N growth split with arrow"
+          "count": "9/12",
+          "pattern": "Single hero subject centred (tree, lion, creature, character face)"
         },
         {
           "count": "4/12",
-          "pattern": "Giant crop or creature dwarfing the player"
+          "pattern": "Realistic animal/creature render"
         },
         {
-          "count": "7/12",
-          "pattern": "Bright saturated simulator look"
-        },
+          "count": "5/12",
+          "pattern": "Bright blue sky with blocky character"
+        }
+      ],
+      "members_hash": "a2ccc8c44b",
+      "newcomer_shift": "NEW games use Day 1 -> Day 100 before/after splits and update banners (CHAPTER 2).",
+      "source": "vision",
+      "summary": "Grow niche mixes bright blocky farm/tycoon art with realistic animal-survival renders; Day 1 vs Day N split thumbnails are common.",
+      "text_usage": "Feature-callout headlines (GROWS OFFLINE, DAY 1 -> DAY 100) in heavy white/yellow outlined type.",
+      "thumbnail_patterns": [
         {
           "count": "2/12",
-          "pattern": "Realistic wildlife scenes"
+          "pattern": "Day 1 vs Day 7/100 split showing growth"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Realistic nature/animal scene, no text"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Big bold headline text (GROWS OFFLINE, CHAPTER 2 NOW LIVE)"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Exaggerated shocked/angry cartoon face"
         }
       ]
     },
     "mechanic:hit_swing": {
-      "art_style": "simulator_bright dominates (8/12); a few realistic (Crash Engine) or anime-dark outliers",
+      "art_style": "Stylized bright simulator (about 8/12); realistic fight/MMA renders in 3 new games.",
       "avoid": [
-        "Dark, cluttered scenes",
-        "More than one number on the image"
+        "Cluttered multi-character scenes",
+        "Dark backgrounds for casual throw games"
       ],
-      "date": "2026-11-28",
-      "direction": "Thumbnail: tiny player on the left firing an object along a bold yellow arc into a huge rare creature on stepped rainbow terrain, with one '1 in X' number. Icon: the creature close-up with an update timer when live.",
+      "date": "2026-11-29",
+      "direction": "Icon: a giant, angry creature filling the frame with a tiny avatar mid-throw on bright grass. Thumbnail: side view of the avatar throwing along a yellow arc across coloured zones into a creature, with a rainbow '1 in X' counter top-right.",
       "do": [
-        "Show the launch arc as a thick yellow trail ending on the prize",
-        "Put a rainbow '1 in X' number top right",
-        "Use tiered colour-block terrain to show progression",
-        "Keep the player small on the left, target big on the right"
+        "Show the throw arc in bright yellow from a small avatar to a giant creature",
+        "Add one rainbow odds or $/s number top-right",
+        "Use the green grass + coloured block zones as the floor",
+        "Make the target creature fill half the frame"
       ],
       "icon_patterns": [
         {
+          "count": "5/12",
+          "pattern": "Giant creature or monster as the main subject (ice beast, shark, skeleton, sea dragon)"
+        },
+        {
           "count": "7/12",
-          "pattern": "Countdown hourglass with big white time text (update timer)"
+          "pattern": "Bright blue sky + green grass background"
         },
         {
-          "count": "8/12",
-          "pattern": "Bright saturated simulator colours"
+          "count": "6/12",
+          "pattern": "Noob/bacon avatar shown small next to a huge target"
         },
         {
-          "count": "4/12",
-          "pattern": "Close-up character mid-swing or mid-throw"
+          "count": "3/12",
+          "pattern": "Big white-outlined text badge (WORLD 2, 24 HOURS, title logo)"
         }
       ],
-      "members_hash": "cc8e798de7",
-      "newcomer_shift": "NEW games lean on silhouette mystery targets and drawn/physics gimmicks (ink cart) instead of income numbers",
+      "members_hash": "6b5ac98329",
+      "newcomer_shift": "NEW games split: realistic MMA/punch renders with glowing fists, and physics-sandbox draw/crash concepts on plain grids.",
       "source": "vision",
-      "summary": "Hit/launch leaders sell one big throw arc or impact moment on a bright checkered simulator field.",
-      "text_usage": "Icons mostly an hourglass + time label; thumbnails carry one giant rarity or income number in rainbow/gold text",
+      "summary": "Bright blocky-cartoon throw/launch scenes with a huge yellow arc to a mystery or giant creature dominate; new entries lean into realistic fight art.",
+      "text_usage": "Short rainbow odds/earnings counters top-right; icons mostly text-free except update badges.",
       "thumbnail_patterns": [
         {
           "count": "4/12",
-          "pattern": "Yellow arc trail from player to a target creature"
+          "pattern": "Yellow arc showing the throw/cast path from player to target"
         },
         {
-          "count": "7/12",
-          "pattern": "Bright green checkered or tiered colour-block terrain"
+          "count": "3/12",
+          "pattern": "Colour-banded block zones (grass, sand, lava, purple) receding to the right"
         },
         {
-          "count": "4/12",
-          "pattern": "Huge rarity/cash number top right (1 in 5.95T, $68B/s)"
+          "count": "3/12",
+          "pattern": "Huge odds or $/s counter in rainbow text top-right (1 IN 5.95T, $68.543B/s)"
         },
         {
           "count": "2/12",
-          "pattern": "Black silhouette with ? mystery reward"
+          "pattern": "Black silhouette with '?' for the unknown reward"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Ragdoll/crash impact moment with debris"
         }
       ]
     },
@@ -587,48 +581,48 @@
       ]
     },
     "mechanic:paint_create": {
-      "art_style": "Mixed: simulator_bright for draw games, realistic for vehicle sandboxes",
+      "art_style": "Mixed: stylized bright about 6/12, realistic vehicles about 5/12.",
       "avoid": [
-        "Dark scenes that hide the creation"
+        "Text-heavy thumbnails"
       ],
-      "date": "2026-11-28",
-      "direction": "Thumbnail: a hand-drawn shape turning into a working object with an ink meter on the side. Icon: the finished creation with the player riding/using it.",
+      "date": "2026-11-29",
+      "direction": "Icon: the player's crafted creation in action on a bright background. Thumbnail: the doodle/blueprint on the left turning into the working object on the right.",
       "do": [
-        "Show the drawn/painted thing next to the tool",
-        "Use a visible meter (ink, paint)",
-        "Keep the background a clean grid or bright field"
+        "Show the finished creation big and centred",
+        "Include the drawing tool/ink UI as a hint",
+        "Use one red arrow to the payoff"
       ],
       "icon_patterns": [
         {
-          "count": "6/12",
-          "pattern": "Classic Roblox noob or bacon character up front"
-        },
-        {
           "count": "5/12",
-          "pattern": "Game logo text on icon"
+          "pattern": "Vehicle or crafted object as subject (cart, plane, car, jet)"
         },
         {
           "count": "3/12",
-          "pattern": "Ragdoll/white dummy"
+          "pattern": "Ragdoll/dummy character reacting"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Logo text on icon (BLOOD LAB, RAGDOLL SANDBOX, PLANE CRASH SANDBOX)"
         }
       ],
-      "members_hash": "5f40c6de3e",
-      "newcomer_shift": "NEW games are ragdoll/vehicle sandboxes with realistic lighting",
+      "members_hash": "2ec2c2059a",
+      "newcomer_shift": "NEW games are realistic vehicle/plane sandboxes (plane crash, rally, jet dogfights).",
       "source": "vision",
-      "summary": "Paint/create games show the creation tool and the result together, often with a ragdoll reaction.",
-      "text_usage": "Logo text on icons; thumbnails use one short prompt ('DRAW A DUCK!') or an INK meter",
+      "summary": "Create/sandbox games show the creation itself (drawn vehicle, plane, ragdoll) in clean bright scenes; realistic vehicle renders are rising among new games.",
+      "text_usage": "Title logo or short instruction (DRAW A DUCK!); otherwise minimal.",
       "thumbnail_patterns": [
         {
           "count": "4/12",
-          "pattern": "Tool plus result shown together (ink line, drawing, paint gun)"
+          "pattern": "Realistic vehicle or plane render in landscape"
         },
         {
-          "count": "4/12",
-          "pattern": "Realistic vehicle/sandbox scene"
+          "count": "3/12",
+          "pattern": "Red arrow pointing at the key element"
         },
         {
           "count": "2/12",
-          "pattern": "Shocked face reaction with red arrow"
+          "pattern": "Before/after or 'draw X' reference card"
         }
       ]
     },
@@ -679,48 +673,48 @@
       ]
     },
     "mechanic:plus_one_stat": {
-      "art_style": "simulator_bright (9/12)",
+      "art_style": "Stylized bright simulator about 9/12.",
       "avoid": [
-        "Small +1 text that can't be read at icon size"
+        "Subtle text that gets lost at icon size"
       ],
-      "date": "2026-11-28",
-      "direction": "Thumbnail: player running with a trail of +1 tags and a much bigger version of themselves ahead. Icon: face close-up ringed by +1s.",
+      "date": "2026-11-29",
+      "direction": "Icon: avatar mid-action surrounded by '+1' popups with a STAGE/WORLD badge. Thumbnail: weak vs evolved form with a big gain number.",
       "do": [
-        "Scatter 4-6 white +1 tags around the player",
-        "Show a weak-to-strong arrow",
-        "Use bright blue or purple glow backgrounds"
+        "Scatter 4-6 white '+1' popups around the avatar",
+        "Show the evolved/giant form",
+        "Add a stage or update badge on the icon"
       ],
       "icon_patterns": [
         {
-          "count": "7/12",
-          "pattern": "Hourglass update timer"
+          "count": "5/12",
+          "pattern": "Floating '+1' white numbers around the avatar"
         },
         {
           "count": "6/12",
-          "pattern": "Floating +1 text"
+          "pattern": "Countdown/update badge (NOW!, 11 HOURS, STAGE 12, WORLD 3)"
         },
         {
-          "count": "5/12",
-          "pattern": "Bacon-hair character face"
+          "count": "6/12",
+          "pattern": "Bacon-hair avatar as subject"
         }
       ],
-      "members_hash": "25b234c222",
-      "newcomer_shift": "NEW games add anime power-up auras and versus splits",
+      "members_hash": "6394eab9de",
+      "newcomer_shift": "NEW games add anime ARISE and blocky Minecraft-like visuals and lottery-style rolls.",
       "source": "vision",
-      "summary": "+1 games plaster floating '+1' numbers around a growing character.",
-      "text_usage": "+1 numbers everywhere; timer text on icons",
+      "summary": "+1 stat games scatter '+1' popups around a central avatar, often with a giant evolved form or huge number.",
+      "text_usage": "Heavy: +1 popups, big money values, stage/update badges.",
       "thumbnail_patterns": [
         {
-          "count": "6/12",
-          "pattern": "Floating white +1 numbers around the player"
-        },
-        {
-          "count": "2/12",
-          "pattern": "Before \u2192 after power arrow"
+          "count": "5/12",
+          "pattern": "+1 popups scattered"
         },
         {
           "count": "4/12",
-          "pattern": "Big creature/rival next to player"
+          "pattern": "Transformation/evolution (venom, giant creature, fat avatar)"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Huge money/value text"
         }
       ]
     },
@@ -777,50 +771,48 @@
       ]
     },
     "mechanic:race_drive": {
-      "art_style": "Realistic PBR vehicles about half; bright stylized for roleplay and newcomers.",
+      "art_style": "Stylized with realistic vehicles about 7/12.",
       "avoid": [
-        "Dark low-contrast shots",
-        "Tiny cars in wide scenes"
+        "Tiny vehicles in wide shots"
       ],
-      "date": "2026-11-27",
-      "direction": "Icon: one shiny car in 3/4 view mid-action with a short logo. Thumbnail: the car crashing or racing with debris, logo top-left, and a reacting driver face if the premise is comedic.",
+      "date": "2026-11-29",
+      "direction": "Icon: a glossy car in a dramatic crash or drift with a logo plate. Thumbnail: crash moment with debris and an avatar reacting.",
       "do": [
-        "Show one glossy hero vehicle large",
-        "Add crash damage or smoke for physics games",
-        "Put a clean logo in a corner",
-        "Use a reaction face for premise games"
+        "Make the vehicle big and glossy",
+        "Add a crash or speed effect",
+        "Put a clean logo plate on the icon"
       ],
       "icon_patterns": [
         {
-          "count": "6/12",
-          "pattern": "Hero vehicle in 3/4 view"
+          "count": "5/12",
+          "pattern": "Car or vehicle as hero"
         },
-        {
-          "count": "7/12",
-          "pattern": "Game logo text on the icon"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Crash/explosion damage"
-        }
-      ],
-      "members_hash": "532af22a3d",
-      "newcomer_shift": "NEW games use cartoon screaming faces (driving test instructor, streamer) and checklist props instead of car beauty shots.",
-      "source": "vision",
-      "summary": "Driving games show the car itself: glossy hero vehicles, crash damage close-ups and logo badges; newer games add cartoon reaction faces.",
-      "text_usage": "Logo-heavy; occasional LIMITED VEHICLES / UPDATE banners.",
-      "thumbnail_patterns": [
         {
           "count": "5/12",
-          "pattern": "Realistic glossy car render"
+          "pattern": "Logo plate text (BROOKHAVEN, BERRY AVE, DRIVING EMPIRE)"
         },
         {
-          "count": "4/12",
-          "pattern": "Crash debris and smoke"
+          "count": "3/12",
+          "pattern": "Character face close-up"
+        }
+      ],
+      "members_hash": "6cf4230978",
+      "newcomer_shift": "NEW games use meme streamer faces, ragdoll explosions and roleplay kid themes.",
+      "source": "vision",
+      "summary": "Drive/roleplay leaders use clean realistic-leaning car renders and logo plates; new games lean on meme faces and ragdoll chaos.",
+      "text_usage": "Brand logos plates; meme numbers on new ones (99,999,999 VIEWERS).",
+      "thumbnail_patterns": [
+        {
+          "count": "3/12",
+          "pattern": "Car crash/destruction"
         },
         {
-          "count": "6/12",
-          "pattern": "Logo in a corner"
+          "count": "3/12",
+          "pattern": "Polished car render with logo"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Expressive cartoon characters"
         }
       ]
     },
@@ -924,52 +916,48 @@
       ]
     },
     "mechanic:shooter": {
-      "art_style": "Mixed realistic (Voxel Wars) and simulator_bright; RIVALS-style stylized FPS leads",
+      "art_style": "Stylized/bright about 7/12, realistic military about 2/12, dark horror about 2/12.",
       "avoid": [
-        "Dark night maps on the icon"
+        "Static poses with no action"
       ],
-      "date": "2026-11-28",
-      "direction": "Thumbnail: first-person weapon firing with a ragdoll target flying off, bright sky. Icon: weapon close-up with motion lines.",
+      "date": "2026-11-29",
+      "direction": "Icon: a stylized gun firing with a dramatic effect. Thumbnail: a ragdoll flying from an explosion in a bright map.",
       "do": [
-        "Show the weapon in first person firing at a bright target",
-        "Add ragdoll knockback",
-        "Keep sky bright and readable"
+        "Show the weapon and its effect (explosion, impact) together",
+        "Use bright sky for casual, dark for horror",
+        "Keep one clear action"
       ],
       "icon_patterns": [
         {
-          "count": "5/12",
-          "pattern": "First-person or held weapon in frame"
-        },
-        {
-          "count": "2/12",
-          "pattern": "Hourglass update timer"
+          "count": "7/12",
+          "pattern": "Weapon prominently in frame"
         },
         {
           "count": "4/12",
-          "pattern": "Explosions or muzzle flash"
+          "pattern": "Dark/black background"
+        },
+        {
+          "count": "5/12",
+          "pattern": "Bright sky blue background"
         }
       ],
-      "members_hash": "0d9c82c2a5",
-      "newcomer_shift": "NEW games pair shooting with movement gimmicks (bikes, grapples) and ragdoll physics",
+      "members_hash": "ba93a3f28a",
+      "newcomer_shift": "NEW: explosions launching dummies, motorbike shooting, weapon-skin showcases.",
       "source": "vision",
-      "summary": "Shooters split between first-person weapon close-ups and bright cartoon ragdoll chaos.",
-      "text_usage": "Mostly textless; a few logos and a SHOOT! button",
+      "summary": "Shooter niche ranges from bright cartoon action to realistic military scopes; new games favour ragdoll explosions on bright maps.",
+      "text_usage": "Mostly logo text only; countdown badges on new ones.",
       "thumbnail_patterns": [
         {
-          "count": "4/12",
-          "pattern": "First-person gun view"
+          "count": "3/12",
+          "pattern": "First-person gun or scope view"
         },
         {
-          "count": "4/12",
-          "pattern": "Ragdoll bodies flying from hits"
+          "count": "3/12",
+          "pattern": "Explosion / ragdoll flying"
         },
         {
-          "count": "6/12",
-          "pattern": "Bright blue sky backgrounds"
-        },
-        {
-          "count": "1/12",
-          "pattern": "Scope crosshair framing"
+          "count": "5/12",
+          "pattern": "Characters mid-action with guns"
         }
       ]
     },
