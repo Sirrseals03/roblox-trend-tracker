@@ -1,17 +1,17 @@
-# Market overview — through 2026-11-28
+# Market overview — through 2026-11-29
 
 ## Last 7 days
 
-7 days of data · whole market (same games) -1% · 7,345,553,768 visits · 3 new games launched, holding 0.3% of CCU
+7 days of data · whole market (same games) -1% · 7,459,214,047 visits · 5 new games launched, holding 0.6% of CCU
 
 ### Genres (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Strategy | +17% | | Simulation | -6% |
-| Entertainment | +13% | | RPG | -5% |
-| Shopping | +8% | | Obby & Platformer | -4% |
-| Roleplay & Avatar Sim | +7% | |  |  |
+| Strategy | +18% | | Simulation | -6% |
+| Entertainment | +18% | | RPG | -5% |
+| Roleplay & Avatar Sim | +10% | | Obby & Platformer | -4% |
+| Shopping | +8% | |  |  |
 | Social | +6% | |  |  |
 | Shooter | +3% | |  |  |
 
@@ -19,76 +19,76 @@
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Tower defense | +34% | | Paint / create | -21% |
-| Raise / pet care | +15% | | +1 stat per action | -17% |
-| Trading | +7% | | Sell / run a shop | -12% |
-| Obby / climb / jump | +7% | | Party / minigames | -11% |
-| Shooter | +6% | | RNG roll | -8% |
-| Merge / fuse | +5% | | Steal / raid | -8% |
+| Tower defense | +34% | | Paint / create | -18% |
+| Raise / pet care | +20% | | +1 stat per action | -17% |
+| Trading | +10% | | Sell / run a shop | -12% |
+| Fishing | +8% | | Tycoon / base building | -8% |
+| Obby / climb / jump | +7% | | Dice / cards | -8% |
+| Shooter | +6% | | Escape / run | -7% |
 
 ### Themes (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Superheroes / powers | +31% | | Toys / plush | -28% |
-| Brainrot | +23% | | Stones / rocks / ores | -18% |
-| Disaster / weather | +20% | | Space | -17% |
-| Giant / huge | +20% | | Food / candy | -11% |
-| Memes / noob | +11% | | Eggs | -8% |
-| Anime | +10% | | Prison / police | -8% |
+| Superheroes / powers | +28% | | Toys / plush | -30% |
+| Brainrot | +24% | | Stones / rocks / ores | -17% |
+| Memes / noob | +19% | | Space | -15% |
+| Anime | +10% | | Food / candy | -13% |
+| Giant / huge | +9% | | Dinosaurs | -12% |
+| Horror | +8% | | Money / rich | -10% |
 
 ### New games gaining the most (30 days old or less)
 
-- Hyper Realistic Ragdoll: 54,949 → 99,285 CCU
-- [🐟] Fish For Sea Animals: 0 → 21,932 CCU
-- Throw a Seed: 16,956 → 37,827 CCU
-- Fish for Secret Animals!: 0 → 18,275 CCU
-- [🏹] Shoot Arrows For Animals!: 9,889 → 25,664 CCU
-- Clean The Ballpit!: 17,770 → 33,206 CCU
+- [🐟] Fish For Sea Animals: 0 → 23,253 CCU
+- untitled monkey game: 0 → 22,375 CCU
+- Crash Engine: 0 → 22,344 CCU
+- [💈] Barber Empire: 0 → 18,791 CCU
+- Throw a Seed: 20,752 → 37,952 CCU
+- The Great Build: 0 → 14,179 CCU
 
 ## Last 30 days
 
-30 days of data · whole market (same games) -22% · 31,996,632,860 visits · 132 new games launched, holding 7.0% of CCU
+30 days of data · whole market (same games) -20% · 32,184,334,386 visits · 125 new games launched, holding 7.1% of CCU
 
 ### Genres (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Roleplay & Avatar Sim | +3% | | Entertainment | -56% |
-| Shopping | +3% | | Simulation | -31% |
-| Social | +1% | | Obby & Platformer | -29% |
-| RPG | -5% | | Party & Casual | -27% |
-| Puzzle | -13% | |  |  |
-| Strategy | -16% | |  |  |
+| Roleplay & Avatar Sim | +9% | | Entertainment | -53% |
+| Shopping | +5% | | Simulation | -30% |
+| Social | +3% | | Obby & Platformer | -29% |
+| RPG | -9% | | Party & Casual | -25% |
+| Puzzle | -16% | |  |  |
+| Shooter | -17% | |  |  |
 
 ### Mechanics (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Raise / pet care | +29% | | +1 stat per action | -58% |
-| Hit / swing / launch | -4% | | Paint / create | -55% |
-| Fishing | -6% | | Dice / cards | -53% |
-| Dress / style | -10% | | Quiz / guess | -46% |
-| Roleplay / life sim | -11% | | RNG roll | -42% |
-| Tower defense | -11% | | Shooter | -39% |
+| Raise / pet care | +44% | | +1 stat per action | -57% |
+| Fishing | -7% | | Paint / create | -55% |
+| Dress / style | -7% | | Dice / cards | -52% |
+| Roleplay / life sim | -9% | | Quiz / guess | -46% |
+| Job / shift | -9% | | RNG roll | -40% |
+| Tower defense | -10% | | Escape / run | -38% |
 
 ### Themes (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Food / candy | +19% | | Robots / mechs | -81% |
-| Ice / fire / elements | +6% | | Ancient / pyramids | -65% |
-| Jungle / nature | -0% | | Dinosaurs | -48% |
-| Fashion / beauty | -6% | | Space | -46% |
-| School | -6% | | Brainrot | -45% |
-| Horror | -6% | | Toys / plush | -44% |
+| Food / candy | +8% | | Robots / mechs | -78% |
+| Jungle / nature | +7% | | Ancient / pyramids | -63% |
+| Ice / fire / elements | +2% | | Space | -46% |
+| School | -2% | | Dinosaurs | -44% |
+| Horror | -4% | | Toys / plush | -43% |
+| Fashion / beauty | -4% | | Brainrot | -39% |
 
 ### New games gaining the most (30 days old or less)
 
-- Hyper Realistic Ragdoll: 0 → 99,285 CCU
-- Throw a Seed: 0 → 37,827 CCU
-- Clean The Ballpit!: 0 → 33,206 CCU
-- [🏹] Shoot Arrows For Animals!: 0 → 25,664 CCU
-- [🐟] Fish For Sea Animals: 0 → 21,932 CCU
-- Volley Bomb: 0 → 20,316 CCU
+- Throw a Seed: 0 → 37,952 CCU
+- Clean The Ballpit!: 0 → 33,338 CCU
+- [🏹] Shoot Arrows For Animals!: 0 → 27,024 CCU
+- [🐟] Fish For Sea Animals: 0 → 23,253 CCU
+- untitled monkey game: 0 → 22,375 CCU
+- Crash Engine: 0 → 22,344 CCU
 
