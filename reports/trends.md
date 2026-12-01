@@ -67,17 +67,18 @@ Momentum = a category's share of young-game CCU divided by its share of all CCU.
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Voxel / blocky | 2.53x | high (23 new games, spread out) | 23 | 214,539 | 49 | One Block Horrors But Gun (82,236) |
-| Realistic | 1.43x | high (70 new games, spread out) | 70 | 346,131 | 144 | Crash Engine (34,689) |
+| Voxel / blocky | 2.57x | high (23 new games, spread out) | 23 | 225,461 | 49 | One Block Horrors But Gun (82,236) |
+| Realistic | 1.47x | high (72 new games, spread out) | 72 | 368,198 | 147 | Crash Engine (34,689) |
+| Stylized / cartoon | 1.07x | high (86 new games, spread out) | 86 | 540,980 | 216 | Hyper Realistic Ragdoll (83,842) |
 
 ## Rising map styles
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Interiors / corridors | 1.68x | high (67 new games, spread out) | 67 | 281,726 | 180 | untitled monkey game (31,621) |
-| Hub + zones / worlds | 1.4x | high (145 new games, spread out) | 145 | 455,790 | 966 | Snipe For Animals (80,229) |
-| Linear course / stages | 1.3x | high (95 new games, spread out) | 95 | 281,705 | 943 | One Block Horrors But Gun (82,236) |
-| Arena / battleground | 1.25x | high (108 new games, spread out) | 108 | 477,340 | 638 | Hyper Realistic Ragdoll (83,842) |
+| Interiors / corridors | 1.8x | high (75 new games, spread out) | 75 | 325,395 | 189 | untitled monkey game (31,621) |
+| Hub + zones / worlds | 1.35x | high (143 new games, spread out) | 143 | 434,874 | 965 | Snipe For Animals (80,229) |
+| Linear course / stages | 1.3x | high (94 new games, spread out) | 94 | 277,909 | 940 | One Block Horrors But Gun (82,236) |
+| Arena / battleground | 1.28x | high (110 new games, spread out) | 110 | 498,380 | 640 | Hyper Realistic Ragdoll (83,842) |
 
 ## Untapped combinations (rising mechanic x strong theme, no tracked game)
 
