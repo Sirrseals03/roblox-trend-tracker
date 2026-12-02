@@ -67,17 +67,18 @@ Momentum = a category's share of young-game CCU divided by its share of all CCU.
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Voxel / blocky | 2.7x | high (22 new games, spread out) | 22 | 201,860 | 49 | One Block Horrors But Gun (70,769) |
-| Realistic | 1.51x | high (71 new games, spread out) | 71 | 305,608 | 147 | Crash Engine (29,718) |
+| Voxel / blocky | 2.75x | high (24 new games, spread out) | 24 | 213,469 | 51 | One Block Horrors But Gun (70,769) |
+| Realistic | 1.49x | high (70 new games, spread out) | 70 | 295,985 | 145 | Crash Engine (29,718) |
+| Low poly | 1.37x | medium (8 new games, top one 34% of their CCU) | 8 | 27,200 | 19 | Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE] (9,265) |
 
 ## Rising map styles
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Interiors / corridors | 1.84x | high (74 new games, spread out) | 74 | 268,860 | 188 | untitled monkey game (28,925) |
-| Hub + zones / worlds | 1.42x | high (151 new games, spread out) | 151 | 410,362 | 948 | Snipe For Animals (84,167) |
-| Linear course / stages | 1.34x | high (89 new games, spread out) | 89 | 238,558 | 920 | One Block Horrors But Gun (70,769) |
-| Arena / battleground | 1.32x | high (109 new games, spread out) | 109 | 419,445 | 628 | Hyper Realistic Ragdoll (71,817) |
+| Interiors / corridors | 1.88x | high (76 new games, spread out) | 76 | 286,394 | 191 | untitled monkey game (28,925) |
+| Linear course / stages | 1.6x | high (90 new games, spread out) | 90 | 321,664 | 921 | Snipe For Animals (84,167) |
+| Arena / battleground | 1.33x | high (110 new games, spread out) | 110 | 427,772 | 630 | Hyper Realistic Ragdoll (71,817) |
+| Hub + zones / worlds | 1.16x | high (148 new games, spread out) | 148 | 299,581 | 945 | Throw An Egg Into Space (25,515) |
 
 ## Untapped combinations (rising mechanic x strong theme, no tracked game)
 
