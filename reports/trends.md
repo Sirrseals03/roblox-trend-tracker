@@ -68,18 +68,20 @@ Momentum = a category's share of young-game CCU divided by its share of all CCU.
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Voxel / blocky | 2.5x | high (21 new games, spread out) | 21 | 235,093 | 52 | [🎄] 100 Miles Down the River (48,676) |
-| Realistic | 1.92x | high (63 new games, spread out) | 63 | 454,032 | 153 | Realistic Ragdoll Traps (50,481) |
+| Voxel / blocky | 2.29x | high (20 new games, spread out) | 20 | 186,417 | 51 | One Block Horrors But Gun (45,754) |
+| Realistic | 1.96x | high (64 new games, spread out) | 64 | 472,275 | 154 | Realistic Ragdoll Traps (50,481) |
+| Dark / gritty | 1.1x | high (19 new games, spread out) | 19 | 279,605 | 72 | Horror Stories [The Hob] (54,952) |
+| Bright simulator | 1.09x | high (75 new games, spread out) | 75 | 710,297 | 233 | Snipe For Animals (198,103) |
 | Low poly | 1.11x | medium (7 new games, top one 39% of their CCU) | 7 | 32,731 | 20 | Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE] (12,611) |
 
 ## Rising map styles
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Hub + zones / worlds | 1.71x | high (168 new games, spread out) | 168 | 755,086 | 987 | Snipe For Animals (198,103) |
-| Interiors / corridors | 1.72x | high (64 new games, spread out) | 64 | 452,093 | 188 | Horror Stories [The Hob] (54,952) |
+| Hub + zones / worlds | 1.65x | high (167 new games, spread out) | 167 | 710,451 | 986 | Snipe For Animals (198,103) |
+| Interiors / corridors | 1.73x | high (64 new games, spread out) | 64 | 455,909 | 188 | Horror Stories [The Hob] (54,952) |
 | Linear course / stages | 1.2x | high (86 new games, spread out) | 86 | 305,475 | 934 | [🎄] 100 Miles Down the River (48,676) |
-| Arena / battleground | 1.23x | high (111 new games, spread out) | 111 | 650,440 | 655 | Hyper Realistic Ragdoll (115,035) |
+| Arena / battleground | 1.21x | high (111 new games, spread out) | 111 | 650,440 | 656 | Hyper Realistic Ragdoll (115,035) |
 
 ## Untapped combinations (rising mechanic x strong theme, no tracked game)
 

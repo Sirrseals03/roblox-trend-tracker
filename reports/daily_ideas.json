@@ -1,407 +1,405 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "ideas": [
     {
-      "title": "Paint the Haunted Gallery 🖼️",
-      "scope": "medium",
-      "genre": "Survival · Horror",
-      "mechanics": [
-        "Paint / create",
-        "Survive"
-      ],
-      "theme": "Horror",
-      "hook": "You are the night painter in an old museum. Paint portraits during the day; at night the portraits climb out of their frames and come for you.",
-      "core_loop": [
-        "Get a portrait request from the gallery owner (draw a face, a pet, a king)",
-        "Paint it on a canvas with simple brushes and stamps",
-        "Hang it in the gallery for coins and stars",
-        "Night falls: badly painted portraits wake up and hunt players through the halls",
-        "Survive until dawn, then repaint the ones that broke loose"
-      ],
-      "twist": "The worse your painting, the scarier the monster it turns into, so friends can sabotage each other's canvases.",
-      "monetization": [
-        "VIP pass (99 R$ tier) with gold frames",
-        "2x coins multiplier",
-        "Brush and stamp packs",
-        "Flashlight skin products"
-      ],
-      "retention": [
-        "New wing of the gallery each update",
-        "Nightly 'survive your own art' challenge",
-        "Public gallery voting with weekly winners",
-        "Friends co-op nights"
-      ],
-      "why_now": "Paint / create + Horror is the biggest open gap in the data (score 5.23). Paint / create is rising at 1.72 (up 0.13 this week), and interior maps at 1.73. Horror Stories [The Hob] (34,103 CCU) and untitled monkey game (33,647) show indoor horror pulling crowds, while [🎨] Draw My Avatar (8,263) and Draw Your Cart! (7,746) show drawing games still land new players.",
-      "inspired_by": [
-        "Horror Stories [The Hob]",
-        "untitled monkey game",
-        "[🎨] Draw My Avatar",
-        "Draw Your Cart!"
-      ],
-      "differentiator": "Your own drawings become the night's monsters, so every round looks different.",
-      "art_style": "dark_gritty",
-      "map_style": "interior"
-    },
-    {
-      "title": "Swing for Satellites 🛰️",
+      "title": "Launch Pilots for Mars Rocks 🚀",
       "scope": "small",
-      "genre": "Simulation · Incremental Simulator",
+      "genre": "Simulation · Physics Sim",
       "mechanics": [
         "Hit / swing / launch",
         "Collect / index"
       ],
       "theme": "Space",
-      "hook": "Grab a giant bat and whack space junk into orbit. The farther it flies, the rarer the satellite you catch.",
+      "hook": "Wind up a giant slingshot and fire test pilots off a launch pad. The farther they tumble across space, the rarer the rocks they bring home.",
       "core_loop": [
-        "Pick up junk from the launch pad",
-        "Time your swing on a power bar",
-        "Watch it fly through sky zones into space",
-        "Land a satellite and add it to your index",
-        "Upgrade bat power to reach farther zones"
+        "Charge the slingshot with a timing bar",
+        "Launch your pilot and watch them flip through orbit rings",
+        "Land on a moon or planet zone and grab the rock you hit",
+        "Sell rocks or slot them into your rock index",
+        "Buy stronger slingshots and padded suits to reach the next planet"
       ],
-      "twist": "Every satellite you catch beams a small cash bonus back to your pad, so your index pays you while you swing.",
+      "twist": "Pilots ragdoll off asteroids mid-flight, and bouncing off three in a row doubles the rarity roll.",
       "monetization": [
-        "Luck pass (186 R$ median)",
-        "2x power multiplier",
-        "VIP launch pad",
-        "Auto-swing pass"
+        "2x launch power multiplier",
+        "Luck pass for rarer rocks",
+        "VIP launch pad with a gold trail",
+        "Instant re-launch products"
       ],
       "retention": [
-        "New planet zone each week",
-        "Daily rare satellite with '1 in X' odds",
-        "Index completion rewards",
-        "Server leaderboard for farthest swing"
+        "Rock index with planet rewards",
+        "Daily 'longest flight' leaderboard",
+        "New planet zone each update",
+        "Limited meteor-shower events with boosted luck"
       ],
-      "why_now": "Hit / swing / launch is the top rising mechanic at 2.31 (up 0.26 this week) and Space is rising at 2.15. The \"___ for ___\" title formula is at 2.65. Throw An Egg Into Space (51,227 CCU) and Snipe For Animals (200,571) prove launch-for-a-reward games in bright zone maps are winning now.",
+      "why_now": "Hit / swing / launch is the fastest-rising mechanic (momentum 2.41, 86 new games, 543,025 new-game CCU) and Space is the top rising theme (2.27). Throw An Egg Into Space (44,147 CCU at 26 days) proves the launch-into-space hook, Physics Sim is up 2.75 with Hyper Realistic Ragdoll at 115,035, and the \"___ for ___\" formula leads at 2.70 behind Snipe For Animals (198,103).",
       "inspired_by": [
         "Throw An Egg Into Space",
-        "Snipe For Animals",
-        "Shoot Arrows For Animals"
+        "Hyper Realistic Ragdoll",
+        "Snipe For Animals"
       ],
-      "differentiator": "You launch the junk yourself and keep the satellites, so the index doubles as passive income.",
+      "differentiator": "The thing you launch is a ragdolling pilot, so every flight is a funny physics clip, not just a number going up.",
       "art_style": "simulator_bright",
       "map_style": "zone_progression"
     },
     {
-      "title": "Grow a Robot Garden 🤖",
+      "title": "Grow Roots for Storm Season 🌪️",
       "scope": "medium",
-      "genre": "Simulation · Tycoon",
+      "genre": "Simulation · Survival",
       "mechanics": [
         "Grow / farm",
-        "Collect / index"
+        "Survive"
       ],
-      "theme": "Robots / mechs",
-      "hook": "Plant bolts, water them with oil, and harvest little robots. Rare seeds grow rare bots that work your plot for you.",
+      "theme": "Disaster / weather",
+      "hook": "Your farm sits on a floating island. Grow trees with deep roots so it stays anchored when the storm hits; plots that are not rooted get blown away.",
       "core_loop": [
-        "Buy bolt seeds at the shop",
-        "Plant and oil them on your plot",
-        "Harvest robots when they finish growing",
-        "Sell them or keep them as plot helpers",
-        "Unlock bigger soil and rarer seeds"
+        "Plant seeds on your island plot",
+        "Water and wait as trees grow and roots spread",
+        "Harvest fruit for cash between storms",
+        "A tornado or hurricane round hits every few minutes",
+        "Rooted plots survive and earn a storm bonus; loose crops fly off for others to catch"
       ],
-      "twist": "Robots you keep start tending your garden, so your farm slowly runs itself, but storms can short-circuit them.",
+      "twist": "Crops ripped from other islands rain down during storms, so you can catch rare seeds that blew off a neighbour's plot.",
       "monetization": [
-        "Storage pass (149 R$ median)",
-        "Auto-harvest pass",
-        "Luck pass for rare seeds",
-        "VIP plot"
+        "2x harvest multiplier",
+        "Luck pass for rare seed mutations",
+        "Storage pass for more seed slots",
+        "Storm-shield developer product"
       ],
       "retention": [
-        "New seed set each update",
-        "Mutations on rare harvests",
-        "Daily storm event",
-        "Robot index rewards"
+        "Offline growth while you are away",
+        "Storm forecast on a timer so players return for the next one",
+        "Seed index with mutation variants",
+        "Weekly super-storm event"
       ],
-      "why_now": "Grow / farm is rising at 1.64 and Robots / mechs at 1.62. Grow Wings! (24,100 CCU), Throw a Seed (17,965) and Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE] (11,240) show both sides drawing new players, and no tracked game mixes farming with robots.",
+      "why_now": "Grow / farm + Disaster / weather is the biggest open gap in the data (score 4.80). Grow / farm is rising at 1.66 with Grow Wings! (35,774 CCU) and Throw a Seed (20,501), and Disaster / weather is up 2.26, led by Hyper Realistic Ragdoll and [🐶PETS] Flood a House (13,212).",
       "inspired_by": [
         "Grow Wings!",
         "Throw a Seed",
-        "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]"
+        "[🐶PETS] Flood a House"
       ],
-      "differentiator": "Your crops become your workers, so growing is also how you automate.",
+      "differentiator": "The storm is the harvest event: weather decides who keeps their crops and who catches them.",
       "art_style": "simulator_bright",
       "map_style": "plot_base"
     },
     {
-      "title": "Bonk Banks for Coins 🪙",
+      "title": "Draw Faces for Robots 🤖",
       "scope": "small",
-      "genre": "Simulation · Incremental Simulator",
+      "genre": "Creative · Tycoon",
       "mechanics": [
-        "Break / mine / dig",
-        "Hit / swing / launch"
-      ],
-      "theme": "Money",
-      "hook": "Giant piggy banks sit in each zone. Bonk them with a hammer until they crack and spill coins everywhere.",
-      "core_loop": [
-        "Walk up to a bank and bonk it",
-        "Each hit chips off coins",
-        "Crack it fully for a jackpot burst",
-        "Spend coins on bigger hammers",
-        "Unlock zones with bigger, tougher banks"
-      ],
-      "twist": "Rare golden banks spawn for the whole server, and everyone who helped crack it shares the burst.",
-      "monetization": [
-        "VIP pass (214 R$ median)",
-        "2x coins multiplier",
-        "Storage pass for your coin bag",
-        "Hammer skin packs"
-      ],
-      "retention": [
-        "Server-wide golden bank events",
-        "Rebirth for permanent bonus",
-        "Daily bank streak",
-        "Zone leaderboard"
-      ],
-      "why_now": "Break / mine + Hit / swing is the second-biggest pair in new games (12 games, 130,674 CCU). Hit / swing is rising at 2.31, Break / mine at 1.59 and Money at 1.55. Hyper Realistic Ragdoll (98,935 CCU) and Block PVP (16,138) show smashing games are pulling crowds.",
-      "inspired_by": [
-        "Hyper Realistic Ragdoll",
-        "Block PVP",
-        "Clean The Ballpit!"
-      ],
-      "differentiator": "A clicker where the thing you hit is the reward, plus shared server bank breaks.",
-      "art_style": "simulator_bright",
-      "map_style": "zone_progression"
-    },
-    {
-      "title": "Fish for Mascots 🏈",
-      "scope": "medium",
-      "genre": "Sports & Racing · Sports",
-      "mechanics": [
-        "Fishing",
+        "Paint / create",
         "Collect / index"
       ],
-      "theme": "Sports",
-      "hook": "Cast into stadium lakes and reel up team mascots. Collect a full roster, then put them on the field for a match.",
+      "theme": "Robots / mechs",
+      "hook": "Robots roll off the factory line with blank screens for faces. Draw them a face, and the face you draw decides their personality and what job they get.",
       "core_loop": [
-        "Cast into a stadium lake",
-        "Reel in a mascot (bear, eagle, shark, rarer ones)",
-        "Add it to your index",
-        "Build a team of five mascots",
-        "Play a quick mascot soccer match for trophies"
+        "A blank robot rolls onto your workbench",
+        "Draw its face on the screen with simple brushes",
+        "The game reads your drawing (happy, angry, sleepy) and gives the robot a job",
+        "Robots work in your factory and earn coins",
+        "Unlock new robot bodies and add each face type to your index"
       ],
-      "twist": "Mascots have positions, so a rare goalie matters more than a rare striker for your team.",
+      "twist": "Other players vote on your faces in a quick showcase, and top-voted robots get a rare golden body.",
       "monetization": [
-        "Luck pass (249 R$ median)",
-        "Auto-reel pass",
-        "2x catch speed",
-        "VIP stadium lake"
+        "VIP pass with neon brush colours",
+        "2x coins multiplier",
+        "Stamp and sticker packs",
+        "Rare body skin products"
       ],
       "retention": [
-        "New league lake each update",
-        "Mutated mascots",
-        "Weekly mascot cup",
-        "Index completion rewards"
+        "Robot personality index",
+        "Daily 'draw this mood' prompt",
+        "Showcase voting with weekly winners",
+        "New robot body types each update"
       ],
-      "why_now": "Collect / index + Fishing is a growing pair in new games (17 games, 58,738 CCU). Collect / index is rising at 1.36 and Fishing at 1.25, and the \"___ for ___\" formula is at 2.65. Fish for Secret Animals! (20,992 CCU) and Cast For Fish! (14,903) show the formula working, and Ragdoll Soccer proves the sports side.",
+      "why_now": "Paint / create + Robots / mechs is an open gap (score 3.74). Paint / create is rising at 1.55 (31 new games, 112,874 CCU) and Robots / mechs at 1.75, with Mechs vs Kaiju's Ragdoll (12,611) and [🔨] Block Building Sandbox [PLOTS] (26,941) showing both sides land new players.",
       "inspired_by": [
-        "Fish for Secret Animals!",
-        "Cast For Fish!",
-        "Ragdoll Soccer"
+        "Draw Me! 🎨",
+        "[🔨] Block Building Sandbox [PLOTS]",
+        "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]"
       ],
-      "differentiator": "The catch is a team, not a trophy fish: what you reel up plays matches.",
+      "differentiator": "Your doodle is the robot's whole personality, so the factory is full of faces you and your friends made.",
       "art_style": "stylized",
-      "map_style": "open_world"
+      "map_style": "plot_base"
     },
     {
-      "title": "Escape the Leaking Sub 🫧",
+      "title": "Crawl for Evac 🪖",
       "scope": "large",
       "genre": "Survival · Escape",
       "mechanics": [
         "Escape / run",
         "Survive"
       ],
-      "theme": "Ocean",
-      "hook": "Your submarine is cracking at the bottom of the sea. Patch leaks, swim through flooded rooms and reach the escape pod before the air runs out.",
+      "theme": "Military / war",
+      "hook": "You wake up behind enemy lines with a radio and no weapon. Crawl, sprint and hide across a war-torn valley to reach the helicopter before it leaves.",
       "core_loop": [
-        "Wake up in a random part of the sub",
-        "Find tools and patch leaks to slow the water",
-        "Swim through flooded corridors holding your breath",
-        "Hide from things that got in through the cracks",
-        "Reach the escape pod with your crew"
+        "Spawn in a random corner of the valley",
+        "Read the radio for the evac point and timer",
+        "Sneak past searchlights, patrols and minefields",
+        "Find gear (smoke, ghillie suit, wire cutters) along the way",
+        "Reach the chopper in time to bank medals and unlock tougher maps"
       ],
-      "twist": "Each run the sub takes a different route deeper, and the deeper you start, the stranger the creatures inside.",
+      "twist": "The evac point moves when someone fires a flare, so squads have to decide whether to help or race each other.",
       "monetization": [
-        "Escape speed pass (261 R$ median)",
-        "Revive products",
-        "Flashlight and suit skins",
-        "Private server"
+        "VIP pass with a camo pack",
+        "2x medals multiplier",
+        "Starter gear developer products",
+        "Extra-life revive products"
       ],
       "retention": [
-        "New depth zone each update",
-        "Daily dive record",
-        "Crew achievements",
-        "Story chapters"
+        "New valley map each update",
+        "Daily evac challenge with modifiers",
+        "Medal ranks and squad leaderboards",
+        "Limited night-raid events"
       ],
-      "why_now": "Interior maps are rising at 1.73 and Ocean at 1.63. Escape / run is at 1.10 and the Escape subgenre at 1.30. untitled monkey game (33,647 CCU), Stay the Night (31,715) and Lifeguard Sim🌊 (26,216) show indoor survival and the ocean drawing new players.",
+      "why_now": "Escape / run + Military / war is an open gap (score 3.63). Escape / run is rising at 1.31 and Military / war at 1.60, with Voxel Wars (29,075 CCU) leading the theme. Realistic art is up 1.96 and the Escape + Survive pair already holds 73,182 CCU across 9 new games like 13 Days to Escape [ALPHA] (18,243).",
       "inspired_by": [
-        "untitled monkey game",
-        "Stay the Night",
-        "Lifeguard Sim🌊",
-        "13 Days to Escape [ALPHA]"
+        "Voxel Wars",
+        "13 Days to Escape [ALPHA]",
+        "[SURVIVAL] NIGHT WITH OPAH"
       ],
-      "differentiator": "Water level is the timer: you can see the danger rising in every room.",
+      "differentiator": "No shooting: it is a stealth escape on a war map, so it plays like a horror chase with soldiers instead of monsters.",
       "art_style": "realistic",
-      "map_style": "interior"
+      "map_style": "open_world"
     },
     {
-      "title": "+1 Breath Per Dive 🤿",
+      "title": "+1 Magnet Pull 🧲",
       "scope": "small",
-      "genre": "Simulation · Incremental Simulator",
+      "genre": "Simulation · Incremental",
       "mechanics": [
         "+1 stat per action",
-        "Fishing"
+        "Collect / index"
       ],
-      "theme": "Ocean",
-      "hook": "Every dive gives you +1 breath. More breath means you can swim deeper to rarer treasure and sea creatures.",
+      "theme": "Robots / mechs",
+      "hook": "You are a scrap robot with a magnet for a hand. Every step adds +1 pull, and stronger pull drags in bigger junk: cans, bikes, cars, then whole ships.",
       "core_loop": [
-        "Dive off the dock",
-        "Gain +1 breath per second underwater",
-        "Grab treasure before you run out",
-        "Spend coins on fins and tanks",
-        "Rebirth to dive in a new ocean"
+        "Walk around the scrapyard to gain +1 pull per step",
+        "Point your magnet at junk to drag it in",
+        "Bring junk to the crusher for cash",
+        "Spend cash on bigger magnets and faster legs",
+        "Rebirth to unlock the next yard (harbour, airport, space station)"
       ],
-      "twist": "Halfway down, giant sea creatures start chasing you, so a big breath stat isn't enough; you need speed too.",
+      "twist": "Magnets pull on other players too, so strong players can yank weaker ones across the map for a laugh.",
       "monetization": [
-        "2x breath multiplier",
-        "Auto-dive pass",
-        "Storage pass for treasure",
-        "VIP dock"
+        "2x pull multiplier",
+        "Auto-walk pass",
+        "Storage pass for more junk",
+        "Speed pass"
       ],
       "retention": [
-        "New ocean world each update",
-        "Rebirth with pets",
-        "Depth leaderboard",
-        "Daily treasure chest"
+        "Junk index for every yard",
+        "Rebirth worlds",
+        "Daily heaviest-pull leaderboard",
+        "New yard each update"
       ],
-      "why_now": "The \"+1 ___\" formula is rising at 1.33 with 34 new games, +1 stat per action at 1.26, and Ocean at 1.63. [W3] +1 Scary Evolution (8,852 CCU), [W3🌍] +1 Heat a Knife (7,719) and Lifeguard Sim🌊 (26,216) show both work for new games.",
+      "why_now": "+1 stat per action + Robots / mechs is an open gap (score 3.38). The \"+1 ___\" title formula is rising at 1.55 across 43 new games, the +1 mechanic at 1.40 with [🌍W5] +1 Jutsu Evolution (11,571 CCU), and Robots / mechs at 1.75. Giant / huge is up 2.25, which fits pulling bigger and bigger objects.",
       "inspired_by": [
-        "[W3] +1 Scary Evolution",
-        "[W3🌍] +1 Heat a Knife",
-        "Lifeguard Sim🌊"
+        "[🌍W5] +1 Jutsu Evolution",
+        "[W5🌍] +1 Heat a Knife",
+        "Sweep The Moon 🌕"
       ],
-      "differentiator": "Depth is the progression bar, so you can see exactly how far you got.",
+      "differentiator": "The stat changes what you can grab, so progress is shown by the size of the junk flying at you.",
       "art_style": "simulator_bright",
       "map_style": "zone_progression"
     },
     {
-      "title": "Sculpt a Giant Statue 🗿",
-      "scope": "small",
-      "genre": "Simulation · Sandbox",
+      "title": "Reel Tanks for Medals ⚓",
+      "scope": "medium",
+      "genre": "Simulation · Fishing",
       "mechanics": [
-        "Paint / create",
-        "Break / mine / dig"
+        "Fishing",
+        "Collect / index"
       ],
-      "theme": "Giant / huge",
-      "hook": "Get a huge block of stone and chip it into a giant statue. The town votes, and the best statue gets placed in the square.",
+      "theme": "Military / war",
+      "hook": "The sea floor is a sunken battlefield. Cast a heavy hook from your salvage boat and reel up old tanks, jets and submarines for your war museum.",
       "core_loop": [
-        "Pick a stone block size",
-        "Chip it down with chisels and hammers",
-        "Paint and polish it",
-        "Show it to the server for a vote",
-        "Win stone and tools for a bigger block next time"
+        "Sail to a wreck zone",
+        "Cast and win the reel fight against the weight of the wreck",
+        "Haul up tanks, jets or subs of different rarities",
+        "Display them in your museum for visitors and cash",
+        "Upgrade hooks and boats to reach deeper wreck zones"
       ],
-      "twist": "Your statue stays in your plot and grows a little bigger every time it wins.",
+      "twist": "Some wrecks still work: reel up a live tank and you can drive it around the docks.",
       "monetization": [
-        "VIP pass (99 R$ median)",
-        "2x stone multiplier",
-        "Tool packs",
-        "Gold paint"
+        "2x cash multiplier",
+        "Luck pass for rare wrecks",
+        "Auto-reel pass",
+        "VIP boat skin"
       ],
       "retention": [
-        "Weekly statue contest",
-        "New stone types",
-        "Server gallery",
-        "Friends build mode"
+        "Wreck index by era",
+        "Museum visitors earn offline",
+        "Deeper zones each update",
+        "Weekly rare-wreck event"
       ],
-      "why_now": "Paint / create is rising at 1.72 and Giant / huge at 2.22 (up 0.47 this week). Voxel / blocky art is the fastest rising art style at 2.45. [🔨] Block Building Sandbox [PLOTS] (22,223 CCU) and 🌳 Build Outdoor Houses! (36,553) show build-and-show games are pulling crowds.",
+      "why_now": "Military / war is rising at 1.60 and Ocean / pirates at 1.60, while Fishing holds 1.19 with Fish for Secret Animals! (23,551 CCU) and [🏞️ UPDATE] River Hunter (22,902). Voxel Wars (29,075) shows military pulls crowds, and Collect / index is up 1.42.",
       "inspired_by": [
-        "[🔨] Block Building Sandbox [PLOTS]",
-        "🌳 Build Outdoor Houses!",
-        "[🎨] Draw My Avatar"
+        "Fish for Secret Animals!",
+        "[🏞️ UPDATE] River Hunter",
+        "Voxel Wars"
       ],
-      "differentiator": "Creation by carving away, which feels different from block placing.",
+      "differentiator": "You fish for vehicles instead of animals, and the best catches become drivable.",
+      "art_style": "stylized",
+      "map_style": "zone_progression"
+    },
+    {
+      "title": "Mine Planets for Pets 🪐",
+      "scope": "medium",
+      "genre": "Simulation · Mining",
+      "mechanics": [
+        "Break / mine / dig",
+        "Collect / index"
+      ],
+      "theme": "Space",
+      "hook": "Every planet is a voxel ball with alien pets frozen inside. Mine it layer by layer to the core to free them before other players get there.",
+      "core_loop": [
+        "Land on a voxel planet",
+        "Mine blocks with your drill to dig toward the core",
+        "Free alien pets trapped in pockets of ice",
+        "Pets boost your mining speed and earn coins",
+        "Fly to a bigger planet with rarer pets"
+      ],
+      "twist": "The whole server mines the same planet, so it shrinks in real time until the core cracks open for a rare pet drop.",
+      "monetization": [
+        "2x mining multiplier",
+        "Luck pass for rare pets",
+        "Storage pass for more pet slots",
+        "VIP drill skin"
+      ],
+      "retention": [
+        "Alien pet index",
+        "Planet resets every few minutes",
+        "New solar system each update",
+        "Core-crack server events"
+      ],
+      "why_now": "Voxel / blocky art is the fastest-rising art style (2.29) with One Block Horrors But Gun (45,754) and [UPDATE] Hide & Block⛏️ (20,640). Break / mine / dig is rising at 1.72 and Space at 2.27, led by Throw An Egg Into Space (44,147).",
+      "inspired_by": [
+        "[UPDATE] Hide & Block⛏️",
+        "Drill to Earth’s Core 🌎",
+        "Throw An Egg Into Space"
+      ],
+      "differentiator": "The shared planet shrinking under everyone's drills turns a solo grind into a server race.",
       "art_style": "voxel_blocky",
+      "map_style": "zone_progression"
+    },
+    {
+      "title": "Be a Ghost Mailman 👻",
+      "scope": "medium",
+      "genre": "Horror · Story",
+      "mechanics": [
+        "Escape / run",
+        "Survive"
+      ],
+      "theme": "Horror",
+      "hook": "You deliver letters in an apartment block at night. Every floor has a tenant who should not be there, and some letters are addressed to you.",
+      "core_loop": [
+        "Pick up the night's mail bag",
+        "Find the right door on each floor",
+        "Read the clues on envelopes to spot which tenants are dangerous",
+        "Run and hide when a wrong door opens",
+        "Finish the route to unlock the next chapter"
+      ],
+      "twist": "Letters change between runs, so the safe door one night is the deadly one the next.",
+      "monetization": [
+        "VIP pass with a lantern skin",
+        "Revive products",
+        "Chapter skip product",
+        "Cosmetic uniforms"
+      ],
+      "retention": [
+        "New chapter each update",
+        "Daily cursed-letter route",
+        "Story collectibles",
+        "Co-op runs with friends"
+      ],
+      "why_now": "Interiors are the fastest-rising map style (1.73) and Horror is up 1.59, led by Horror Stories [The Hob] (54,952 CCU) and [KEIS] untitled monkey game (48,786). Story is rising at 1.56, and the \"Be a ___\" formula is up 1.26 (+0.27 this week).",
+      "inspired_by": [
+        "Horror Stories [The Hob]",
+        "[KEIS] untitled monkey game",
+        "[🚇] Find The Anomaly"
+      ],
+      "differentiator": "Reading envelopes is the survival skill, so it plays like a spot-the-anomaly game with a chase.",
+      "art_style": "dark_gritty",
+      "map_style": "interior"
+    },
+    {
+      "title": "Haul Freight for Orbit 🛰️",
+      "scope": "large",
+      "genre": "Tycoon · Space",
+      "mechanics": [
+        "Tycoon / base building",
+        "Hit / swing / launch"
+      ],
+      "theme": "Space",
+      "hook": "Build a space elevator from your base on the ground and haul freight up it. Every floor you add reaches higher into the sky, until you reach orbit.",
+      "core_loop": [
+        "Load freight crates at your base",
+        "Send them up your elevator to earn cash on delivery",
+        "Build new floors and stronger cables",
+        "Meteors hit at random: patch cracks or lose floors",
+        "Reach orbit to unlock a space station and a second elevator"
+      ],
+      "twist": "Players can fire spare crates at rival elevators with a launch cannon to knock off floors.",
+      "monetization": [
+        "Storage pass for more crates",
+        "2x delivery multiplier",
+        "Auto-load pass",
+        "Meteor shield products"
+      ],
+      "retention": [
+        "Altitude leaderboard",
+        "Space station unlocks",
+        "Offline deliveries",
+        "Meteor-storm events"
+      ],
+      "why_now": "Space is rising at 2.27 with Throw An Egg Into Space (44,147 CCU) and Road to Area 51 (19,703). Tycoon / base building is up 1.18 across 100 new games (302,832 CCU), Hit / swing / launch at 2.41, and Disaster / weather at 2.26 for the meteor strikes.",
+      "inspired_by": [
+        "Throw An Egg Into Space",
+        "Road to Area 51",
+        "🌳 Build Outdoor Houses!"
+      ],
+      "differentiator": "Your tycoon grows straight up into the sky, so everyone can see who is winning from anywhere on the map.",
+      "art_style": "stylized",
       "map_style": "plot_base"
     },
     {
-      "title": "Shoot Piñatas for Candy 🪅",
+      "title": "Grow Players for the Cup 🏆",
       "scope": "medium",
-      "genre": "Shooter · Arena",
+      "genre": "Sports · Simulation",
       "mechanics": [
-        "Shooter",
+        "Grow / farm",
         "Collect / index"
       ],
-      "theme": "Giant / huge",
-      "hook": "Piñatas float over the arena and get bigger every wave. Shoot them open with candy blasters and grab the drops before others do.",
+      "theme": "Sports",
+      "hook": "Plant seeds that grow into soccer players. Water them into stars, then field your homegrown team in quick matches against other farms.",
       "core_loop": [
-        "Spawn with a candy blaster",
-        "Shoot the piñatas floating overhead",
-        "Grab the candy and rare toys that drop",
-        "Fill your toy index",
-        "Unlock new blasters"
+        "Plant player seeds on your plot",
+        "Water and fertilise to grow their stats",
+        "Harvest players and add them to your squad",
+        "Play short matches against other players' teams",
+        "Win cups to buy rarer seeds"
       ],
-      "twist": "Giant boss piñatas burst into a rush where everyone scrambles, so one lucky grab can flip the round.",
+      "twist": "Seeds can mutate, so you might grow a giant goalkeeper or a golden striker.",
       "monetization": [
-        "VIP pass (249 R$ median)",
-        "2x candy multiplier",
-        "Blaster skins",
-        "Luck pass for rare toys"
+        "Luck pass for mutations",
+        "2x growth multiplier",
+        "Storage pass for more squad slots",
+        "Rare seed products"
       ],
       "retention": [
-        "Index completion rewards",
-        "Weekly giant piñata event",
-        "New blasters each update",
-        "Arena leaderboard"
+        "Player index with mutations",
+        "Weekly cup tournaments",
+        "Offline growth",
+        "New positions and kits each update"
       ],
-      "why_now": "Shooter is rising at 1.31 and Collect / index at 1.36, while Giant / huge is at 2.22 (up 0.47 this week). Arena maps are rising at 1.23. One Block Horrors But Gun (45,754 CCU), Voxel Wars (26,892) and Shoot Arrows For Animals show shooting for loot is working now.",
+      "why_now": "Grow / farm + Sports is an open gap (score 4.18). Grow / farm is rising at 1.66 with Grow Wings! (35,774) and Throw a Seed (20,501), and Ragdoll Soccer (39,268 at 54 days) and [❄️] Slap Volleyball! (20,683) show sports games pulling new players.",
       "inspired_by": [
-        "One Block Horrors But Gun",
-        "Voxel Wars",
-        "Shoot Arrows For Animals"
+        "Ragdoll Soccer",
+        "Throw a Seed",
+        "Grow Wings!"
       ],
-      "differentiator": "A friendly shooter: you shoot the loot, not players.",
+      "differentiator": "Your team is something you farm, so every squad is different and mutations make for funny matches.",
       "art_style": "simulator_bright",
-      "map_style": "arena"
-    },
-    {
-      "title": "Bowl Cars for Strikes 🎳",
-      "scope": "large",
-      "genre": "Sports & Racing · Vehicle Sim",
-      "mechanics": [
-        "Hit / swing / launch",
-        "Race / drive"
-      ],
-      "theme": "Giant / huge",
-      "hook": "Drive a car down a giant bowling lane and crash into huge pins. Real crash physics decide how many fall.",
-      "core_loop": [
-        "Pick a car and drive down the lane",
-        "Hit a ramp or boost for speed",
-        "Smash into giant pins",
-        "Score strikes for cash",
-        "Buy heavier cars and bigger lanes"
-      ],
-      "twist": "Pins get heavier every frame, and players can team up and crash side by side for a combo strike.",
-      "monetization": [
-        "VIP garage (186 R$ median)",
-        "2x cash multiplier",
-        "Car packs",
-        "Lane skins"
-      ],
-      "retention": [
-        "Weekly bowling league",
-        "New lanes each update",
-        "Damage leaderboard",
-        "Friends combo mode"
-      ],
-      "why_now": "Hit / swing + Race / drive is the biggest pair in new games (13 games, 173,127 CCU). Hit / swing is rising at 2.31 and the Physics Sim subgenre at 2.61. Crash Engine (35,930 CCU) and BloxNG [CRASH PHYSICS] 💥 (24,539) show crash physics pulling crowds.",
-      "inspired_by": [
-        "Crash Engine",
-        "BloxNG [CRASH PHYSICS] 💥",
-        "Hyper Realistic Ragdoll"
-      ],
-      "differentiator": "Crash physics given a clear goal and score: knock the pins down.",
-      "art_style": "realistic",
-      "map_style": "arena"
+      "map_style": "plot_base"
     }
   ]
 }
