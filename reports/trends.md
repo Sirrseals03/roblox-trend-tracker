@@ -1,6 +1,6 @@
-# Uprising trends — 2026-12-05
+# Uprising trends — 2026-12-06
 
-5,622 games tracked · 827 are 60 days old or less and hold 25% of CCU.
+6,029 games tracked · 890 are 60 days old or less and hold 24% of CCU.
 
 Momentum = a category's share of young-game CCU divided by its share of all CCU. Above 1 means new games in it are outperforming its size: it's rising.
 
@@ -8,90 +8,88 @@ Momentum = a category's share of young-game CCU divided by its share of all CCU.
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Hit / swing / launch | 2.31x | high (momentum up 0.26 this week) | 82 | 495,548 | 212 | Hyper Realistic Ragdoll (98,935) |
-| Grow / farm | 1.64x | high (44 new games, spread out) | 44 | 176,271 | 221 | คนใต้เนทีฟ - Native Southerner [เปิดแล้ว!] (31,778) |
-| Paint / create | 1.72x | high (28 new games, spread out) | 28 | 96,079 | 126 | [🔨] Block Building Sandbox [PLOTS] (22,223) |
-| Break / mine / dig | 1.59x | medium (51 new games, top one 45% of their CCU) | 51 | 218,106 | 204 | Hyper Realistic Ragdoll (98,935) |
-| Collect / index | 1.36x | high (73 new games, spread out) | 73 | 217,094 | 343 | Grow Wings! (24,100) |
-| Shooter | 1.31x | high (46 new games, spread out) | 46 | 311,245 | 299 | Hyper Realistic Ragdoll (98,935) |
-| +1 stat per action | 1.26x | high (40 new games, spread out) | 40 | 96,249 | 239 | FIGHT 999999 NOOBS (10,739) |
-| Fishing | 1.25x | high (30 new games, spread out) | 30 | 116,853 | 124 | คนใต้เนทีฟ - Native Southerner [เปิดแล้ว!] (31,778) |
-| Tycoon / base building | 1.15x | high (93 new games, spread out) | 93 | 282,961 | 677 | 🌳 Build Outdoor Houses! (36,553) |
-| Escape / run | 1.1x | high (34 new games, spread out) | 34 | 109,509 | 327 | untitled monkey game (33,647) |
-| Sell / run a shop | 1.16x | high (31 new games, spread out) | 31 | 73,883 | 154 | [💈] Barber Empire (15,325) |
-| Race / drive | 1.07x | high (76 new games, spread out) | 76 | 321,532 | 391 | Hyper Realistic Ragdoll (98,935) |
+| Hit / swing / launch | 2.41x | high (momentum up 0.32 this week) | 86 | 543,025 | 223 | Hyper Realistic Ragdoll (115,035) |
+| Grow / farm | 1.66x | high (49 new games, spread out) | 49 | 200,787 | 239 | Grow Wings! (35,774) |
+| Break / mine / dig | 1.72x | high (56 new games, spread out) | 56 | 264,666 | 222 | Hyper Realistic Ragdoll (115,035) |
+| Paint / create | 1.55x | high (31 new games, spread out) | 31 | 112,874 | 136 | [🔨] Block Building Sandbox [PLOTS] (26,941) |
+| Collect / index | 1.42x | high (momentum up 0.28 this week) | 76 | 259,229 | 366 | Grow Wings! (35,774) |
+| +1 stat per action | 1.4x | high (47 new games, spread out) | 47 | 119,517 | 261 | [🌍W5] +1 Jutsu Evolution (11,571) |
+| Escape / run | 1.31x | high (44 new games, spread out) | 44 | 165,987 | 366 | [KEIS] untitled monkey game (48,786) |
+| Shooter | 1.31x | high (47 new games, spread out) | 47 | 343,608 | 318 | Hyper Realistic Ragdoll (115,035) |
+| Fishing | 1.19x | high (32 new games, spread out) | 32 | 122,115 | 132 | คนใต้เนทีฟ - Native Southerner [เปิดแล้ว!] (28,670) |
+| Tycoon / base building | 1.18x | high (100 new games, spread out) | 100 | 302,832 | 721 | Voxel Wars (29,075) |
+| Race / drive | 1.17x | high (83 new games, spread out) | 83 | 393,244 | 420 | Hyper Realistic Ragdoll (115,035) |
+| Trading | 1.26x | medium (11 new games, top one 55% of their CCU; momentum up 0.29 this week) | 11 | 51,852 | 75 | คนใต้เนทีฟ - Native Southerner [เปิดแล้ว!] (28,670) |
 
 ## Rising themes
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Space | 2.15x | high (18 new games, spread out) | 18 | 122,444 | 81 | Throw An Egg Into Space (51,227) |
-| Giant / huge | 2.22x | medium (36 new games, top one 48% of their CCU; momentum up 0.47 this week) | 36 | 207,156 | 134 | Hyper Realistic Ragdoll (98,935) |
-| Disaster / weather | 2.19x | low (one game holds 73% of new-game CCU) | 16 | 134,693 | 71 | Hyper Realistic Ragdoll (98,935) |
-| Robots / mechs | 1.62x | high (10 new games, spread out) | 10 | 35,715 | 27 | Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE] (11,240) |
-| Ocean / pirates | 1.63x | high (momentum up 0.39 this week) | 24 | 98,859 | 113 | คนใต้เนทีฟ - Native Southerner [เปิดแล้ว!] (31,778) |
-| Fantasy / medieval | 1.6x | high (momentum up 0.48 this week) | 16 | 81,924 | 117 | Grow Wings! (24,100) |
-| Military / war | 1.52x | high (21 new games, spread out) | 21 | 98,636 | 133 | Voxel Wars (26,892) |
-| Money / rich | 1.55x | medium (momentum down 0.44 this week) | 86 | 208,606 | 412 | Throw a Seed (17,965) |
-| Horror | 1.37x | high (35 new games, spread out) | 35 | 143,672 | 270 | Horror Stories [The Hob] (34,103) |
-| Seasonal / holiday | 1.21x | high (momentum up 0.22 this week) | 40 | 89,285 | 160 | [WINTER] Dummy Lab❄️ (14,344) |
-| Vehicles | 1.15x | high (75 new games, spread out) | 75 | 295,282 | 318 | Hyper Realistic Ragdoll (98,935) |
-| Prison / police | 1.11x | high (12 new games, spread out) | 12 | 36,062 | 78 | 13 Days to Escape [ALPHA] (12,296) |
+| Space | 2.27x | high (momentum up 0.67 this week) | 19 | 153,275 | 88 | [KEIS] untitled monkey game (48,786) |
+| Giant / huge | 2.25x | medium (36 new games, top one 50% of their CCU) | 36 | 229,352 | 140 | Hyper Realistic Ragdoll (115,035) |
+| Disaster / weather | 2.26x | low (one game holds 67% of new-game CCU) | 18 | 170,791 | 80 | Hyper Realistic Ragdoll (115,035) |
+| Robots / mechs | 1.75x | high (11 new games, spread out) | 11 | 49,625 | 27 | Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE] (12,611) |
+| Military / war | 1.6x | high (21 new games, spread out) | 21 | 113,004 | 143 | Voxel Wars (29,075) |
+| Horror | 1.59x | high (momentum up 0.22 this week) | 42 | 215,867 | 300 | Horror Stories [The Hob] (54,952) |
+| Money / rich | 1.55x | high (93 new games, spread out) | 93 | 217,813 | 448 | Throw a Seed (20,501) |
+| Fantasy / medieval | 1.62x | high (momentum up 0.53 this week) | 15 | 86,760 | 117 | Grow Wings! (35,774) |
+| Ocean / pirates | 1.6x | high (momentum up 0.46 this week) | 27 | 99,215 | 118 | คนใต้เนทีฟ - Native Southerner [เปิดแล้ว!] (28,670) |
+| Vehicles | 1.26x | high (79 new games, spread out) | 79 | 361,006 | 341 | Hyper Realistic Ragdoll (115,035) |
+| Prison / police | 1.19x | high (16 new games, spread out) | 16 | 43,990 | 88 | 13 Days to Escape [ALPHA] (18,243) |
+| Animals | 1.12x | high (momentum up 0.44 this week) | 66 | 631,533 | 325 | Snipe For Animals (198,103) |
 
 ## Rising title formulas
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| "___ for ___" (Swing for Eggs) | 2.65x | low (only 4 new games; one game holds 85% of new-game CCU) | 4 | 236,548 | 52 | Snipe For Animals (200,571) |
-| "+1 ___" | 1.33x | high (34 new games, spread out) | 34 | 71,740 | 191 | [W3] +1 Scary Evolution (8,852) |
-| [UPDATE] tag prefix | 1.15x | high (momentum up 0.30 this week) | 102 | 295,105 | 429 | [UPD3] Anime Pixel Legends (23,999) |
-| "Be a ___" | 1.19x | medium (5 new games, top one 32% of their CCU; momentum up 0.20 this week) | 5 | 10,731 | 28 | Be a Snake [NEW] (3,462) |
+| "___ for ___" (Swing for Eggs) | 2.7x | low (one game holds 81% of new-game CCU) | 6 | 244,222 | 54 | Snipe For Animals (198,103) |
+| "+1 ___" | 1.55x | high (43 new games, spread out) | 43 | 98,325 | 210 | [🌍W5] +1 Jutsu Evolution (11,571) |
+| [UPDATE] tag prefix | 1.17x | high (121 new games, spread out) | 121 | 388,566 | 502 | [UPD3] Anime Pixel Legends (36,546) |
+| "Be a ___" | 1.26x | medium (6 new games, top one 39% of their CCU; momentum up 0.27 this week) | 6 | 15,461 | 29 | Be a Sniper! [JAPAN! 👹] (6,060) |
 
 ## Rising subgenres
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Physics Sim | 2.61x | high (47 new games, spread out) | 47 | 298,077 | 102 | Hyper Realistic Ragdoll (98,935) |
-| Sandbox | 1.57x | high (22 new games, spread out) | 22 | 100,296 | 122 | 🌳 Build Outdoor Houses! (36,553) |
-| Story | 1.62x | medium (14 new games, top one 56% of their CCU; momentum up 0.30 this week) | 14 | 61,186 | 98 | Horror Stories [The Hob] (34,103) |
-| Vehicle Sim | 1.43x | high (41 new games, spread out) | 41 | 142,168 | 208 | BloxNG [CRASH PHYSICS] 💥 (24,539) |
-| Escape | 1.3x | high (29 new games, spread out) | 29 | 122,876 | 183 | NIGHT WITH OPAH (23,122) |
-| Incremental Simulator | 1.18x | high (134 new games, spread out) | 134 | 330,232 | 652 | Clean The Ballpit! (28,716) |
-| Coloring & Drawing | 1.28x | medium (5 new games, top one 37% of their CCU) | 5 | 22,195 | 38 | [🎨] Draw My Avatar (8,263) |
-| Idle | 1.15x | high (10 new games, spread out) | 10 | 8,224 | 27 | Don’t Miss Your Flight! ✈️ (3,628) |
-| Tycoon | 1.15x | high (momentum up 0.29 this week) | 125 | 651,421 | 739 | Snipe For Animals (200,571) |
-| Battlegrounds & Fighting | 1.11x | high (44 new games, spread out) | 44 | 202,364 | 369 | Half Punch (39,677) |
-| Childhood Game | 1.28x | low (only 4 new games) | 4 | 28,286 | 33 | [UPDATE] Hide & Block⛏️ (15,462) |
-| Turn-based RPG | 1.46x | low (one game holds 75% of new-game CCU) | 5 | 32,061 | 20 | [UPD3] Anime Pixel Legends (23,999) |
+| Physics Sim | 2.75x | high (51 new games, spread out) | 51 | 348,096 | 111 | Hyper Realistic Ragdoll (115,035) |
+| Sandbox | 1.52x | high (22 new games, spread out) | 22 | 96,677 | 126 | [🔨] Block Building Sandbox [PLOTS] (26,941) |
+| Vehicle Sim | 1.49x | high (44 new games, spread out) | 44 | 162,507 | 219 | BloxNG [CRASH PHYSICS] 💥 (33,888) |
+| Incremental Simulator | 1.24x | high (147 new games, spread out) | 147 | 376,480 | 693 | Clean The Ballpit! (31,143) |
+| Escape | 1.33x | high (29 new games, spread out) | 29 | 160,262 | 193 | [SURVIVAL] NIGHT WITH OPAH (32,400) |
+| Story | 1.56x | low (one game holds 81% of new-game CCU) | 16 | 68,041 | 117 | Horror Stories [The Hob] (54,952) |
+| Idle | 1.2x | high (12 new games, spread out) | 12 | 11,872 | 30 | Don’t Miss Your Flight! ✈️ (4,538) |
+| Turn-based RPG | 1.61x | low (one game holds 76% of new-game CCU) | 5 | 48,374 | 20 | [UPD3] Anime Pixel Legends (36,546) |
+| Battlegrounds & Fighting | 1.12x | high (50 new games, spread out) | 50 | 257,921 | 401 | Half Punch (52,006) |
+| Childhood Game | 1.33x | low (only 4 new games; one game holds 60% of new-game CCU) | 4 | 34,289 | 34 | [UPDATE] Hide & Block⛏️ (20,640) |
+| Tycoon | 1.1x | high (momentum up 0.30 this week) | 132 | 654,029 | 790 | Snipe For Animals (198,103) |
+| Runner | 1.3x | low (only 4 new games; one game holds 76% of new-game CCU) | 4 | 21,463 | 28 | DONT SPLASH (16,360) |
 
 ## Rising art styles
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Voxel / blocky | 2.45x | high (21 new games, spread out) | 21 | 221,035 | 51 | One Block Horrors But Gun (45,754) |
-| Realistic | 1.84x | high (62 new games, spread out) | 62 | 418,111 | 151 | Crash Engine (35,930) |
-| Bright simulator | 1.12x | high (80 new games, spread out) | 80 | 718,103 | 235 | Snipe For Animals (200,571) |
-| Low poly | 1.12x | medium (8 new games, top one 41% of their CCU) | 8 | 27,194 | 20 | Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE] (11,240) |
+| Voxel / blocky | 2.5x | high (21 new games, spread out) | 21 | 235,093 | 52 | [🎄] 100 Miles Down the River (48,676) |
+| Realistic | 1.92x | high (63 new games, spread out) | 63 | 454,032 | 153 | Realistic Ragdoll Traps (50,481) |
+| Low poly | 1.11x | medium (7 new games, top one 39% of their CCU) | 7 | 32,731 | 20 | Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE] (12,611) |
 
 ## Rising map styles
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Hub + zones / worlds | 1.67x | high (149 new games, spread out) | 149 | 676,455 | 913 | Snipe For Animals (200,571) |
-| Interiors / corridors | 1.73x | high (65 new games, spread out) | 65 | 382,458 | 184 | Horror Stories [The Hob] (34,103) |
-| Arena / battleground | 1.23x | high (105 new games, spread out) | 105 | 542,929 | 612 | Hyper Realistic Ragdoll (98,935) |
-| Linear course / stages | 1.06x | high (80 new games, spread out) | 80 | 236,891 | 874 | One Block Horrors But Gun (45,754) |
+| Hub + zones / worlds | 1.71x | high (168 new games, spread out) | 168 | 755,086 | 987 | Snipe For Animals (198,103) |
+| Interiors / corridors | 1.72x | high (64 new games, spread out) | 64 | 452,093 | 188 | Horror Stories [The Hob] (54,952) |
+| Linear course / stages | 1.2x | high (86 new games, spread out) | 86 | 305,475 | 934 | [🎄] 100 Miles Down the River (48,676) |
+| Arena / battleground | 1.23x | high (111 new games, spread out) | 111 | 650,440 | 655 | Hyper Realistic Ragdoll (115,035) |
 
 ## Untapped combinations (rising mechanic x strong theme, no tracked game)
 
 | Mechanic | Theme | Score |
 |---|---|---|
-| Paint / create | Horror | 5.23 |
-| Grow / farm | Disaster / weather | 4.56 |
-| Paint / create | Robots / mechs | 3.89 |
-| Grow / farm | Sports | 3.74 |
-| Grow / farm | Prison / police | 3.15 |
-| Escape / run | Military / war | 3.01 |
-| +1 stat per action | Robots / mechs | 2.85 |
-| Fishing | Robots / mechs | 2.83 |
-| Fishing | Prison / police | 2.4 |
+| Grow / farm | Disaster / weather | 4.8 |
+| Grow / farm | Sports | 4.18 |
+| Paint / create | Robots / mechs | 3.74 |
+| Escape / run | Military / war | 3.63 |
+| +1 stat per action | Robots / mechs | 3.38 |
+| Grow / farm | Prison / police | 3.29 |
+| Fishing | Robots / mechs | 2.87 |
+| Fishing | Prison / police | 2.36 |
