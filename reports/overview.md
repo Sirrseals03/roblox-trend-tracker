@@ -1,94 +1,94 @@
-# Market overview — through 2026-12-05
+# Market overview — through 2026-12-06
 
 ## Last 7 days
 
-7 days of data · whole market (same games) -6% · 7,620,005,065 visits · 13 new games launched, holding 0.3% of CCU
+7 days of data · whole market (same games) -6% · 7,808,297,485 visits · 12 new games launched, holding 0.3% of CCU
 
 ### Genres (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Roleplay & Avatar Sim | +18% | | Entertainment | -25% |
-| RPG | +5% | | Sports & Racing | -21% |
-| Strategy | +2% | | Party & Casual | -14% |
-| Social | -1% | | Puzzle | -14% |
-| Shooter | -4% | | Adventure | -14% |
-|  |  | | Survival | -13% |
+| Roleplay & Avatar Sim | +27% | | Entertainment | -25% |
+| RPG | +14% | | Sports & Racing | -22% |
+| Strategy | -2% | | Party & Casual | -16% |
+| Social | -2% | | Survival | -15% |
+|  |  | | Puzzle | -14% |
+|  |  | | Action | -14% |
 
 ### Mechanics (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Raise / pet care | +77% | | Dice / cards | -32% |
-| Forge / craft | +11% | | Party / minigames | -26% |
-| Tower defense | +4% | | Collect / index | -21% |
-| Cook / serve | +2% | | Paint / create | -20% |
-| Hatch / gacha | +1% | | Hit / swing / launch | -19% |
-| Fishing | +1% | | Quiz / guess | -16% |
+| Raise / pet care | +103% | | Dice / cards | -32% |
+| Steal / raid | +2% | | Party / minigames | -26% |
+| Forge / craft | +1% | | Collect / index | -25% |
+| Hatch / gacha | +1% | | Hit / swing / launch | -24% |
+| Cook / serve | -1% | | Sell / run a shop | -20% |
+| Fight / battle | -1% | | Quiz / guess | -20% |
 
 ### Themes (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Space | +5% | | Toys / plush | -54% |
-| Eggs | +3% | | Ocean / pirates | -29% |
-| Superheroes / powers | +2% | | Dinosaurs | -28% |
-| Anime | -0% | | Music / dance | -24% |
-| Jungle / nature | -3% | | Fantasy / medieval | -23% |
-| Animals | -4% | | Sports | -23% |
+| Eggs | +4% | | Toys / plush | -56% |
+| Food / candy | +4% | | Ocean / pirates | -36% |
+| Anime | -1% | | Dinosaurs | -30% |
+|  |  | | Money / rich | -28% |
+|  |  | | Music / dance | -27% |
+|  |  | | Sports | -24% |
 
 ### New games gaining the most (30 days old or less)
 
-- Snipe For Animals: 0 → 94,766 CCU
-- One Block Horrors But Gun: 0 → 56,066 CCU
-- Steal with Spider Arms🕷️: 0 → 39,056 CCU
-- Throw An Egg Into Space: 0 → 30,049 CCU
-- Lifeguard Sim🌊: 0 → 25,552 CCU
-- [KEIS] untitled monkey game: 16,907 → 41,136 CCU
+- Snipe For Animals: 0 → 125,410 CCU
+- Throw An Egg Into Space: 0 → 46,030 CCU
+- Steal with Spider Arms🕷️: 8,367 → 40,846 CCU
+- Horror Stories [The Hob]: 0 → 29,573 CCU
+- Realistic Ragdoll Traps: 0 → 27,303 CCU
+- Lifeguard Sim🌊: 0 → 26,254 CCU
 
 ## Last 30 days
 
-30 days of data · whole market (same games) -19% · 31,767,147,880 visits · 150 new games launched, holding 7.7% of CCU
+30 days of data · whole market (same games) -18% · 32,113,821,333 visits · 148 new games launched, holding 8.0% of CCU
 
 ### Genres (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Roleplay & Avatar Sim | +30% | | Sports & Racing | -35% |
-| Social | +1% | | Survival | -30% |
-| RPG | +1% | | Simulation | -29% |
-| Shopping | -7% | | Adventure | -25% |
-| Shooter | -9% | | Obby & Platformer | -25% |
-| Entertainment | -12% | | Party & Casual | -24% |
+| Roleplay & Avatar Sim | +41% | | Sports & Racing | -36% |
+| RPG | +5% | | Survival | -32% |
+| Social | +1% | | Simulation | -30% |
+| Shooter | -4% | | Adventure | -27% |
+| Shopping | -8% | | Obby & Platformer | -26% |
+| Entertainment | -12% | | Action | -24% |
 
 ### Mechanics (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Raise / pet care | +163% | | Paint / create | -57% |
-| Forge / craft | +11% | | +1 stat per action | -53% |
-| Break / mine / dig | +0% | | Quiz / guess | -52% |
-| Job / shift | -0% | | Sell / run a shop | -38% |
-| Tower defense | -1% | | Dice / cards | -36% |
-| Fishing | -2% | | Collect / index | -35% |
+| Raise / pet care | +213% | | +1 stat per action | -54% |
+| Forge / craft | +6% | | Paint / create | -52% |
+| Tower defense | +3% | | Quiz / guess | -51% |
+| Job / shift | -3% | | Sell / run a shop | -40% |
+| Fishing | -3% | | Dice / cards | -37% |
+| Break / mine / dig | -4% | | Collect / index | -35% |
 
 ### Themes (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Disaster / weather | +111% | | Robots / mechs | -62% |
-| Jungle / nature | +20% | | Space | -53% |
-| Giant / huge | +12% | | Toys / plush | -44% |
-| Ancient / pyramids | +6% | | Money / rich | -41% |
-| Memes / noob | -9% | | Brainrot | -39% |
-| Food / candy | -9% | | Ocean / pirates | -34% |
+| Disaster / weather | +71% | | Robots / mechs | -62% |
+| Jungle / nature | +15% | | Space | -52% |
+| Ancient / pyramids | +9% | | Toys / plush | -47% |
+| Giant / huge | +3% | | Money / rich | -44% |
+| Memes / noob | -8% | | Ocean / pirates | -40% |
+| Food / candy | -9% | | Prison / police | -36% |
 
 ### New games gaining the most (30 days old or less)
 
-- Snipe For Animals: 0 → 92,689 CCU
-- One Block Horrors But Gun: 0 → 59,805 CCU
-- Steal with Spider Arms🕷️: 0 → 41,112 CCU
-- [KEIS] untitled monkey game: 0 → 39,777 CCU
-- [🌎] Crash Engine: 0 → 35,963 CCU
-- Throw An Egg Into Space: 0 → 28,157 CCU
+- Snipe For Animals: 0 → 118,955 CCU
+- One Block Horrors But Gun: 0 → 48,814 CCU
+- Steal with Spider Arms🕷️: 0 → 42,646 CCU
+- Throw An Egg Into Space: 0 → 41,855 CCU
+- untitled monkey game: 0 → 38,901 CCU
+- [🌎] Crash Engine: 0 → 33,812 CCU
 
