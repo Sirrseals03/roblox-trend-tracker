@@ -69,18 +69,18 @@ Momentum = a category's share of young-game CCU divided by its share of all CCU.
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
 | Voxel / blocky | 2.31x | high (20 new games, spread out) | 20 | 150,617 | 51 | One Block Horrors But Gun (45,754) |
-| Realistic | 1.87x | high (65 new games, spread out) | 65 | 373,476 | 155 | Realistic Ragdoll Traps (39,103) |
-| Bright simulator | 1.18x | high (72 new games, spread out) | 72 | 510,671 | 231 | Snipe For Animals (147,695) |
-| Dark / gritty | 1.13x | high (19 new games, spread out) | 19 | 201,607 | 71 | Horror Stories [The Hob] (49,524) |
+| Realistic | 1.91x | high (67 new games, spread out) | 67 | 409,486 | 159 | Realistic Ragdoll Traps (39,103) |
+| Dark / gritty | 1.17x | high (20 new games, spread out) | 20 | 212,407 | 72 | Horror Stories [The Hob] (49,524) |
+| Bright simulator | 1.15x | high (73 new games, spread out) | 73 | 521,943 | 233 | Snipe For Animals (147,695) |
 
 ## Rising map styles
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Hub + zones / worlds | 1.61x | high (169 new games, spread out) | 169 | 571,154 | 998 | Snipe For Animals (147,695) |
-| Interiors / corridors | 1.7x | high (63 new games, spread out) | 63 | 342,474 | 190 | Horror Stories [The Hob] (49,524) |
-| Linear course / stages | 1.24x | high (85 new games, spread out) | 85 | 242,020 | 936 | One Block Horrors But Gun (45,754) |
-| Arena / battleground | 1.22x | high (114 new games, spread out) | 114 | 520,538 | 667 | Hyper Realistic Ragdoll (83,748) |
+| Hub + zones / worlds | 1.58x | high (167 new games, spread out) | 167 | 552,656 | 996 | Snipe For Animals (147,695) |
+| Interiors / corridors | 1.76x | high (65 new games, spread out) | 65 | 373,118 | 193 | Horror Stories [The Hob] (49,524) |
+| Linear course / stages | 1.21x | high (84 new games, spread out) | 84 | 233,392 | 935 | One Block Horrors But Gun (45,754) |
+| Arena / battleground | 1.23x | high (115 new games, spread out) | 115 | 529,351 | 668 | Hyper Realistic Ragdoll (83,748) |
 
 ## Untapped combinations (rising mechanic x strong theme, no tracked game)
 

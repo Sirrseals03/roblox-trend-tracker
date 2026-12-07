@@ -1,58 +1,50 @@
 {
   "niches": {
     "mechanic:break_mine": {
-      "art_style": "Bright simulator / stylized cartoon in about 7/12; a few dark premium promos (The Forge, Sol's RNG, 13 Days).",
+      "art_style": "Mostly stylized with heavy VFX (about 7/12); voxel_blocky and anime each 2/12.",
       "avoid": [
-        "Busy dark scenes with small subjects",
-        "Long text on the icon"
+        "Flat lighting with no effects",
+        "Wide map shots"
       ],
-      "date": "2026-12-06",
-      "direction": "Icon: a close-up of the target (block, egg or dummy) cracking under a tool, with a shocked face and flying shards on a bright sky. Thumbnail: the player swinging into a big glowing object on green ground, at most one short word.",
+      "date": "2026-12-07",
+      "direction": "Icon: a tool smashing into a glowing block with debris flying. Thumbnail: the avatar breaking open something big with sparks and a tiny-odds rarity number.",
       "do": [
-        "Show one character mid-swing with a visible impact burst",
-        "Use a scared or shocked face at icon size",
-        "Keep a bright blue sky and green ground for readability",
-        "Add shards, sparks or flying blocks to sell the break"
+        "Show the moment of breaking with flying debris",
+        "Add a glow on the tool or the ore",
+        "Use a single rarity number if there's a hook",
+        "Keep the subject big and centred"
       ],
       "icon_patterns": [
         {
-          "count": "5/12",
-          "pattern": "Single character close-up with exaggerated shocked/pained face"
-        },
-        {
-          "count": "5/12",
-          "pattern": "Bright blue sky + green baseplate background"
+          "count": "8/12",
+          "pattern": "Single hero subject with glowing energy or sparks"
         },
         {
           "count": "3/12",
-          "pattern": "Hourglass countdown teaser overlay (NOW / UPDATE)"
+          "pattern": "Voxel / blocky Minecraft look"
         },
         {
-          "count": "6/12",
-          "pattern": "Glow/impact effects (sparks, shards, fire)"
+          "count": "3/12",
+          "pattern": "Pale ragdoll or monster figure being hit"
         }
       ],
-      "members_hash": "89f926cb19",
-      "newcomer_shift": "NEW games lean on white ragdoll-style dummies with scared faces, voxel blocks and bright grass rather than dark premium art.",
+      "members_hash": "aafcc31c10",
+      "newcomer_shift": "New games go physics-silly: white ragdolls, drawn carts, SCP monsters breaking apart on bright blue skies.",
       "source": "vision",
-      "summary": "Bright green-grass simulator scenes with a shocked Roblox character mid-impact dominate, while leaders mix in premium dark promo art.",
-      "text_usage": "Minimal: mostly logo or one word (NOW, UPDATE, SEEKER); numbers rarely appear.",
+      "summary": "Break/mine games show a strong central subject with heavy glow or particle effects, mostly stylized, with a voxel minority.",
+      "text_usage": "Logo text (THE FORGE, Hide & Block) or a hook like 'NOW!!!' / '0.00001%'; often none.",
       "thumbnail_patterns": [
         {
-          "count": "6/12",
-          "pattern": "Character in action pose hitting/breaking something"
-        },
-        {
           "count": "5/12",
-          "pattern": "Bright saturated sky-and-grass scene"
+          "pattern": "Explosive debris or fire effects"
         },
         {
-          "count": "8/12",
-          "pattern": "Little or no text, logo at most"
+          "count": "4/12",
+          "pattern": "Dark dramatic background behind glowing subject"
         },
         {
-          "count": "3/12",
-          "pattern": "Voxel/blocky Minecraft-like visuals"
+          "count": "2/12",
+          "pattern": "Rarity or tiny-odds number as hook"
         }
       ]
     },
@@ -103,54 +95,49 @@
       ]
     },
     "mechanic:collect_index": {
-      "art_style": "Bright simulator look in about 9/12; Dandy's World and MLP Card Opening differ.",
+      "art_style": "simulator_bright dominant (about 8/12); a few realistic (Fisch, PRIMAL).",
       "avoid": [
-        "Showing many small items with no single hero reward",
-        "Dark muted palettes"
+        "Showing many small items with no hero"
       ],
-      "date": "2026-12-06",
-      "direction": "Icon: one glowing rare creature with a shocked face, bright sky behind. Thumbnail: tiny player on the left, an arc to a giant mystery silhouette or glowing creature on the right, with '1 IN 1,000,000' across the top.",
+      "date": "2026-12-07",
+      "direction": "Icon: a glowing rare egg or creature filling the tile. Thumbnail: avatar discovering a giant rare find with '1 in 50,000' style odds text.",
       "do": [
-        "Put the reward huge on the right with a glow",
-        "Add a '1 IN X' odds number in bold outlined text",
-        "Use a yellow arc or red arrow from the player to the reward",
-        "Keep the player small and reacting"
+        "Put the rarest creature or egg front and centre with glow",
+        "Write the odds in big yellow outlined text",
+        "Show the avatar small next to the huge find",
+        "Use a bright blue-sky backdrop"
       ],
       "icon_patterns": [
         {
-          "count": "7/12",
-          "pattern": "Creature or monster as the main subject"
+          "count": "8/12",
+          "pattern": "Rare creature, egg or card as the hero"
         },
         {
-          "count": "7/12",
-          "pattern": "Bright saturated sky/green ground"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Holiday hats/snow seasonal touches"
-        }
-      ],
-      "members_hash": "f192f96767",
-      "newcomer_shift": "NEW games push extreme odds numbers and first-person reach-in shots (pizza, card packs) rather than character portraits.",
-      "source": "vision",
-      "summary": "Collect games sell a rare creature reveal: a small player on the left, a huge mystery or glowing reward on the right, often with '1 in X' odds.",
-      "text_usage": "Rarity odds in big outlined numbers (1 IN 5.95T), item labels like DRAGON EGG; logos for big brands.",
-      "thumbnail_patterns": [
-        {
-          "count": "7/12",
-          "pattern": "Small player left, big creature/reward right"
-        },
-        {
-          "count": "3/12",
-          "pattern": "'1 IN X' rarity odds text"
+          "count": "6/12",
+          "pattern": "Bright saturated simulator background"
         },
         {
           "count": "4/12",
-          "pattern": "Arc/trajectory line or arrow pointing to reward"
+          "pattern": "Seasonal hat or decor (Santa, turkey)"
+        }
+      ],
+      "members_hash": "23c8eaffc4",
+      "newcomer_shift": "New games use licensed card packs, Lvl 1 vs Lvl 99 splits and silly chase scenes.",
+      "source": "vision",
+      "summary": "Collect/index games lead with a rare creature or egg reveal and odds numbers on bright simulator backgrounds.",
+      "text_usage": "Rarity odds and per-second numbers in big outlined text; logos for franchise games.",
+      "thumbnail_patterns": [
+        {
+          "count": "3/12",
+          "pattern": "Odds or rarity text ('1 in 50,000', '1 in 6794996B')"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Avatar interacting with a huge creature or egg"
         },
         {
           "count": "2/12",
-          "pattern": "Black silhouette with question mark for mystery reward"
+          "pattern": "Level-up / income split with arrow"
         }
       ]
     },
@@ -201,54 +188,44 @@
       ]
     },
     "mechanic:escape_run": {
-      "art_style": "Split: dark gritty in the established leaders, bright simulator in the NEW games.",
+      "art_style": "Mixed: stylized bright (about 6/12) and dark_gritty horror (about 4/12).",
       "avoid": [
-        "Wide aerial map shots with no subject",
-        "Small faces that read poorly at icon size"
+        "Static wide map shots"
       ],
-      "date": "2026-12-06",
-      "direction": "Icon: a golden key or tool held up with a looming threat behind, strong colour contrast. Thumbnail: first-person view of the player running toward an exit while the threat crashes in behind.",
+      "date": "2026-12-07",
+      "direction": "Icon: a panicked avatar running with a huge threat behind. Thumbnail: the chase moment from behind or first-person with the threat filling the back half.",
       "do": [
-        "Show the escape tool (key, bucket) big in the foreground",
-        "Put the threat (wave, monster) filling the background",
-        "Choose either full dark horror or full bright, not muddy middle",
-        "Keep text to one word or none"
+        "Show the threat right behind the running player",
+        "Use a scared face for the runner",
+        "Keep text to one stage counter or none"
       ],
       "icon_patterns": [
         {
+          "count": "6/12",
+          "pattern": "Character mid-run or fleeing"
+        },
+        {
           "count": "4/12",
-          "pattern": "Dark, low-key horror palette"
+          "pattern": "Dark horror palette"
         },
         {
-          "count": "5/12",
-          "pattern": "Bright sky/water saturated palette"
-        },
-        {
-          "count": "5/12",
-          "pattern": "Single character face close-up with strong expression"
-        },
-        {
-          "count": "1/12",
-          "pattern": "Hourglass countdown teaser"
+          "count": "6/12",
+          "pattern": "Bright cartoon sky"
         }
       ],
-      "members_hash": "4ffcb894a6",
-      "newcomer_shift": "NEW games use bright daylight, first-person tool views and a golden key or tsunami as the hook instead of horror.",
+      "members_hash": "2fb71e382c",
+      "newcomer_shift": "New games are lighter and goofier: Santa trolls, laser-eye dummies, digging away from tsunamis.",
       "source": "vision",
-      "summary": "Escape games split between dark horror leaders and bright newcomers built around a single action (flood, key, tsunami).",
-      "text_usage": "Very little: logos or short labels (RUN HIDE, OUTRUN).",
+      "summary": "Escape/run games split between dark horror chase art and bright tsunami/obby runs with a fleeing character.",
+      "text_usage": "Minimal; 'STAGE 14', '+1' counters, or logos.",
       "thumbnail_patterns": [
         {
           "count": "5/12",
-          "pattern": "Dark interior or night scene"
+          "pattern": "Threat behind the player (wave, monster, killer)"
         },
         {
-          "count": "4/12",
-          "pattern": "Bright single-object action (water bucket, key throw, excavator)"
-        },
-        {
-          "count": "10/12",
-          "pattern": "Almost no text"
+          "count": "3/12",
+          "pattern": "First-person hands view"
         }
       ]
     },
@@ -394,106 +371,102 @@
       ]
     },
     "mechanic:grow_farm": {
-      "art_style": "Split between stylized cartoon (6/12) and realistic animal survival renders (4/12).",
+      "art_style": "Split: simulator_bright for grow-an-item games (about 5/12), realistic for animal survival and the Thai farm game (about 5/12).",
       "avoid": [
-        "Dark logo-only icons",
-        "Cluttered scenes with no clear growth"
+        "Cluttered farm fields with no focal subject",
+        "Dark lighting for bright grow-an-item games"
       ],
-      "date": "2026-12-05",
-      "direction": "Icon: a giant glowing crop or creature dwarfing a tiny avatar. Thumbnail: split 'DAY 1 / DAY 100' with a red arrow showing the growth.",
+      "date": "2026-12-07",
+      "direction": "Icon: one giant grown subject (plant, egg or creature) beside a small avatar on a bright background. Thumbnail: before/after split with a red arrow and one big per-second number.",
       "do": [
-        "Show a before/after growth comparison with a big arrow",
-        "Label the payoff with a short number or 'DAY 100'",
-        "Use bright greens and a sunny sky",
-        "Put one creature or crop huge in frame"
+        "Show the small-to-huge growth with a red arrow or Day 1 / Day 100 split",
+        "Make the grown thing oversized next to the avatar",
+        "Use one big earnings number",
+        "Keep a single clear hero subject on the icon"
       ],
       "icon_patterns": [
         {
-          "count": "2/12",
-          "pattern": "Hourglass '24 HOURS' countdown icon"
+          "count": "9/12",
+          "pattern": "One large hero subject (creature, tree, character) centred"
+        },
+        {
+          "count": "5/12",
+          "pattern": "Animal or creature as the subject"
         },
         {
           "count": "4/12",
-          "pattern": "Close-up animal/creature face"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Bright saturated character with crown/sparkle"
+          "pattern": "Bright blue-sky simulator backdrop"
         }
       ],
-      "members_hash": "e423938430",
-      "newcomer_shift": "New games push growth comparisons (Day 1 vs Day 100, small tree vs giant apple) and ant colonies.",
+      "members_hash": "a1af7e3282",
+      "newcomer_shift": "New entries go colony/creature ('Raise an Ant Colony', 'Ant Evolution') and use Day 1 vs Day 100 progress splits; Hideout is dark survival.",
       "source": "vision",
-      "summary": "Grow/farm splits between hourglass/logo icons and creature close-ups, with growth shown as a before/after or big reveal.",
-      "text_usage": "Text appears as short labels: 'GROWS OFFLINE', 'DAY 1 -> DAY 100', 'GIANT APPLE $89,121Sp/s'.",
+      "summary": "Grow/farm winners mix bright before-and-after growth shots with a sizeable group of realistic animal-survival and moody art.",
+      "text_usage": "Short logo text or one claim ('GROWS OFFLINE', 'GIANT APPLE $89,121Sp/s', 'DAY 1 \u2192 DAY 100').",
       "thumbnail_patterns": [
         {
           "count": "4/12",
-          "pattern": "Growth reveal: small thing to giant thing (apple, colony, plant)"
+          "pattern": "Growth or transformation shown with an arrow / Day 1 vs Day 100 split"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Realistic animals in nature scenes"
         },
         {
           "count": "3/12",
-          "pattern": "Realistic animal scenes in nature"
-        },
-        {
-          "count": "1/12",
-          "pattern": "Cash-per-second number on the thumbnail"
+          "pattern": "Big money-per-second or giant item number"
         }
       ]
     },
     "mechanic:hit_swing": {
-      "art_style": "simulator_bright dominates (~8/12); a few stylized fighter renders",
+      "art_style": "Mostly stylized / simulator_bright (about 8/12); a few realistic dark sets (orchestra, Half Punch).",
       "avoid": [
-        "Dark or muted scenes",
-        "Busy multi-line text"
+        "Busy scenes with several unrelated actions",
+        "Long title text across the icon"
       ],
-      "date": "2026-12-04",
-      "direction": "Icon: avatar mid-throw with a shocked face next to a giant creature, textless, bright blocky. Thumbnail: yellow launch arc across the frame into a mystery silhouette, with a 1-in-X odds number in the corner.",
+      "date": "2026-12-07",
+      "direction": "Icon: a close-up Roblox character mid-swing hitting a glowing target against bright sky. Thumbnail: the launch arc from player to a mystery reward, with one '?' or giant multiplier as the only text.",
       "do": [
-        "Show the avatar small on the left launching along a bright yellow arc",
-        "Put a black ? silhouette or huge rare creature as the landing target",
-        "Add one rarity odds or $/s number top-right",
-        "Use green grass and blue sky with coloured rarity tiers on the ground"
+        "Show one character at the exact moment of the swing or throw",
+        "Use a clean bright sky backdrop so the action reads at icon size",
+        "Add a glow or motion arc on the thing being hit/launched",
+        "Put one short hook on the thumbnail: a mystery '?' or a huge number"
       ],
       "icon_patterns": [
         {
-          "count": "7/12",
-          "pattern": "Roblox avatar mid-throw/swing with shocked or excited face"
+          "count": "9/12",
+          "pattern": "Close-up character mid-action (swinging, throwing, punching) filling the frame"
         },
         {
           "count": "6/12",
-          "pattern": "Bright green grass + blue sky blocky backdrop"
+          "pattern": "Bright saturated blue sky / green ground backdrop"
         },
         {
           "count": "5/12",
-          "pattern": "Giant creature/monster as the reward subject"
+          "pattern": "Glow or energy effect around the hit target"
         },
         {
-          "count": "9/12",
-          "pattern": "Little or no text on icon"
+          "count": "5/12",
+          "pattern": "Shocked or angry exaggerated face"
         }
       ],
-      "members_hash": "12c877e8e5",
-      "newcomer_shift": "NEW games lean even harder on the launch-arc-to-mystery-silhouette layout and odds numbers; one stylized MMA fighter render.",
+      "members_hash": "fb83aadc00",
+      "newcomer_shift": "New games lean on physics/ragdoll and fight-club framing (white dummies, MMA pose, 'REALISTIC BATTLES') or a mystery silhouette reveal.",
       "source": "vision",
-      "summary": "Bright blocky launch arcs toward a hidden silhouette or giant rare creature dominate, with ragdoll/fighter close-ups as the other cluster.",
-      "text_usage": "Icons mostly textless; thumbnails use one big rarity odds or $/s number in the corner",
+      "summary": "Bright blue-sky action shots of a Roblox character mid-swing or mid-throw at a big glowing target, with ragdoll/physics games leaning on white dummy figures.",
+      "text_usage": "Text is rare on icons; thumbnails use one short hook ('???', '1 in 6794996B', '$68B/s') or a game logo in a corner.",
       "thumbnail_patterns": [
         {
-          "count": "5/12",
-          "pattern": "Yellow launch arc from small avatar to a target across the frame"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Black silhouette with ? or rare creature as payoff"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Big rarity/income number (1 in 5.95T, $68B/s) top-right"
+          "count": "6/12",
+          "pattern": "Single moment of impact or launch arc shown with a motion trail"
         },
         {
           "count": "3/12",
-          "pattern": "Coloured rarity block steps along bottom"
+          "pattern": "Blank white ragdoll dummy as subject"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Mystery '?' or big number (rarity/earnings) as hook text"
         }
       ]
     },
@@ -596,54 +569,45 @@
       ]
     },
     "mechanic:paint_create": {
-      "art_style": "Stylized cartoon with hand-drawn overlay in the drawing games; sandbox/combat entries use stylized or realistic renders.",
+      "art_style": "Mixed: stylized cartoon for drawing games (about 5/12), realistic/anime portraits for the rest.",
       "avoid": [
-        "Dark backgrounds that hide the sketch lines",
-        "Tiny canvases"
+        "Dark moody scenes for a casual drawing game"
       ],
-      "date": "2026-12-06",
-      "direction": "Icon: a bright easel with a funny half-finished sketch and the artist's surprised face. Thumbnail: the real subject on the left, an arrow, and the player's wobbly drawing on the right on a sunny park backdrop.",
+      "date": "2026-12-07",
+      "direction": "Icon: an avatar beside its own cartoon drawing on an easel. Thumbnail: before\u2192after split with a hand holding a pencil and a bold arrow.",
       "do": [
-        "Show the original object and the player's drawing side by side with a red arrow",
-        "Put a pencil or brush in the character's hand",
-        "Use one short imperative title like DRAW A ___!",
-        "Keep the canvas large and centered"
+        "Show the avatar and its drawn version side by side",
+        "Include a hand with a pencil to signal the action",
+        "Use a white canvas against a bright sky",
+        "Use a pink arrow for the transformation"
       ],
       "icon_patterns": [
         {
           "count": "4/12",
-          "pattern": "Hourglass countdown teaser with NOW"
+          "pattern": "Avatar next to a canvas or brush"
         },
         {
-          "count": "6/12",
-          "pattern": "Classic noob/bacon-hair character with big readable face"
+          "count": "5/12",
+          "pattern": "Dark or moody portrait/scene"
         },
-        {
-          "count": "6/12",
-          "pattern": "Bright saturated background (cyan, green, rainbow)"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Canvas/easel or drawn sketch shown"
-        }
-      ],
-      "members_hash": "84e408b9a3",
-      "newcomer_shift": "NEW entries are mostly sandbox/ragdoll or sport self-portrait games, using split faces and bold logos rather than easels.",
-      "source": "vision",
-      "summary": "Drawing games win with a split 'reference vs your drawing' scene, while sandbox and ragdoll entries use stark action shots.",
-      "text_usage": "Short command titles (DRAW ME!, DRAW A DUCK!) or logo; most thumbnails have no text.",
-      "thumbnail_patterns": [
         {
           "count": "4/12",
-          "pattern": "Before/after or reference-to-drawing comparison with arrow"
+          "pattern": "Bright sky simulator background"
+        }
+      ],
+      "members_hash": "63f3c09164",
+      "newcomer_shift": "New games use direct before\u2192after arrows ('Draw My Avatar', 'Do Your Makeup').",
+      "source": "vision",
+      "summary": "Paint/create games split between bright drawing-canvas shots and unrelated dark or glam portraits; the drawing ones show the before\u2192after art.",
+      "text_usage": "Big bold title text on icons for drawing games ('DRAW ME!'); otherwise logo only.",
+      "thumbnail_patterns": [
+        {
+          "count": "3/12",
+          "pattern": "Before\u2192after transformation with an arrow (avatar to drawing, bare face to makeup)"
         },
         {
           "count": "3/12",
-          "pattern": "Character holding pencil/brush toward a canvas"
-        },
-        {
-          "count": "6/12",
-          "pattern": "Bright outdoor sky background"
+          "pattern": "Hand holding a pencil or brush in frame"
         }
       ]
     },
@@ -895,102 +859,94 @@
       ]
     },
     "mechanic:sell_shop": {
-      "art_style": "Mostly stylized cartoon; a few dark/horror anomaly takes.",
+      "art_style": "simulator_bright / stylized dominant (about 9/12).",
       "avoid": [
-        "Empty shop interiors",
-        "Tiny products"
+        "Empty interiors"
       ],
-      "date": "2026-11-14",
-      "direction": "Icon: a big appetising product shot. Thumbnail: first-person at the counter with goods stacked, optionally a creepy customer for anomaly versions.",
+      "date": "2026-12-07",
+      "direction": "Icon: a grinning avatar holding the product in front of full shelves. Thumbnail: shop packed with goods and one money number or benefit label.",
       "do": [
-        "Fill the frame with the product",
-        "Use warm, appetising colours",
-        "Show the counter or service window",
-        "Add one action word"
+        "Show a stocked shop or pile of goods",
+        "Add one benefit label like 'SAVES OFFLINE'",
+        "Use a cheerful grinning shopkeeper avatar"
       ],
       "icon_patterns": [
         {
-          "count": "6/12",
-          "pattern": "The product itself as the subject (food, goods)"
-        },
-        {
           "count": "5/12",
-          "pattern": "Warm orange/red palettes"
+          "pattern": "Grinning avatar holding a tool or product"
         },
         {
-          "count": "3/12",
-          "pattern": "Character face close-up"
+          "count": "8/12",
+          "pattern": "Bright saturated background"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Text label on icon (EQUIP, MUSEUM, SAVES OFFLINE)"
         }
       ],
-      "members_hash": "bac8d5a6b1",
-      "newcomer_shift": "NEW games show cozy first-person packing and baking, and anomaly horror at the service window.",
+      "members_hash": "a5d3573828",
+      "newcomer_shift": "New games add horror shopping ('Midnight Shopping'), first-person building, city power tycoons.",
       "source": "vision",
-      "summary": "Close-ups of the product (food, goods) piled up, or the shopkeeper at a counter, warm colours.",
-      "text_usage": "Short shop names and action words (CUT HAIR, EQUIP).",
+      "summary": "Sell/shop games use bright tycoon art with big money numbers or shop shelves, plus a few dark monster twists.",
+      "text_usage": "Short benefit labels ('SAVES OFFLINE', 'NEW UPDATE', 'EQUIP').",
       "thumbnail_patterns": [
         {
-          "count": "6/12",
-          "pattern": "Shop counter or product grid"
+          "count": "4/12",
+          "pattern": "Shop shelves or stacked goods"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Money-per-second number"
         },
         {
           "count": "3/12",
-          "pattern": "First-person hands holding goods"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Horror twist (dark window, red eyes)"
+          "pattern": "Monster/horror twist in a shop"
         }
       ]
     },
     "mechanic:shooter": {
-      "art_style": "Stylized cartoon in about 7/12; Voxel Wars and Operation Z-Day go realistic.",
+      "art_style": "Mixed: stylized (about 6/12), realistic military (about 3/12), classic dark (MM2, One Block).",
       "avoid": [
-        "Busy HUD screenshots",
-        "Small distant enemies"
+        "Text-heavy icons"
       ],
-      "date": "2026-12-06",
-      "direction": "Icon: a first-person hand gripping a glowing, unusual weapon against blue sky. Thumbnail: the weapon firing at a big target with a clear hit burst.",
+      "date": "2026-12-07",
+      "direction": "Icon: a stylized weapon close-up or two avatars mid-duel. Thumbnail: first-person shot with a hit explosion.",
       "do": [
-        "Fill the frame with one stylish weapon",
-        "Use a clean blue sky behind",
-        "Add a seasonal skin when relevant",
-        "Keep it text-free"
+        "Show the weapon in first-person or a close duel",
+        "Add a seasonal hat for update timing",
+        "Use destruction effects on hits"
       ],
       "icon_patterns": [
         {
-          "count": "5/12",
-          "pattern": "Weapon close-up, often first-person"
-        },
-        {
-          "count": "6/12",
-          "pattern": "Bright sky blue background"
+          "count": "7/12",
+          "pattern": "Weapon or gun prominent in frame"
         },
         {
           "count": "4/12",
-          "pattern": "Santa hat/snow seasonal touches"
+          "pattern": "Santa hat or snow seasonal touch"
         },
         {
           "count": "3/12",
-          "pattern": "Dark minimal icon (black background)"
+          "pattern": "First-person hands/weapon view"
         }
       ],
-      "members_hash": "1fc4e3f20c",
-      "newcomer_shift": "NEW shooters mix genres (zombies, snowball, basketball, arrows-for-animals) and use bright festive scenes.",
+      "members_hash": "61939c5541",
+      "newcomer_shift": "New shooters lean sports/party (Basketball Duels), ragdoll destruction, and mobile battle-royale HUD screenshots.",
       "source": "vision",
-      "summary": "Shooters use first-person weapon close-ups or a single action pose, with festive skins on the newer ones.",
-      "text_usage": "Logos only; one shows an income label.",
+      "summary": "Shooter thumbnails mix first-person weapon close-ups with stylized cartoon duels; winter hats are everywhere this week.",
+      "text_usage": "Mostly none; logos only.",
       "thumbnail_patterns": [
         {
           "count": "4/12",
-          "pattern": "First-person gun or weapon in frame"
+          "pattern": "First-person weapon view"
         },
         {
-          "count": "5/12",
-          "pattern": "Character mid-action with weapon"
+          "count": "4/12",
+          "pattern": "Cartoon character duel on bright background"
         },
         {
-          "count": "9/12",
-          "pattern": "No text or logo only"
+          "count": "3/12",
+          "pattern": "Destruction/explosion effects"
         }
       ]
     },
