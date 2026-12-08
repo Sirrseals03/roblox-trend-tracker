@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "ideas": [
     {
-      "title": "Sell Space Junk for Rockets 🚀",
+      "title": "Refuel Rockets for Cash 🚀",
       "scope": "medium",
       "genre": "Simulation · Tycoon",
       "mechanics": [
@@ -10,395 +10,387 @@
         "Collect / index"
       ],
       "theme": "Space",
-      "hook": "Run a scrap shop on a space station. Grab drifting satellite junk with a tow claw, fix it up, and sell it to alien pilots who need parts for their rockets.",
+      "hook": "Run a fuel stop in orbit. Rockets dock at your pumps, you fill them before their timer runs out, and every happy pilot pays per second while parked.",
       "core_loop": [
-        "Fly your tow pod out and hook drifting junk",
-        "Haul it back and drop it on your repair bench",
-        "Stock the fixed parts on your shop shelves",
-        "Alien pilots land, buy parts and pay per second while docked",
-        "Spend profit on a bigger dock and a pod that reaches farther orbits"
+        "Rockets line up at your docking ring",
+        "Drag the hose to the right tank type and fill before the timer hits zero",
+        "Pilots pay, tip and log their ship in your visitor book",
+        "Spend profit on faster pumps, more docks and rarer fuel",
+        "Unlock farther orbits where bigger ships need exotic fuel"
       ],
-      "twist": "Each alien species only buys parts from its home planet, so new orbit zones unlock new customers, not just bigger numbers.",
+      "twist": "Each ship model is a collectible: fill one for the first time and it joins your ship index, and a full planet set unlocks a new orbit.",
       "monetization": [
-        "2x sale price multiplier",
-        "Speed pass for the tow pod",
-        "Storage pass for more shelf slots",
-        "Luck pass for rare alien-tech junk",
-        "VIP landing pad with a gold beacon"
+        "2x tip multiplier",
+        "Speed pass for faster pumps",
+        "Storage pass for bigger fuel tanks",
+        "VIP gold docking lane",
+        "Luck pass for rare alien ships"
       ],
       "retention": [
-        "Junk index with a reward per completed set",
-        "New orbit zone and alien customer each update",
-        "Pets that auto-collect junk near your station",
-        "Daily rare wreck that drifts past every server"
+        "Ship index with a reward per planet set",
+        "Rare mothership that docks once a day on every server",
+        "New orbit and ship models each update",
+        "Offline earnings from auto-pumps"
       ],
-      "why_now": "Sell / run a shop × Space is the top gap in the data (score 5.36), with Sell / run a shop rising at 1.57 and Space the top rising theme at 2.35 (up 0.89 this week, 20 new games, 136,685 new-game CCU). Throw An Egg Into Space (41,888 CCU at 27 days) and Road to Area 51 (21,563) show space pulls players, and Barber Empire (12,739) shows a simple shop loop still works.",
+      "why_now": "Sell / run a shop × Space is the top gap in the data (score 6.63, thin). Sell / run a shop is rising at 2.32 (up 1.25 this week) and Space is the top rising theme at 2.17 (18 new games, 139,141 new-game CCU). Throw An Egg Into Space (39,802 CCU at 28 days) shows space pulls, and [💈] Barber Empire (9,934) shows a timed service-shop loop works.",
       "inspired_by": [
         "Throw An Egg Into Space",
-        "Road to Area 51",
         "[💈] Barber Empire"
       ],
-      "differentiator": "No big shop game is set in space yet. Each orbit zone adds a new alien customer, so the shop changes as you move outward.",
+      "differentiator": "A service shop with a timer per customer instead of shelves, and the customers themselves are the collectible.",
       "art_style": "simulator_bright",
-      "map_style": "plot_base"
+      "map_style": "zone_progression"
     },
     {
-      "title": "Stock Up for the Storm ⛈️",
+      "title": "Auction Tanks for Cash 🪖",
       "scope": "medium",
       "genre": "Simulation · Tycoon",
       "mechanics": [
         "Sell / run a shop",
-        "Survive"
-      ],
-      "theme": "Disaster / weather",
-      "hook": "You own the last corner shop before a storm hits. Sell flashlights and sandbags to panicked shoppers, then lock the doors and survive the storm inside your own store.",
-      "core_loop": [
-        "Restock shelves from the delivery truck",
-        "Sell to a rush of shoppers as the storm warning counts down",
-        "Board up windows with what you didn't sell",
-        "Survive wind, flooding and power cuts inside",
-        "Reopen to a bigger crowd and upgrade the shop"
-      ],
-      "twist": "Whatever is left on your shelves when the storm hits is your survival kit, so selling everything earns more but leaves you with nothing to survive on.",
-      "monetization": [
-        "2x cash multiplier",
-        "Speed pass for faster restocking",
-        "Storage pass for a back room",
-        "VIP generator that keeps the lights on",
-        "Instant board-up product"
-      ],
-      "retention": [
-        "A bigger storm type each night (hail, flood, tornado)",
-        "Shop upgrade tree",
-        "Leaderboard for most storms survived",
-        "Seasonal blizzard event"
-      ],
-      "why_now": "Sell / run a shop × Disaster / weather is an open gap (score 4.07, thin) and Disaster / weather is rising at 2.20 (19 new games, 126,169 new-game CCU). Flood a House (9,685 CCU at 31 days) shows players like disasters inside a building, and Interiors map style is rising at 1.76 with Clean The Ballpit! (20,959) as an example.",
-      "inspired_by": [
-        "[🐶PETS] Flood a House",
-        "Clean The Ballpit!",
-        "[💈] Barber Empire"
-      ],
-      "differentiator": "The shop and the survival share one inventory, so every sale is a choice between money now and safety later.",
-      "art_style": "stylized",
-      "map_style": "interior"
-    },
-    {
-      "title": "Airdrop Rations for Soldiers 🪂",
-      "scope": "small",
-      "genre": "Simulation · Physics Sim",
-      "mechanics": [
-        "Hit / swing / launch",
-        "Sell / run a shop"
+        "Collect / index"
       ],
       "theme": "Military / war",
-      "hook": "Fire supply crates from a giant catapult to soldiers in trenches across the map. The farther the trench, the more they pay for each crate.",
+      "hook": "Bid on sealed army surplus crates, crack them open in your hangar and sell what's inside, from rusty helmets to a full working tank.",
       "core_loop": [
-        "Pack a crate at your supply shop",
-        "Aim and launch it with a power bar",
-        "Land it in a trench for cash; miss and it ragdolls the soldiers",
-        "Buy stronger catapults to reach farther trenches",
-        "Unlock new fronts with bigger payouts"
+        "Join a live crate auction against other players",
+        "Win a crate and haul it to your hangar",
+        "Open it and repair the parts on your workbench",
+        "Sell parts at your counter or rebuild full vehicles for a big payout",
+        "Upgrade the hangar to bid on bigger crate tiers"
       ],
-      "twist": "A direct hit on the trench sends the soldiers flying in ragdoll, which pays a bonus instead of a penalty.",
+      "twist": "Rebuilt tanks can be test-driven through a shooting range before you sell them, and a clean run raises the sale price.",
       "monetization": [
-        "2x launch power multiplier",
-        "VIP gold catapult",
-        "Speed pass for faster reloads",
-        "Luck pass for crate-crit landings"
+        "2x sale price multiplier",
+        "Storage pass for extra hangar slots",
+        "Speed pass for faster repairs",
+        "VIP auction seat that sees one crate hint"
       ],
       "retention": [
-        "New front zone every update",
-        "Daily farthest-drop leaderboard",
-        "Limited air-raid events with double pay"
+        "Vehicle index across eras",
+        "Weekly legendary crate auction",
+        "New crate tiers and eras each update",
+        "Hangar decorating to show off rebuilt tanks"
       ],
-      "why_now": "Hit / swing / launch is the top rising mechanic (2.43, up 0.20 this week, 85 new games, 396,347 new-game CCU) and Sell / run a shop × Military / war is an open gap (score 3.79). Military / war is rising at 1.53 with Voxel Wars (22,461) and Ragdoll Wars! (8,433), and Physics Sim leads subgenres at 2.69 behind Hyper Realistic Ragdoll (83,748).",
+      "why_now": "Sell / run a shop × Military / war is a thin gap (score 4.75). Sell / run a shop is rising at 2.32 and Military / war at 1.43 (20 new games). [🛡️CLANS] Voxel Wars (21,308 CCU) shows military pulls new players, and ❄️ [Plus Days] Storage Hunters: Open World shows the sealed-unit bidding loop works.",
       "inspired_by": [
-        "Hyper Realistic Ragdoll",
         "[🛡️CLANS] Voxel Wars",
-        "Ragdoll Wars!"
+        "❄️ [Plus Days] Storage Hunters: Open World"
       ],
-      "differentiator": "A launch game where the target is a paying customer, so distance is the shop upgrade, and ragdoll hits are a reward.",
-      "art_style": "stylized",
-      "map_style": "zone_progression"
-    },
-    {
-      "title": "Golf Buses for Cash 🚌",
-      "scope": "small",
-      "genre": "Simulation · Physics Sim",
-      "mechanics": [
-        "Hit / swing / launch",
-        "Race / drive"
-      ],
-      "theme": "Vehicles",
-      "hook": "Swing a giant golf club at a city bus and send it flying down the highway. Cash for every meter, more for every car it smashes on the way.",
-      "core_loop": [
-        "Line up the bus on the tee",
-        "Time a swing with the power meter",
-        "Watch the bus bounce and crash through traffic",
-        "Collect cash for distance and wrecks",
-        "Buy bigger clubs and heavier vehicles"
-      ],
-      "twist": "You can jump in the driver's seat before the swing and steer the bus mid-flight toward bonus ramps.",
-      "monetization": [
-        "2x distance multiplier",
-        "VIP gold club",
-        "Speed pass for faster tee resets",
-        "Luck pass for bonus crash events"
-      ],
-      "retention": [
-        "New vehicle to launch at each milestone (taxi, tanker, monster truck)",
-        "Daily longest-drive leaderboard",
-        "Crash replay sharing"
-      ],
-      "why_now": "Hit / swing / launch plus Race / drive is the strongest mechanic pair among new games (13 young games, 129,887 CCU). Hit / swing / launch leads at 2.43, Physics Sim is up 2.69 with Crash Engine (18,509 at 20 days) and BloxNG [CRASH PHYSICS] (24,684), and Realistic art is rising at 1.91.",
-      "inspired_by": [
-        "[🌎] Crash Engine",
-        "BloxNG [CRASH PHYSICS] 💥",
-        "Hyper Realistic Ragdoll"
-      ],
-      "differentiator": "Combines the launch loop with a driveable car, so players steer the crash instead of just watching it.",
+      "differentiator": "Bidding plus repair: you don't just resell, you rebuild vehicles and prove them on a range.",
       "art_style": "realistic",
-      "map_style": "zone_progression"
+      "map_style": "plot_base"
     },
     {
-      "title": "Shoot Tires for Bounties 🚓",
-      "scope": "large",
-      "genre": "Action · Vehicle Sim",
-      "mechanics": [
-        "Shooter",
-        "Race / drive"
-      ],
-      "theme": "Vehicles",
-      "hook": "Ride shotgun in a police chopper or cruiser and shoot out the tires of getaway cars. Other players drive the getaway cars and try to reach the border.",
-      "core_loop": [
-        "Pick a side: chase crew or getaway driver",
-        "Chasers shoot tires and spike the road; drivers dodge and boost",
-        "Every stopped car pays a bounty",
-        "Drivers who escape cash out their stolen loot",
-        "Spend on faster cars, better guns and chopper upgrades"
-      ],
-      "twist": "A car on three tires can still drive, so drivers can limp to safety while chasers race to land the last shot.",
-      "monetization": [
-        "VIP squad car",
-        "2x bounty multiplier",
-        "Getaway car skins",
-        "Daily rewards for chase streaks"
-      ],
-      "retention": [
-        "Weekly new city map",
-        "Wanted level ranks for drivers",
-        "Bounty leaderboard",
-        "Daily rewards"
-      ],
-      "why_now": "Race / drive plus Shooter is the second-strongest pair among new games (9 young games, 108,448 CCU). Shooter is rising at 1.31 (48 new games, 271,313 new-game CCU) and Vehicle Sim at 1.43, with Rideout Gang [TESTING] (11,277 at 19 days) and Realistic Bike Crashes (11,349 at 13 days) showing new police-chase games pulling players fast.",
-      "inspired_by": [
-        "Rideout Gang [TESTING]",
-        "Realistic Bike Crashes",
-        "[🛡️CLANS] Voxel Wars"
-      ],
-      "differentiator": "PvP cops-and-robbers where the shooting is aimed at vehicles, not players, so it stays fast and readable for younger players.",
-      "art_style": "realistic",
-      "map_style": "open_world"
-    },
-    {
-      "title": "Toss Pickaxes for Gems ⛏️",
+      "title": "Farm Tornado Seeds 🌪️",
       "scope": "small",
-      "genre": "Simulation · Tycoon",
-      "mechanics": [
-        "Break / mine / dig",
-        "Hit / swing / launch"
-      ],
-      "theme": "Stones / rocks / ores",
-      "hook": "Throw your pickaxe at a giant block cliff. The higher it sticks, the rarer the gem it breaks loose.",
-      "core_loop": [
-        "Charge and throw your pickaxe at the cliff",
-        "Climb to where it stuck and break the gem out",
-        "Sell gems or add them to your collection",
-        "Upgrade throw power and pickaxe weight",
-        "Unlock taller cliffs in new worlds"
-      ],
-      "twist": "Pickaxes that hit the same spot twice crack open a hidden cave with a rare-gem roll.",
-      "monetization": [
-        "VIP gold pickaxe",
-        "2x throw power multiplier",
-        "Storage pass for gem bags",
-        "Limited-event pickaxes"
-      ],
-      "retention": [
-        "Gem collection book",
-        "New cliff world each update",
-        "Limited cave events",
-        "Daily top-throw leaderboard"
-      ],
-      "why_now": "Break / mine / dig plus Hit / swing / launch is a top pair among new games (12 young games, 107,686 CCU). Break / mine / dig is rising at 1.71 (up 0.19 this week) and Voxel / blocky is the fastest-rising art style at 2.31 with Hide & Block (18,049) and Block Building Sandbox (17,400).",
-      "inspired_by": [
-        "[🎄] Hide & Block⛏️",
-        "[🔨] Block Building Sandbox [PLOTS]",
-        "Throw An Egg Into Space"
-      ],
-      "differentiator": "Mining with a throw instead of a click: one skill shot decides the loot.",
-      "art_style": "voxel_blocky",
-      "map_style": "zone_progression"
-    },
-    {
-      "title": "+1 Ladder Rung 🪜",
-      "scope": "small",
-      "genre": "Obby & Platformer · Idle",
-      "mechanics": [
-        "+1 stat per action",
-        "Obby / climb / jump"
-      ],
-      "theme": "Giant / huge",
-      "hook": "You're stuck at the bottom of a giant's well. Every click adds one rung to your ladder. Climb past the giant's dropped toys and snacks to escape.",
-      "core_loop": [
-        "Click to add rungs",
-        "Climb and dodge things the giant drops",
-        "Grab coins stuck in the walls",
-        "Rebirth at the top for faster rung building",
-        "Unlock a taller well in the next giant's house"
-      ],
-      "twist": "The giant sometimes peeks in and shakes the well, so players race to the next ledge before the shake.",
-      "monetization": [
-        "Auto-click pass",
-        "2x rungs multiplier",
-        "Speed pass for climbing",
-        "Storage pass for coins",
-        "Luck pass for rare pets"
-      ],
-      "retention": [
-        "Rebirth tree",
-        "Pets that build rungs for you",
-        "New giant's house each update"
-      ],
-      "why_now": "The \"+1 ___\" title formula is rising at 1.50 (40 new games, up 0.14 this week) and Clicker / tap plus Obby is a strong pair among new games (5 young games, 63,750 CCU). Giant / huge is the second-fastest rising theme at 2.18, with +1 Speed Keyboard Escape | Candy & Chocolate showing the +1 climbing format still draws players.",
-      "inspired_by": [
-        "+1 Speed Keyboard Escape | Candy & Chocolate",
-        "[🏞️ UPDATE] River Hunter",
-        "Hyper Realistic Ragdoll"
-      ],
-      "differentiator": "A +1 climb with a giant who interrupts you, so the obby has a threat, not just a number.",
-      "art_style": "simulator_bright",
-      "map_style": "linear_course"
-    },
-    {
-      "title": "Be a Ghost Hotel Bellhop 🛎️",
-      "scope": "medium",
-      "genre": "Survival · Story",
-      "mechanics": [
-        "Survive",
-        "Escape / run"
-      ],
-      "theme": "Horror",
-      "hook": "Take the night shift at a haunted hotel. Deliver room service to guests who might not be human, and run if a door opens wrong.",
-      "core_loop": [
-        "Get an order at the front desk",
-        "Push the cart through dark halls to the room",
-        "Check the guest for signs they're a ghost",
-        "Deliver or run to the elevator",
-        "Survive until checkout at 6 AM"
-      ],
-      "twist": "Each night's guest list has one fake name; spotting it before you knock saves you from the chase.",
-      "monetization": [
-        "VIP flashlight",
-        "2x tips multiplier",
-        "Extra life product",
-        "Cosmetic uniforms"
-      ],
-      "retention": [
-        "New floor and story chapter each update",
-        "Guest index of every ghost seen",
-        "Co-op shifts with friends"
-      ],
-      "why_now": "Interiors / corridors is the fastest-rising map style at 1.76 (65 new games, 373,118 new-game CCU) and Horror is rising at 1.62. Story is up 1.63 behind Horror Stories [The Hob] (49,524 at 31 days), untitled monkey game (42,954 at 20 days) and Find The Anomaly (20,515), and the \"Be a ___\" formula is up 1.27.",
-      "inspired_by": [
-        "Horror Stories [The Hob]",
-        "untitled monkey game",
-        "[🚇] Find The Anomaly"
-      ],
-      "differentiator": "A job-shift horror game where spotting the wrong guest matters as much as running.",
-      "art_style": "dark_gritty",
-      "map_style": "interior"
-    },
-    {
-      "title": "Hatch Star Beasts for Battle 🌟",
-      "scope": "large",
-      "genre": "RPG · Turn-based RPG",
-      "mechanics": [
-        "Collect / index",
-        "Fight / battle"
-      ],
-      "theme": "Space",
-      "hook": "Hatch space creatures from meteor eggs, then fight turn-based battles across planets with a team of three.",
-      "core_loop": [
-        "Crack open meteor eggs at your base",
-        "Pick three beasts and pick moves each turn",
-        "Beat planet bosses for new eggs",
-        "Level up and evolve beasts",
-        "Unlock the next planet"
-      ],
-      "twist": "Beasts get mutations from the planet they hatched on, so the same beast plays differently on each world.",
-      "monetization": [
-        "Luck pass for rare eggs",
-        "2x XP multiplier",
-        "Storage pass for more beast slots",
-        "VIP egg incubator"
-      ],
-      "retention": [
-        "Beast index with mutation variants",
-        "Weekly boss raid",
-        "PvP ranked battles",
-        "New planet each update"
-      ],
-      "why_now": "Turn-based RPG is up 2.01 (from 1.00 a week ago) behind Anime Pixel Legends (62,974 at 32 days), and Fight / battle plus Hatch / gacha is a top pair among new games (8 young games, 81,822 CCU). Collect / index is rising at 1.38 (73 new games) and Space is the top rising theme at 2.35.",
-      "inspired_by": [
-        "[UPD3] Anime Pixel Legends",
-        "Throw An Egg Into Space",
-        "Grow Wings!"
-      ],
-      "differentiator": "A creature-collecting RPG in space instead of anime, with planet-based mutations giving each team a reason to change.",
-      "art_style": "stylized",
-      "map_style": "zone_progression"
-    },
-    {
-      "title": "Grow Coral for Rare Fish 🐠",
-      "scope": "medium",
-      "genre": "Simulation · Tycoon",
+      "genre": "Simulation · Farming",
       "mechanics": [
         "Grow / farm",
         "Collect / index"
       ],
-      "theme": "Ocean / pirates",
-      "hook": "Plant coral on your underwater plot. The bigger and brighter your reef gets, the rarer the fish that move in.",
+      "theme": "Disaster / weather",
+      "hook": "Plant storm seeds on your plot and grow tiny tornadoes, lightning bulbs and hail flowers, then harvest them before they break loose and wreck your neighbours' fields.",
       "core_loop": [
-        "Plant and water coral seeds",
-        "Wait for them to grow while you're offline",
-        "Rare fish visit your reef and you catch them for the index",
-        "Sell common fish to buy rarer coral",
-        "Expand the plot into deeper water"
+        "Plant a storm seed in your plot",
+        "Water it with clouds until it sprouts a mini weather event",
+        "Harvest it at full size for cash per second",
+        "Buy rarer seeds: hurricanes, blizzards, fire tornadoes",
+        "Expand your plot and add storm fences"
       ],
-      "twist": "Coral colours mix when planted side by side, and certain mixes attract one-of-a-kind fish.",
+      "twist": "An overgrown storm escapes and wanders the server, wrecking crops; anyone can catch it for a bonus.",
       "monetization": [
-        "2x growth multiplier",
-        "Storage pass for fish tanks",
-        "Luck pass for rare visitors",
-        "VIP gold reef"
+        "2x harvest multiplier",
+        "Storage pass for more seed slots",
+        "Luck pass for mutated storms",
+        "VIP golden watering cloud"
       ],
       "retention": [
-        "Fish index",
-        "Offline growth earnings",
-        "Trading rare fish",
-        "Mutated coral events"
+        "Storm index with mutations (rainbow, frozen, golden)",
+        "Offline growth",
+        "Trading seeds between players",
+        "Weekly super-storm event"
       ],
-      "why_now": "Grow / farm is rising at 1.70 (51 new games, 173,889 new-game CCU) and Ocean / pirates at 1.61, with Native Southerner (29,871) and Lifeguard Sim (16,684) as new ocean games. Collect / index is up 1.38 with Fish for Secret Animals (13,098) and Grow Wings! (26,160).",
+      "why_now": "Grow / farm × Disaster / weather is a thin gap (score 3.95). Disaster / weather is rising at 2.03 and Grow / farm at 1.46 (49 new games, spread out). [🐶PETS] Flood a House (11,899 CCU) shows disaster as a toy, and Grow Wings! (26,735 at 31 days) shows grow-and-collect still pulls.",
       "inspired_by": [
-        "Grow Wings!",
-        "Lifeguard Sim🌊",
-        "[W2]Fish for Secret Animals!"
+        "[🐶PETS] Flood a House",
+        "Grow Wings!"
       ],
-      "differentiator": "Fish come to you based on how you build your reef, so it combines farming and collecting.",
+      "differentiator": "The crops are the disaster: a farm where harvest timing matters because overgrown storms escape.",
       "art_style": "simulator_bright",
       "map_style": "plot_base"
+    },
+    {
+      "title": "Draw Drone Shows for Fans ✨",
+      "scope": "medium",
+      "genre": "Simulation · Creative",
+      "mechanics": [
+        "Paint / create",
+        "Collect / index"
+      ],
+      "theme": "Robots / mechs",
+      "hook": "Draw a picture, and your robot drone fleet flies into the sky and lights it up for the crowd. Better shows earn fans and fans buy more drones.",
+      "core_loop": [
+        "Sketch a shape on the night-sky canvas",
+        "Your drones fly into place and light it up",
+        "The crowd rates it and pays out fans and cash",
+        "Buy more drones, colours and motion effects",
+        "Unlock bigger stadiums and festival stages"
+      ],
+      "twist": "Each night has a theme prompt, and drones you've upgraded can animate the drawing (wings flap, fish swim).",
+      "monetization": [
+        "2x fans multiplier",
+        "VIP gold drones",
+        "Colour pack passes",
+        "Extra drone slots pass"
+      ],
+      "retention": [
+        "Daily theme prompt with a leaderboard",
+        "Drone index with rare drone models",
+        "New stage every update",
+        "Show replays you can share"
+      ],
+      "why_now": "Paint / create × Robots / mechs is a gap (score 3.25). Robots / mechs is rising at 1.59 (up 0.46 this week) and Paint / create at 1.45 (33 new games, spread out). [🔨] Block Building Sandbox [PLOTS] (17,362 CCU) shows building-to-show-off works, and Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE] (6,044) shows robots are pulling new games.",
+      "inspired_by": [
+        "[🔨] Block Building Sandbox [PLOTS]",
+        "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]"
+      ],
+      "differentiator": "The drawing becomes a live light show judged by a crowd, not a static picture.",
+      "art_style": "stylized",
+      "map_style": "zone_progression"
+    },
+    {
+      "title": "Escape the Missile Silo 🚀",
+      "scope": "medium",
+      "genre": "Horror · Escape",
+      "mechanics": [
+        "Escape / run",
+        "Survive"
+      ],
+      "theme": "Military / war",
+      "hook": "Your squad wakes up locked in an abandoned missile silo during a countdown. Climb level by level, restore power and reach the blast doors before launch.",
+      "core_loop": [
+        "Spawn at the bottom of the silo with the countdown running",
+        "Find fuses and keycards to open each floor",
+        "Avoid the security robot patrolling the corridors",
+        "Reach the top and hold the blast door open for your team",
+        "Unlock harder silos with shorter countdowns"
+      ],
+      "twist": "If you fail, the rocket launches with you on it, and you play a short space-crash epilogue that unlocks a secret ending path.",
+      "monetization": [
+        "Speed pass",
+        "2x coin multiplier",
+        "Revive tokens",
+        "Flashlight and suit skins"
+      ],
+      "retention": [
+        "Chapter updates with new silos",
+        "Speedrun leaderboards",
+        "Hidden lore files to collect",
+        "Weekly hardcore countdown mode"
+      ],
+      "why_now": "Escape / run × Military / war is a gap (score 3.12). Interior maps are rising at 1.54 and Military / war at 1.43. Jupiter Incident: 2011 (13,952 CCU at 15 days) and untitled monkey game (37,431 at 21 days) show short interior escape runs pull big numbers.",
+      "inspired_by": [
+        "Jupiter Incident: 2011",
+        "untitled monkey game"
+      ],
+      "differentiator": "A military interior escape with a real countdown and a fail state that becomes its own short level.",
+      "art_style": "dark_gritty",
+      "map_style": "interior"
+    },
+    {
+      "title": "Ramp Trucks Into Orbit 🛻",
+      "scope": "small",
+      "genre": "Simulation · Physics",
+      "mechanics": [
+        "Hit / swing / launch",
+        "Race / drive"
+      ],
+      "theme": "Space",
+      "hook": "Floor it down a giant ramp, launch your truck as high as you can, and every metre of height pays out. Reach orbit to start collecting space trucks.",
+      "core_loop": [
+        "Pick your truck and drive down the mega ramp",
+        "Hit boost pads and launch off the lip",
+        "Earn cash per metre of height and air time",
+        "Buy engines, rockets and lighter frames",
+        "Break through cloud layers into new sky zones up to space"
+      ],
+      "twist": "Trucks crash with realistic physics on landing, and the more parts that fly off, the bigger the crash bonus.",
+      "monetization": [
+        "2x height multiplier",
+        "Speed pass for engines",
+        "VIP rocket truck",
+        "Luck pass for rare space-truck drops"
+      ],
+      "retention": [
+        "Truck index with rare space trucks",
+        "Sky-zone progression from clouds to Moon",
+        "Daily ramp challenges",
+        "New zone each update"
+      ],
+      "why_now": "Hit / swing / launch × Race / drive is the strongest physics pair (12 new games, 130,142 new-game CCU). Hit / swing / launch is rising at 2.19, Physics Sim at 2.44 and Space at 2.17. Throw An Egg Into Space (39,802 CCU) and [🌎] Crash Engine (16,068) show launch-for-distance and crash physics both pull.",
+      "inspired_by": [
+        "Throw An Egg Into Space",
+        "[🌎] Crash Engine"
+      ],
+      "differentiator": "Launch-for-height with real vehicle crash physics, instead of a thrown object.",
+      "art_style": "realistic",
+      "map_style": "zone_progression"
+    },
+    {
+      "title": "Crack the Giant Ornament 🎄",
+      "scope": "small",
+      "genre": "Simulation · Clicker",
+      "mechanics": [
+        "Break / mine / dig",
+        "Hit / swing / launch"
+      ],
+      "theme": "Giant / huge",
+      "hook": "A huge Christmas ornament hangs over the server. Everyone swings hammers at it together, chips fly off with gifts inside, and the core holds a rare pet.",
+      "core_loop": [
+        "Swing your hammer at the giant ornament",
+        "Each chip drops gifts with cash or items",
+        "Upgrade your hammer for bigger chips",
+        "Help crack the shell to reach the glowing core",
+        "A new, bigger ornament drops every round"
+      ],
+      "twist": "The player who lands the final crack picks first from the core loot, so the last seconds get frantic.",
+      "monetization": [
+        "2x damage multiplier",
+        "VIP gold hammer",
+        "Storage pass for gift bag",
+        "Luck pass for rare core drops"
+      ],
+      "retention": [
+        "Gift and pet index",
+        "Server-wide round every few minutes",
+        "Daily giant ornament with boosted loot",
+        "Seasonal shells after the holidays (eggs, pumpkins)"
+      ],
+      "why_now": "Break / mine / dig × Hit / swing / launch is a strong pair (12 new games, 106,303 new-game CCU). Giant / huge is rising at 1.97 and Break / mine / dig at 1.54. Hyper Realistic Ragdoll (83,748 CCU) leads both, and [🎄] Hide & Block⛏️ (17,144) shows a Christmas break game pulling right now.",
+      "inspired_by": [
+        "Hyper Realistic Ragdoll",
+        "[🎄] Hide & Block⛏️"
+      ],
+      "differentiator": "A server-wide giant break target with a last-hit race, timed for December.",
+      "art_style": "simulator_bright",
+      "map_style": "arena"
+    },
+    {
+      "title": "+1 Ammo Per Night 🔦",
+      "scope": "large",
+      "genre": "Survival · Shooter",
+      "mechanics": [
+        "Shooter",
+        "Survive"
+      ],
+      "theme": "Horror",
+      "hook": "Every night you survive in the blocky woods gives you +1 ammo capacity. Start with one bullet and end with a minigun.",
+      "core_loop": [
+        "Scavenge the voxel map by day",
+        "Hole up and defend through the night against block monsters",
+        "Survive to gain +1 permanent ammo capacity",
+        "Unlock new guns at ammo milestones",
+        "Push deeper into the map for harder nights"
+      ],
+      "twist": "Monsters get stronger each night too, so you have to choose between hiding and shooting to save ammo for later.",
+      "monetization": [
+        "VIP night-vision",
+        "2x scrap multiplier",
+        "Weapon skin packs",
+        "Revive tokens"
+      ],
+      "retention": [
+        "Night-streak leaderboard",
+        "Gun unlock path",
+        "Weekly blood-moon event",
+        "Co-op squads up to 4"
+      ],
+      "why_now": "Shooter × Survive is a rising pair (7 new games, 70,688 new-game CCU). Voxel / blocky art is the top rising style at 2.12, the +1 formula is at 1.35 (39 new games) and Horror at 1.54. One Block Horrors But Gun (45,754 CCU at 21 days) and Horror One Block [GUNS] (15,098 at 8 days) prove blocky horror shooters are hot.",
+      "inspired_by": [
+        "One Block Horrors But Gun",
+        "Horror One Block [GUNS]"
+      ],
+      "differentiator": "The +1 stat formula applied to ammo across survival nights, not to speed or size.",
+      "art_style": "voxel_blocky",
+      "map_style": "open_world"
+    },
+    {
+      "title": "Hatch Ninjas for Raids 🥷",
+      "scope": "large",
+      "genre": "RPG · Gacha",
+      "mechanics": [
+        "Hatch / gacha",
+        "Fight / battle"
+      ],
+      "theme": "Anime",
+      "hook": "Hatch scrolls to summon anime ninja allies, build a squad of five and raid rival villages for gold and rare scrolls.",
+      "core_loop": [
+        "Hatch scrolls to summon ninja allies",
+        "Set your squad of five",
+        "Raid enemy villages in turn-based fights",
+        "Win gold and rare scrolls",
+        "Merge duplicate ninjas to rank them up"
+      ],
+      "twist": "Raids are turn-based with combo chains between specific ninja pairs, so team-building matters more than raw power.",
+      "monetization": [
+        "2x gold multiplier",
+        "Luck pass for rare scrolls",
+        "Speed pass for auto-battle",
+        "VIP lounge and storage pass"
+      ],
+      "retention": [
+        "Ninja index with mutations",
+        "Weekly boss raid",
+        "New village each [UPD]",
+        "Codes and limited banners"
+      ],
+      "why_now": "Fight / battle × Hatch / gacha is the top pair (9 new games, 329,399 new-game CCU). Turn-based RPG is rising at 2.83 (low confidence, one game holds 96%), Anime at 1.58 (up 0.95 this week) and Fight / battle at 1.22 (up 0.36). [UPD3] Anime Pixel Legends (308,851 CCU at 33 days) leads, and Anime Champions X [UPDATE] (19,329) backs it up.",
+      "inspired_by": [
+        "[UPD3] Anime Pixel Legends",
+        "Anime Champions X [UPDATE]"
+      ],
+      "differentiator": "Ninja village raids with pair combos, not a generic anime hero roster.",
+      "art_style": "anime",
+      "map_style": "zone_progression"
+    },
+    {
+      "title": "Be a Hero Mechanic 🦾",
+      "scope": "medium",
+      "genre": "Simulation · Tycoon",
+      "mechanics": [
+        "Sell / run a shop",
+        "Fight / battle"
+      ],
+      "theme": "Superheroes / powers",
+      "hook": "Superheroes come back from battles with smashed suits. Run the repair shop, fix them fast, and test each suit in a boss fight before handing it back.",
+      "core_loop": [
+        "A beaten-up hero walks into your garage",
+        "Fix the suit parts in a quick repair minigame",
+        "Test the suit yourself against a training boss",
+        "Hand it back and get paid by how well it fought",
+        "Upgrade tools and unlock legendary heroes as customers"
+      ],
+      "twist": "You can keep salvaged parts and build your own hero suit to fight in the city raid each weekend.",
+      "monetization": [
+        "2x pay multiplier",
+        "Speed pass for repairs",
+        "Storage pass for parts",
+        "VIP hero customers"
+      ],
+      "retention": [
+        "Hero customer index",
+        "Weekend city raid with your own suit",
+        "New hero each update",
+        "Shop decorating"
+      ],
+      "why_now": "Fight / battle × Sell / run a shop is a top pair (308,851 new-game CCU). Superheroes / powers is rising at 1.95 (up 1.33 this week), Sell / run a shop at 2.32 and the Be a ___ formula at 1.24 (up 0.25). [UPD3] Anime Pixel Legends (308,851 CCU) leads the pair, and [2x🍀] Defeat Ragdolls for Powers! (5,818) shows powers pulling new games.",
+      "inspired_by": [
+        "[UPD3] Anime Pixel Legends",
+        "[2x🍀] Defeat Ragdolls for Powers!"
+      ],
+      "differentiator": "A shop game where each order ends in a fight, so selling and combat feed each other.",
+      "art_style": "stylized",
+      "map_style": "interior"
     }
   ]
 }

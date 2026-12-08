@@ -68,18 +68,18 @@ Momentum = a category's share of young-game CCU divided by its share of all CCU.
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Voxel / blocky | 2.1x | high (21 new games, spread out) | 21 | 147,369 | 52 | One Block Horrors But Gun (45,754) |
-| Realistic | 1.59x | high (64 new games, spread out) | 64 | 366,060 | 159 | Realistic Ragdoll Traps (39,103) |
-| Dark / gritty | 1.08x | high (20 new games, spread out) | 20 | 207,976 | 72 | Horror Stories [The Hob] (43,434) |
+| Voxel / blocky | 2.12x | high (22 new games, spread out) | 22 | 151,750 | 53 | One Block Horrors But Gun (45,754) |
+| Realistic | 1.64x | high (65 new games, spread out) | 65 | 360,786 | 160 | Realistic Ragdoll Traps (39,103) |
+| Dark / gritty | 1.09x | high (21 new games, spread out) | 21 | 211,715 | 73 | Horror Stories [The Hob] (43,434) |
 
 ## Rising map styles
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Hub + zones / worlds | 1.83x | high (169 new games, spread out) | 169 | 803,624 | 995 | [UPD3] Anime Pixel Legends (308,851) |
-| Interiors / corridors | 1.51x | high (62 new games, spread out) | 62 | 337,330 | 191 | Horror Stories [The Hob] (43,434) |
-| Linear course / stages | 1.1x | high (83 new games, spread out) | 83 | 232,707 | 944 | One Block Horrors But Gun (45,754) |
-| Arena / battleground | 1.09x | high (116 new games, spread out) | 116 | 514,029 | 672 | Hyper Realistic Ragdoll (83,748) |
+| Hub + zones / worlds | 1.81x | high (167 new games, spread out) | 167 | 786,285 | 993 | [UPD3] Anime Pixel Legends (308,851) |
+| Interiors / corridors | 1.54x | high (65 new games, spread out) | 65 | 350,059 | 194 | Horror Stories [The Hob] (43,434) |
+| Linear course / stages | 1.15x | high (86 new games, spread out) | 86 | 251,963 | 947 | One Block Horrors But Gun (45,754) |
+| Arena / battleground | 1.06x | high (113 new games, spread out) | 113 | 495,326 | 670 | Hyper Realistic Ragdoll (83,748) |
 
 ## Untapped combinations (rising mechanic x strong theme, no tracked game)
 
