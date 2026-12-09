@@ -112,6 +112,8 @@ universe_id,tag,tag_type,source,confidence
 12454828,pass_vip,feature,keyword:passes,0.7
 12454828,emoji,formula,regex:name,1.0
 12454828,Roleplay & Avatar Sim,genre,roblox,1.0
+12454828,clicker,mechanic,keyword:description,0.4
+12454828,incremental,niche,keyword:description,0.4
 16371559,pass_multiplier,feature,keyword:passes,0.7
 16371559,pass_vip,feature,keyword:passes,0.7
 16371559,Roleplay & Avatar Sim,genre,roblox,1.0
@@ -895,6 +897,7 @@ universe_id,tag,tag_type,source,confidence
 106510584,money,theme,keyword:description,0.4
 106510584,vehicles,theme,keyword:description,0.6
 107172930,pass_multiplier,feature,keyword:passes,0.7
+107172930,update_tag,formula,regex:name,1.0
 107172930,Comedy,genre,roblox,1.0
 107172930,Survival,genre,roblox,1.0
 107172930,roleplay_life,mechanic,keyword:description,0.4
@@ -1280,7 +1283,6 @@ universe_id,tag,tag_type,source,confidence
 177749064,be_a,formula,regex:name,1.0
 177749064,RPG,genre,roblox,1.0
 177749064,Roleplay & Avatar Sim,genre,roblox,1.0
-177749064,break_mine,mechanic,keyword:description,0.4
 177749064,fight_battle,mechanic,keyword:description,0.4
 177749064,roleplay_life,mechanic,keyword:description,0.4
 177749064,tycoon_build,mechanic,keyword:description,0.6
@@ -2309,15 +2311,18 @@ universe_id,tag,tag_type,source,confidence
 581471540,Simulation,genre,roblox,1.0
 581471540,Sports,genre,roblox,1.0
 581471540,Incremental Simulator,subgenre,roblox,1.0
+595270616,limited_events,feature,keyword:description,0.6
 595270616,pass_multiplier,feature,keyword:passes,0.7
 595270616,emoji,formula,regex:name,1.0
 595270616,Military,genre,roblox,1.0
 595270616,Shooter,genre,roblox,1.0
+595270616,collect_index,mechanic,keyword:description,0.4
 595270616,fight_battle,mechanic,keyword:description,0.4
 595270616,sell_shop,mechanic,keyword:description,0.4
 595270616,shooter,mechanic,keyword:description,0.4
 595270616,shooter,niche,keyword:description,0.4
 595270616,Deathmatch Shooter,subgenre,roblox,1.0
+595270616,seasonal,theme,keyword:description,0.6
 597286316,pass_skip,feature,keyword:passes,0.7
 597286316,pass_speed,feature,keyword:passes,0.7
 597286316,Adventure,genre,roblox,1.0
@@ -2404,6 +2409,7 @@ universe_id,tag,tag_type,source,confidence
 625764726,base_building,feature,keyword:description,0.6
 625764726,daily_rewards,feature,keyword:description,0.6
 625764726,pvp,feature,keyword:description,0.6
+625764726,emoji,formula,regex:name,1.0
 625764726,RPG,genre,roblox,1.0
 625764726,Roleplay & Avatar Sim,genre,roblox,1.0
 625764726,dress_style,mechanic,keyword:passes_badges,0.7
@@ -2524,7 +2530,7 @@ universe_id,tag,tag_type,source,confidence
 703124385,Tower Obby,subgenre,roblox,1.0
 708100196,pass_storage,feature,keyword:passes,0.7
 708100196,emoji,formula,regex:name,1.0
-708100196,update_tag,formula,regex:name,1.0
+708100196,one_word,formula,regex:name,1.0
 708100196,Adventure,genre,roblox,1.0
 708100196,fishing,mechanic,keyword:description,0.4
 708100196,race_drive,mechanic,keyword:description,0.4
@@ -2651,6 +2657,8 @@ universe_id,tag,tag_type,source,confidence
 772169807,survive_nights,mechanic,keyword:name,0.9
 772169807,survival,niche,keyword:name,0.9
 772169807,horror,theme,keyword:description,0.4
+776385559,Comedy,genre,roblox,1.0
+776385559,Social,genre,roblox,1.0
 777511600,survive_x,formula,regex:name,1.0
 777511600,Survival,genre,roblox,1.0
 777511600,sell_shop,mechanic,keyword:description,0.4
@@ -3290,7 +3298,6 @@ universe_id,tag,tag_type,source,confidence
 1037979853,pass_multiplier,feature,keyword:passes,0.7
 1037979853,pass_speed,feature,keyword:passes,0.7
 1037979853,pass_vip,feature,keyword:passes,0.7
-1037979853,emoji,formula,regex:name,1.0
 1037979853,simulator,formula,regex:name,1.0
 1037979853,Adventure,genre,roblox,1.0
 1037979853,Simulation,genre,roblox,1.0
@@ -5329,17 +5336,14 @@ universe_id,tag,tag_type,source,confidence
 1673554668,codes,feature,keyword:description,0.6
 1673554668,pass_multiplier,feature,keyword:passes,0.7
 1673554668,pass_vip,feature,keyword:passes,0.7
-1673554668,emoji,formula,regex:name,1.0
 1673554668,Simulation,genre,roblox,1.0
-1673554668,race_drive,mechanic,keyword:description,0.6
-1673554668,sell_shop,mechanic,keyword:description,0.4
-1673554668,simulator,niche,keyword:description,0.4
+1673554668,race_drive,mechanic,keyword:description,0.4
 1673554668,Vehicle Sim,subgenre,roblox,1.0
 1673554668,ice_fire,theme,keyword:description,0.4
 1673554668,money,theme,keyword:description,0.4
 1673554668,prison,theme,keyword:description,0.4
 1673554668,school,theme,keyword:name,0.9
-1673554668,seasonal,theme,keyword:description,0.4
+1673554668,seasonal,theme,keyword:description,0.6
 1673768711,leaderboards,feature,keyword:description,0.6
 1673768711,pass_multiplier,feature,keyword:passes,0.7
 1673768711,pass_speed,feature,keyword:passes,0.7
@@ -5406,17 +5410,23 @@ universe_id,tag,tag_type,source,confidence
 1685316311,anime,theme,keyword:name,0.9
 1685316311,memes,theme,keyword:description,0.4
 1685316311,superheroes,theme,keyword:description,0.4
+1685325039,base_building,feature,keyword:description,0.6
 1685325039,pass_multiplier,feature,keyword:passes,0.7
 1685325039,x_vs_y,formula,regex:name,1.0
 1685325039,Action,genre,roblox,1.0
 1685325039,Fighting,genre,roblox,1.0
-1685325039,dress_style,mechanic,keyword:description,0.4
+1685325039,break_mine,mechanic,keyword:description,0.4
+1685325039,collect_index,mechanic,keyword:description,0.4
 1685325039,fight_battle,mechanic,keyword:description,0.6
+1685325039,grow_farm,mechanic,keyword:description,0.4
 1685325039,obby_climb,mechanic,keyword:description,0.4
+1685325039,tower_defense,mechanic,keyword:description,0.4
+1685325039,tycoon_build,mechanic,keyword:description,0.6
 1685325039,anime_fighting,niche,keyword:description,0.6
+1685325039,gardening_farming,niche,keyword:description,0.4
+1685325039,simulator,niche,keyword:description,0.4
 1685325039,Battlegrounds & Fighting,subgenre,roblox,1.0
-1685325039,animals,theme,keyword:description,0.4
-1685325039,memes,theme,keyword:description,0.4
+1685325039,memes,theme,keyword:description,0.6
 1685325039,superheroes,theme,keyword:name,0.9
 1686885941,base_building,feature,keyword:description,0.6
 1686885941,pass_speed,feature,keyword:passes,0.7
@@ -8197,6 +8207,7 @@ universe_id,tag,tag_type,source,confidence
 2441058607,dress_up,niche,keyword:name,0.9
 2441058607,roleplay_city,niche,keyword:description,0.4
 2441058607,Avatar Shopping,subgenre,roblox,1.0
+2443177453,update_tag,formula,regex:name,1.0
 2443177453,Action,genre,roblox,1.0
 2443177453,survive_nights,mechanic,keyword:description,0.4
 2443177453,Music & Rhythm,subgenre,roblox,1.0
@@ -8287,6 +8298,7 @@ universe_id,tag,tag_type,source,confidence
 2478815382,pass_multiplier,feature,keyword:passes,0.7
 2478815382,pass_speed,feature,keyword:passes,0.7
 2478815382,simulator,formula,regex:name,1.0
+2478815382,update_tag,formula,regex:name,1.0
 2478815382,Party & Casual,genre,roblox,1.0
 2478815382,collect_index,mechanic,keyword:description,0.4
 2478815382,obby_climb,mechanic,keyword:description,0.4
@@ -8627,6 +8639,7 @@ universe_id,tag,tag_type,source,confidence
 2564505263,pass_multiplier,feature,keyword:passes,0.7
 2564505263,pass_speed,feature,keyword:passes,0.7
 2564505263,pass_storage,feature,keyword:passes,0.7
+2564505263,emoji,formula,regex:name,1.0
 2564505263,simulator,formula,regex:name,1.0
 2564505263,Simulation,genre,roblox,1.0
 2564505263,plus_one_stat,mechanic,keyword:passes_badges,0.7
@@ -11715,8 +11728,11 @@ universe_id,tag,tag_type,source,confidence
 3408154779,emoji,formula,regex:name,1.0
 3408154779,Action,genre,roblox,1.0
 3408154779,Fighting,genre,roblox,1.0
-3408154779,fight_battle,mechanic,keyword:description,0.4
+3408154779,hit_swing,mechanic,keyword:description,0.6
+3408154779,race_drive,mechanic,keyword:description,0.4
+3408154779,racing_driving,niche,keyword:description,0.4
 3408154779,Battlegrounds & Fighting,subgenre,roblox,1.0
+3408154779,space,theme,keyword:description,0.4
 3417194043,daily_rewards,feature,keyword:name,0.9
 3417194043,leaderboards,feature,keyword:description,0.6
 3417194043,pvp,feature,keyword:description,0.6
@@ -12519,6 +12535,8 @@ universe_id,tag,tag_type,source,confidence
 3593138763,pass_multiplier,feature,keyword:passes,0.7
 3593138763,pass_skip,feature,keyword:passes,0.7
 3593138763,pass_storage,feature,keyword:passes,0.7
+3593138763,emoji,formula,regex:name,1.0
+3593138763,update_tag,formula,regex:name,1.0
 3593138763,Survival,genre,roblox,1.0
 3593138763,fishing,mechanic,keyword:passes_badges,0.7
 3593138763,forge_craft,mechanic,keyword:description,0.6
@@ -13909,6 +13927,7 @@ universe_id,tag,tag_type,source,confidence
 3962631979,pvp,feature,keyword:description,0.6
 3962631979,emoji,formula,regex:name,1.0
 3962631979,Obby & Platformer,genre,roblox,1.0
+3962631979,collect_index,mechanic,keyword:description,0.4
 3962631979,escape_run,mechanic,keyword:name,0.9
 3962631979,fight_battle,mechanic,keyword:description,0.6
 3962631979,hatch_gacha,mechanic,keyword:passes_badges,0.7
@@ -13928,6 +13947,7 @@ universe_id,tag,tag_type,source,confidence
 3962631979,food,theme,keyword:description,0.6
 3962631979,giant,theme,keyword:description,0.6
 3962631979,horror,theme,keyword:description,0.4
+3962631979,seasonal,theme,keyword:description,0.4
 3965173814,pass_auto,feature,keyword:passes,0.7
 3965173814,pass_luck,feature,keyword:passes,0.7
 3965173814,pass_multiplier,feature,keyword:passes,0.7
@@ -14716,6 +14736,11 @@ universe_id,tag,tag_type,source,confidence
 4161970303,Action RPG,subgenre,roblox,1.0
 4161970303,anime,theme,keyword:name,0.9
 4161970303,stone_rocks,theme,keyword:description,0.4
+4163096213,codes,feature,keyword:description,0.6
+4163096213,one_word,formula,regex:name,1.0
+4163096213,Action,genre,roblox,1.0
+4163096213,Fighting,genre,roblox,1.0
+4163096213,Battlegrounds & Fighting,subgenre,roblox,1.0
 4165164803,emoji,formula,regex:name,1.0
 4165164803,Entertainment,genre,roblox,1.0
 4165164803,dress_style,mechanic,keyword:description,0.4
@@ -15406,16 +15431,20 @@ universe_id,tag,tag_type,source,confidence
 4393276188,base_building,feature,keyword:name,0.9
 4393276188,codes,feature,keyword:description,0.6
 4393276188,pass_speed,feature,keyword:passes,0.7
+4393276188,rebirth,feature,keyword:description,0.6
 4393276188,Horror,genre,roblox,1.0
 4393276188,Simulation,genre,roblox,1.0
-4393276188,fight_battle,mechanic,keyword:description,0.4
+4393276188,fight_battle,mechanic,keyword:description,0.6
+4393276188,race_drive,mechanic,keyword:description,0.4
 4393276188,shooter,mechanic,keyword:passes_badges,0.7
+4393276188,survive_nights,mechanic,keyword:description,0.4
 4393276188,tower_defense,mechanic,keyword:name,0.9
 4393276188,tycoon_build,mechanic,keyword:name,0.9
 4393276188,shooter,niche,keyword:description,0.4
+4393276188,survival,niche,keyword:description,0.4
 4393276188,Tycoon,subgenre,roblox,1.0
-4393276188,military,theme,keyword:description,0.4
-4393276188,money,theme,keyword:description,0.4
+4393276188,military,theme,keyword:description,0.6
+4393276188,money,theme,keyword:description,0.6
 4393276188,zombies,theme,keyword:name,0.9
 4395344197,pass_multiplier,feature,keyword:passes,0.7
 4395344197,emoji,formula,regex:name,1.0
@@ -15515,7 +15544,6 @@ universe_id,tag,tag_type,source,confidence
 4420562665,codes,feature,keyword:description,0.6
 4420562665,pass_multiplier,feature,keyword:passes,0.7
 4420562665,pass_vip,feature,keyword:passes,0.7
-4420562665,update_tag,formula,regex:name,1.0
 4420562665,Simulation,genre,roblox,1.0
 4420562665,race_drive,mechanic,keyword:description,0.6
 4420562665,roleplay_life,mechanic,keyword:description,0.4
@@ -15822,9 +15850,10 @@ universe_id,tag,tag_type,source,confidence
 4495908296,space,theme,keyword:description,0.4
 4497460596,pvp,feature,keyword:description,0.6
 4497460596,emoji,formula,regex:name,1.0
+4497460596,x_vs_y,formula,regex:name,1.0
 4497460596,Adventure,genre,roblox,1.0
 4497460596,break_mine,mechanic,keyword:description,0.4
-4497460596,fight_battle,mechanic,keyword:name,0.9
+4497460596,fight_battle,mechanic,keyword:description,0.6
 4497460596,hatch_gacha,mechanic,keyword:description,0.6
 4497460596,obby_climb,mechanic,keyword:description,0.4
 4497460596,roleplay_life,mechanic,keyword:description,0.6
@@ -16256,13 +16285,11 @@ universe_id,tag,tag_type,source,confidence
 4571439504,pass_multiplier,feature,keyword:passes,0.7
 4571439504,pass_storage,feature,keyword:passes,0.7
 4571439504,pass_vip,feature,keyword:passes,0.7
-4571439504,emoji,formula,regex:name,1.0
 4571439504,Action,genre,roblox,1.0
 4571439504,dress_style,mechanic,keyword:passes_badges,0.7
 4571439504,escape_run,mechanic,keyword:description,0.4
 4571439504,fight_battle,mechanic,keyword:description,0.4
 4571439504,forge_craft,mechanic,keyword:description,0.4
-4571439504,race_drive,mechanic,keyword:description,0.4
 4571439504,roleplay_life,mechanic,keyword:name,0.9
 4571439504,shooter,mechanic,keyword:passes_badges,0.7
 4571439504,survive_nights,mechanic,keyword:description,0.6
@@ -16270,10 +16297,7 @@ universe_id,tag,tag_type,source,confidence
 4571439504,shooter,niche,keyword:description,0.4
 4571439504,survival,niche,keyword:description,0.6
 4571439504,Open World Action,subgenre,roblox,1.0
-4571439504,giant,theme,keyword:description,0.4
-4571439504,horror,theme,keyword:description,0.6
 4571439504,prison,theme,keyword:description,0.6
-4571439504,vehicles,theme,keyword:description,0.6
 4573906792,pvp,feature,keyword:description,0.6
 4573906792,one_word,formula,regex:name,1.0
 4573906792,Medieval,genre,roblox,1.0
@@ -17864,6 +17888,7 @@ universe_id,tag,tag_type,source,confidence
 4925010421,tycoon_build,mechanic,keyword:description,0.4
 4925010421,horror,niche,keyword:description,0.6
 4925010421,story,niche,keyword:description,0.4
+4925010421,Story,subgenre,roblox,1.0
 4925010421,horror,theme,keyword:description,0.6
 4925010421,space,theme,keyword:description,0.6
 4925331346,base_building,feature,keyword:description,0.6
@@ -18917,6 +18942,7 @@ universe_id,tag,tag_type,source,confidence
 5129563181,fantasy,theme,keyword:description,0.4
 5129563181,zombies,theme,keyword:description,0.6
 5129910500,pass_multiplier,feature,keyword:passes,0.7
+5129910500,pass_storage,feature,keyword:passes,0.7
 5129910500,update_tag,formula,regex:name,1.0
 5129910500,Fighting,genre,roblox,1.0
 5129910500,Survival,genre,roblox,1.0
@@ -20097,6 +20123,7 @@ universe_id,tag,tag_type,source,confidence
 5345619122,pass_multiplier,feature,keyword:passes,0.7
 5345619122,pass_vip,feature,keyword:passes,0.7
 5345619122,emoji,formula,regex:name,1.0
+5345619122,update_tag,formula,regex:name,1.0
 5345619122,Party & Casual,genre,roblox,1.0
 5345619122,party_minigames,mechanic,keyword:description,0.6
 5345619122,quiz_guess,mechanic,keyword:description,0.4
@@ -20407,6 +20434,15 @@ universe_id,tag,tag_type,source,confidence
 5418398862,disaster,theme,keyword:description,0.4
 5418398862,horror,theme,keyword:description,0.6
 5418398862,seasonal,theme,keyword:description,0.4
+5421640482,codes,feature,keyword:description,0.6
+5421640482,RPG,genre,roblox,1.0
+5421640482,disaster,niche,keyword:description,0.6
+5421640482,incremental,niche,keyword:description,0.4
+5421640482,Action RPG,subgenre,roblox,1.0
+5421640482,anime,theme,keyword:name,0.9
+5421640482,disaster,theme,keyword:description,0.6
+5421640482,ice_fire,theme,keyword:description,0.4
+5421640482,space,theme,keyword:description,0.4
 5421898784,leaderboards,feature,keyword:description,0.6
 5421898784,luck_boost,feature,keyword:description,0.6
 5421898784,pass_multiplier,feature,keyword:passes,0.7
@@ -21076,7 +21112,6 @@ universe_id,tag,tag_type,source,confidence
 5597371866,incremental,niche,keyword:description,0.6
 5597371866,Battlegrounds & Fighting,subgenre,roblox,1.0
 5599532653,limited_events,feature,keyword:description,0.6
-5599532653,emoji,formula,regex:name,1.0
 5599532653,Roleplay & Avatar Sim,genre,roblox,1.0
 5599532653,party_minigames,mechanic,keyword:passes_badges,0.7
 5599532653,roleplay_life,mechanic,keyword:description,0.6
@@ -21194,15 +21229,11 @@ universe_id,tag,tag_type,source,confidence
 5620182793,pass_multiplier,feature,keyword:passes,0.7
 5620182793,pass_speed,feature,keyword:passes,0.7
 5620182793,pass_vip,feature,keyword:passes,0.7
-5620182793,pvp,feature,keyword:description,0.6
 5620182793,Obby & Platformer,genre,roblox,1.0
-5620182793,fight_battle,mechanic,keyword:description,0.4
 5620182793,obby_climb,mechanic,keyword:name,0.9
 5620182793,race_drive,mechanic,keyword:description,0.6
-5620182793,survive_nights,mechanic,keyword:description,0.4
 5620182793,obby,niche,keyword:name,0.9
 5620182793,racing_driving,niche,keyword:description,0.6
-5620182793,seasonal,theme,keyword:description,0.6
 5620725145,update_tag,formula,regex:name,1.0
 5620725145,Simulation,genre,roblox,1.0
 5620725145,simulator,niche,keyword:description,0.4
@@ -22663,6 +22694,15 @@ universe_id,tag,tag_type,source,confidence
 5927446137,horror,niche,keyword:name,0.9
 5927446137,Exploration,subgenre,roblox,1.0
 5927446137,horror,theme,keyword:name,0.9
+5931217122,simulator,formula,regex:name,1.0
+5931217122,Simulation,genre,roblox,1.0
+5931217122,collect_index,mechanic,keyword:description,0.4
+5931217122,anime_fighting,niche,keyword:name,0.9
+5931217122,simulator,niche,keyword:name,0.9
+5931217122,Incremental Simulator,subgenre,roblox,1.0
+5931217122,anime,theme,keyword:name,0.9
+5931217122,fantasy,theme,keyword:name,0.9
+5931217122,vehicles,theme,keyword:description,0.4
 5937080379,pass_vip,feature,keyword:passes,0.7
 5937080379,Action,genre,roblox,1.0
 5937080379,Fighting,genre,roblox,1.0
@@ -24234,6 +24274,7 @@ universe_id,tag,tag_type,source,confidence
 6215464786,ice_fire,theme,keyword:description,0.4
 6215986499,codes,feature,keyword:description,0.6
 6215986499,pvp,feature,keyword:description,0.6
+6215986499,emoji,formula,regex:name,1.0
 6215986499,RPG,genre,roblox,1.0
 6215986499,collect_index,mechanic,keyword:description,0.4
 6215986499,fight_battle,mechanic,keyword:description,0.6
@@ -25081,8 +25122,8 @@ universe_id,tag,tag_type,source,confidence
 6401952734,animals,theme,keyword:name,0.9
 6404384774,pass_storage,feature,keyword:passes,0.7
 6404384774,pass_vip,feature,keyword:passes,0.7
+6404384774,emoji,formula,regex:name,1.0
 6404384774,Entertainment,genre,roblox,1.0
-6404384774,hangout,niche,keyword:description,0.4
 6404384774,Music & Audio,subgenre,roblox,1.0
 6404384774,music,theme,keyword:description,0.6
 6407388008,codes,feature,keyword:description,0.6
@@ -25565,6 +25606,19 @@ universe_id,tag,tag_type,source,confidence
 6490954291,tycoon_build,mechanic,keyword:description,0.4
 6490954291,Action RPG,subgenre,roblox,1.0
 6490954291,space,theme,keyword:description,0.6
+6491043682,codes,feature,keyword:description,0.6
+6491043682,daily_rewards,feature,keyword:description,0.6
+6491043682,limited_events,feature,keyword:description,0.6
+6491043682,update_tag,formula,regex:name,1.0
+6491043682,Simulation,genre,roblox,1.0
+6491043682,collect_index,mechanic,keyword:description,0.4
+6491043682,fishing,mechanic,keyword:description,0.4
+6491043682,race_drive,mechanic,keyword:name,0.9
+6491043682,sell_shop,mechanic,keyword:description,0.4
+6491043682,fishing,niche,keyword:description,0.4
+6491043682,racing_driving,niche,keyword:description,0.4
+6491043682,Vehicle Sim,subgenre,roblox,1.0
+6491043682,vehicles,theme,keyword:description,0.6
 6491900489,pass_cosmetic,feature,keyword:passes,0.7
 6491900489,Obby & Platformer,genre,roblox,1.0
 6491900489,hatch_gacha,mechanic,keyword:name,0.9
@@ -27480,6 +27534,7 @@ universe_id,tag,tag_type,source,confidence
 6801627818,ice_fire,theme,keyword:description,0.4
 6801627818,memes,theme,keyword:description,0.4
 6802522764,pass_multiplier,feature,keyword:passes,0.7
+6802522764,emoji,formula,regex:name,1.0
 6802522764,RPG,genre,roblox,1.0
 6802522764,fight_battle,mechanic,keyword:description,0.4
 6802522764,fantasy,theme,keyword:name,0.9
@@ -27517,7 +27572,6 @@ universe_id,tag,tag_type,source,confidence
 6814416690,job_shift,mechanic,keyword:description,0.4
 6814416690,roleplay_life,mechanic,keyword:passes_badges,0.7
 6818297884,pass_multiplier,feature,keyword:passes,0.7
-6818297884,update_tag,formula,regex:name,1.0
 6818297884,Action,genre,roblox,1.0
 6818297884,Battlegrounds & Fighting,subgenre,roblox,1.0
 6818915584,pass_multiplier,feature,keyword:passes,0.7
@@ -28261,6 +28315,8 @@ universe_id,tag,tag_type,source,confidence
 6964415405,shooter,niche,keyword:name,0.9
 6964415405,PvE Shooter,subgenre,roblox,1.0
 6964415405,prison,theme,keyword:description,0.4
+6968519664,pass_multiplier,feature,keyword:passes,0.7
+6968519664,pass_vip,feature,keyword:passes,0.7
 6968519664,pvp,feature,keyword:description,0.6
 6968519664,emoji,formula,regex:name,1.0
 6968519664,Party & Casual,genre,roblox,1.0
@@ -29254,7 +29310,7 @@ universe_id,tag,tag_type,source,confidence
 7171013135,survival,niche,keyword:name,0.9
 7171013135,giant,theme,keyword:description,0.4
 7171013135,horror,theme,keyword:description,0.4
-7171013135,zombies,theme,keyword:name,0.9
+7171013135,zombies,theme,keyword:description,0.4
 7172023529,pvp,feature,keyword:description,0.6
 7172023529,Action,genre,roblox,1.0
 7172023529,fight_battle,mechanic,keyword:passes_badges,0.7
@@ -30522,6 +30578,8 @@ universe_id,tag,tag_type,source,confidence
 7394964165,ocean,theme,keyword:description,0.4
 7394964165,school,theme,keyword:description,0.4
 7394964165,stone_rocks,theme,keyword:description,0.4
+7395015994,pass_cosmetic,feature,keyword:passes,0.7
+7395015994,pass_vip,feature,keyword:passes,0.7
 7395015994,Survival,genre,roblox,1.0
 7395015994,horror,niche,keyword:name,0.9
 7395015994,horror,theme,keyword:name,0.9
@@ -30759,6 +30817,7 @@ universe_id,tag,tag_type,source,confidence
 7447878628,pass_multiplier,feature,keyword:passes,0.7
 7447878628,pass_speed,feature,keyword:passes,0.7
 7447878628,pass_vip,feature,keyword:passes,0.7
+7447878628,emoji,formula,regex:name,1.0
 7447878628,Social,genre,roblox,1.0
 7447878628,hangout,niche,keyword:description,0.6
 7447878628,space,theme,keyword:description,0.4
@@ -32205,6 +32264,7 @@ universe_id,tag,tag_type,source,confidence
 7656769029,ocean,theme,keyword:description,0.4
 7656769029,zombies,theme,keyword:description,0.4
 7658192401,pass_speed,feature,keyword:passes,0.7
+7658192401,emoji,formula,regex:name,1.0
 7658192401,Obby & Platformer,genre,roblox,1.0
 7658192401,collect_index,mechanic,keyword:description,0.4
 7658192401,hit_swing,mechanic,keyword:passes_badges,0.7
@@ -32774,6 +32834,7 @@ universe_id,tag,tag_type,source,confidence
 7737892016,dress_up,niche,keyword:description,0.4
 7737892016,Dress Up,subgenre,roblox,1.0
 7737892016,fashion,theme,keyword:description,0.6
+7737892016,seasonal,theme,keyword:name,0.9
 7738524573,base_building,feature,keyword:description,0.6
 7738524573,codes,feature,keyword:description,0.6
 7738524573,limited_events,feature,keyword:description,0.6
@@ -34081,13 +34142,14 @@ universe_id,tag,tag_type,source,confidence
 7977073709,Tower Obby,subgenre,roblox,1.0
 7977073709,giant,theme,keyword:description,0.4
 7977073709,superheroes,theme,keyword:description,0.4
-7980040146,daily_rewards,feature,keyword:description,0.6
+7980040146,daily_rewards,feature,keyword:name,0.9
 7980040146,pass_auto,feature,keyword:passes,0.7
 7980040146,pass_multiplier,feature,keyword:passes,0.7
 7980040146,pass_speed,feature,keyword:passes,0.7
 7980040146,pass_storage,feature,keyword:passes,0.7
 7980040146,private_servers,feature,keyword:description,0.6
 7980040146,pvp,feature,keyword:description,0.6
+7980040146,update_tag,formula,regex:name,1.0
 7980040146,Simulation,genre,roblox,1.0
 7980040146,escape_run,mechanic,keyword:passes_badges,0.7
 7980040146,fight_battle,mechanic,keyword:passes_badges,0.7
@@ -34095,6 +34157,7 @@ universe_id,tag,tag_type,source,confidence
 7980040146,plus_one_stat,mechanic,keyword:name,0.9
 7980040146,Incremental Simulator,subgenre,roblox,1.0
 7981272670,luck_boost,feature,keyword:description,0.6
+7981272670,pass_speed,feature,keyword:passes,0.7
 7981272670,Obby & Platformer,genre,roblox,1.0
 7981272670,clicker,mechanic,keyword:description,0.4
 7981272670,obby_climb,mechanic,keyword:name,0.9
@@ -36262,6 +36325,7 @@ universe_id,tag,tag_type,source,confidence
 8438027136,Action,genre,roblox,1.0
 8438027136,Battlegrounds & Fighting,subgenre,roblox,1.0
 8438027136,military,theme,keyword:name,0.9
+8438027136,seasonal,theme,keyword:name,0.9
 8438735581,pass_cosmetic,feature,keyword:passes,0.7
 8438735581,emoji,formula,regex:name,1.0
 8438735581,Strategy,genre,roblox,1.0
@@ -36789,6 +36853,8 @@ universe_id,tag,tag_type,source,confidence
 8524864163,survival,niche,keyword:description,0.4
 8524864163,horror,theme,keyword:description,0.4
 8524864163,music,theme,keyword:description,0.4
+8526168206,pass_multiplier,feature,keyword:passes,0.7
+8526168206,pass_vip,feature,keyword:passes,0.7
 8526168206,Survival,genre,roblox,1.0
 8526168206,survive_nights,mechanic,keyword:name,0.9
 8526168206,survival,niche,keyword:name,0.9
@@ -37017,9 +37083,13 @@ universe_id,tag,tag_type,source,confidence
 8564089725,Incremental Simulator,subgenre,roblox,1.0
 8564089725,money,theme,keyword:description,0.4
 8564089725,superheroes,theme,keyword:description,0.4
+8566090843,pass_cosmetic,feature,keyword:passes,0.7
+8566090843,pass_vip,feature,keyword:passes,0.7
 8566090843,emoji,formula,regex:name,1.0
 8566090843,Roleplay & Avatar Sim,genre,roblox,1.0
+8566090843,dress_style,mechanic,keyword:passes_badges,0.7
 8566090843,roleplay_life,mechanic,keyword:name,0.9
+8566090843,shooter,mechanic,keyword:passes_badges,0.7
 8566090843,roleplay_city,niche,keyword:name,0.9
 8570876289,RPG,genre,roblox,1.0
 8570876289,Action RPG,subgenre,roblox,1.0
@@ -41233,7 +41303,6 @@ universe_id,tag,tag_type,source,confidence
 9317784977,auto_farm,feature,keyword:description,0.6
 9317784977,leaderboards,feature,keyword:description,0.6
 9317784977,pass_vip,feature,keyword:passes,0.7
-9317784977,emoji,formula,regex:name,1.0
 9317784977,Action,genre,roblox,1.0
 9317784977,hatch_gacha,mechanic,keyword:description,0.4
 9317784977,hit_swing,mechanic,keyword:description,0.6
@@ -41674,7 +41743,6 @@ universe_id,tag,tag_type,source,confidence
 9368056464,Dress Up,subgenre,roblox,1.0
 9368056464,fashion,theme,keyword:description,0.6
 9371639838,pass_vip,feature,keyword:passes,0.7
-9371639838,emoji,formula,regex:name,1.0
 9371639838,Puzzle,genre,roblox,1.0
 9371639838,race_drive,mechanic,keyword:description,0.4
 9371639838,shooter,mechanic,keyword:description,0.4
@@ -42788,7 +42856,6 @@ universe_id,tag,tag_type,source,confidence
 9531735651,stone_rocks,theme,keyword:description,0.4
 9534705677,auto_farm,feature,keyword:description,0.6
 9534705677,pass_vip,feature,keyword:passes,0.7
-9534705677,emoji,formula,regex:name,1.0
 9534705677,Shooter,genre,roblox,1.0
 9534705677,fight_battle,mechanic,keyword:description,0.4
 9534705677,hatch_gacha,mechanic,keyword:description,0.4
@@ -43896,16 +43963,29 @@ universe_id,tag,tag_type,source,confidence
 9630866039,job_shift,mechanic,keyword:name,0.9
 9630866039,sell_shop,mechanic,keyword:name,0.9
 9630866039,Life,subgenre,roblox,1.0
+9631240553,base_building,feature,keyword:description,0.6
+9631240553,daily_rewards,feature,keyword:description,0.6
 9631240553,luck_boost,feature,keyword:name,0.9
+9631240553,offline_earnings,feature,keyword:description,0.6
 9631240553,pass_multiplier,feature,keyword:passes,0.7
 9631240553,pass_vip,feature,keyword:passes,0.7
 9631240553,stealing,feature,keyword:name,0.9
 9631240553,steal_a,formula,regex:name,1.0
 9631240553,Simulation,genre,roblox,1.0
+9631240553,collect_index,mechanic,keyword:description,0.4
+9631240553,hatch_gacha,mechanic,keyword:description,0.4
 9631240553,steal_raid,mechanic,keyword:name,0.9
+9631240553,tower_defense,mechanic,keyword:description,0.4
+9631240553,tycoon_build,mechanic,keyword:description,0.4
+9631240553,brainrot,niche,keyword:description,0.6
 9631240553,lucky_block,niche,keyword:name,0.9
+9631240553,pet_collecting,niche,keyword:description,0.4
 9631240553,steal_a,niche,keyword:name,0.9
 9631240553,Tycoon,subgenre,roblox,1.0
+9631240553,brainrot,theme,keyword:description,0.6
+9631240553,money,theme,keyword:description,0.6
+9631240553,seasonal,theme,keyword:description,0.4
+9631240553,space,theme,keyword:description,0.4
 9633409501,base_building,feature,keyword:description,0.6
 9633409501,offline_earnings,feature,keyword:description,0.6
 9633409501,pass_multiplier,feature,keyword:passes,0.7
@@ -45873,6 +45953,8 @@ universe_id,tag,tag_type,source,confidence
 9790538284,brainrot,theme,keyword:name,0.9
 9790538284,money,theme,keyword:description,0.4
 9791601073,base_building,feature,keyword:description,0.6
+9791601073,pass_multiplier,feature,keyword:passes,0.7
+9791601073,pass_speed,feature,keyword:passes,0.7
 9791601073,escape_x,formula,regex:name,1.0
 9791601073,Simulation,genre,roblox,1.0
 9791601073,escape_run,mechanic,keyword:name,0.9
@@ -46691,8 +46773,6 @@ universe_id,tag,tag_type,source,confidence
 9848302960,Avatar Shopping,subgenre,roblox,1.0
 9848640469,pass_vip,feature,keyword:passes,0.7
 9848640469,Survival,genre,roblox,1.0
-9848640469,survive_nights,mechanic,keyword:name,0.9
-9848640469,horror,theme,keyword:name,0.9
 9851352969,emoji,formula,regex:name,1.0
 9851352969,Simulation,genre,roblox,1.0
 9851352969,Vehicle Sim,subgenre,roblox,1.0
@@ -48754,7 +48834,6 @@ universe_id,tag,tag_type,source,confidence
 9980643140,school,theme,keyword:description,0.4
 9987765473,pass_multiplier,feature,keyword:passes,0.7
 9987765473,pass_speed,feature,keyword:passes,0.7
-9987765473,update_tag,formula,regex:name,1.0
 9987765473,Simulation,genre,roblox,1.0
 9987765473,rng_roll,mechanic,keyword:name,0.9
 9987765473,rng,niche,keyword:name,0.9
@@ -49640,6 +49719,17 @@ universe_id,tag,tag_type,source,confidence
 10044193822,trade,mechanic,keyword:description,0.4
 10044193822,survival,niche,keyword:description,0.4
 10044193822,1 vs All,subgenre,roblox,1.0
+10044863366,leaderboards,feature,keyword:description,0.6
+10044863366,emoji,formula,regex:name,1.0
+10044863366,update_tag,formula,regex:name,1.0
+10044863366,Action,genre,roblox,1.0
+10044863366,collect_index,mechanic,keyword:description,0.4
+10044863366,fight_battle,mechanic,keyword:name,0.9
+10044863366,obby_climb,mechanic,keyword:description,0.6
+10044863366,survive_nights,mechanic,keyword:description,0.6
+10044863366,anime_fighting,niche,keyword:name,0.9
+10044863366,Battlegrounds & Fighting,subgenre,roblox,1.0
+10044863366,horror,theme,keyword:description,0.6
 10045085816,base_building,feature,keyword:name,0.9
 10045085816,Simulation,genre,roblox,1.0
 10045085816,collect_index,mechanic,keyword:description,0.4
@@ -51808,9 +51898,7 @@ universe_id,tag,tag_type,source,confidence
 10161515018,rng,niche,keyword:description,0.4
 10161515018,Tycoon,subgenre,roblox,1.0
 10161515018,animals,theme,keyword:description,0.4
-10161515018,food,theme,keyword:description,0.6
-10161515018,horror,theme,keyword:description,0.4
-10161515018,seasonal,theme,keyword:description,0.4
+10161515018,food,theme,keyword:description,0.4
 10161687713,pass_vip,feature,keyword:passes,0.7
 10161687713,emoji,formula,regex:name,1.0
 10161687713,job_shift,mechanic,keyword:description,0.4
@@ -52114,6 +52202,7 @@ universe_id,tag,tag_type,source,confidence
 10178518584,rebirth,feature,keyword:description,0.6
 10178518584,trading,feature,keyword:description,0.6
 10178518584,build_a,formula,regex:name,1.0
+10178518584,emoji,formula,regex:name,1.0
 10178518584,Simulation,genre,roblox,1.0
 10178518584,grow_farm,mechanic,keyword:name,0.9
 10178518584,hatch_gacha,mechanic,keyword:description,0.4
@@ -52123,6 +52212,7 @@ universe_id,tag,tag_type,source,confidence
 10178518584,tycoon,niche,keyword:description,0.4
 10178518584,Tycoon,subgenre,roblox,1.0
 10178518584,money,theme,keyword:description,0.4
+10178518584,seasonal,theme,keyword:description,0.4
 10178802449,offline_earnings,feature,keyword:description,0.6
 10178802449,pass_auto,feature,keyword:passes,0.7
 10178802449,pass_luck,feature,keyword:passes,0.7
@@ -53856,7 +53946,6 @@ universe_id,tag,tag_type,source,confidence
 10271723279,giant,theme,keyword:description,0.4
 10271723279,money,theme,keyword:description,0.4
 10271723279,music,theme,keyword:description,0.4
-10271723279,seasonal,theme,keyword:name,0.9
 10271723279,vehicles,theme,keyword:description,0.4
 10272020404,emoji,formula,regex:name,1.0
 10272020404,Obby & Platformer,genre,roblox,1.0
@@ -53884,6 +53973,13 @@ universe_id,tag,tag_type,source,confidence
 10272236945,survive_nights,mechanic,keyword:name,0.9
 10272236945,tower_defense,mechanic,keyword:description,0.4
 10272236945,survival,niche,keyword:name,0.9
+10272451142,emoji,formula,regex:name,1.0
+10272451142,Simulation,genre,roblox,1.0
+10272451142,race_drive,mechanic,keyword:name,0.9
+10272451142,roleplay_life,mechanic,keyword:description,0.4
+10272451142,racing_driving,niche,keyword:name,0.9
+10272451142,simulator,niche,keyword:description,0.4
+10272451142,Vehicle Sim,subgenre,roblox,1.0
 10272975313,base_building,feature,keyword:description,0.6
 10272975313,pass_multiplier,feature,keyword:passes,0.7
 10272975313,pass_storage,feature,keyword:passes,0.7
@@ -54568,6 +54664,11 @@ universe_id,tag,tag_type,source,confidence
 10310563053,collect_index,mechanic,keyword:description,0.4
 10310563053,grow_farm,mechanic,keyword:description,0.4
 10310616158,codes,feature,keyword:description,0.6
+10310616158,pass_auto,feature,keyword:passes,0.7
+10310616158,pass_luck,feature,keyword:passes,0.7
+10310616158,pass_multiplier,feature,keyword:passes,0.7
+10310616158,pass_skip,feature,keyword:passes,0.7
+10310616158,pass_storage,feature,keyword:passes,0.7
 10310616158,Simulation,genre,roblox,1.0
 10310616158,break_mine,mechanic,keyword:description,0.4
 10310616158,escape_run,mechanic,keyword:description,0.4
@@ -55169,6 +55270,7 @@ universe_id,tag,tag_type,source,confidence
 10351850295,pass_cosmetic,feature,keyword:passes,0.7
 10351850295,pass_multiplier,feature,keyword:passes,0.7
 10351850295,pass_speed,feature,keyword:passes,0.7
+10351850295,pass_storage,feature,keyword:passes,0.7
 10351850295,pass_vip,feature,keyword:passes,0.7
 10351850295,emoji,formula,regex:name,1.0
 10351850295,plus_one,formula,regex:name,1.0
@@ -57342,6 +57444,7 @@ universe_id,tag,tag_type,source,confidence
 10458789587,collect_index,mechanic,keyword:description,0.6
 10458789587,grow_farm,mechanic,keyword:description,0.4
 10458789587,obby_climb,mechanic,keyword:description,0.4
+10458789587,plus_one_stat,mechanic,keyword:passes_badges,0.7
 10458789587,roleplay_life,mechanic,keyword:name,0.9
 10458789587,sell_shop,mechanic,keyword:description,0.4
 10458789587,tycoon_build,mechanic,keyword:name,0.9
@@ -57994,12 +58097,15 @@ universe_id,tag,tag_type,source,confidence
 10500388554,roleplay_life,mechanic,keyword:name,0.9
 10500388554,roleplay_city,niche,keyword:name,0.9
 10500388554,Morph Roleplay,subgenre,roblox,1.0
+10501640692,pass_cosmetic,feature,keyword:passes,0.7
 10501640692,pass_luck,feature,keyword:passes,0.7
 10501640692,pass_multiplier,feature,keyword:passes,0.7
 10501640692,pass_skip,feature,keyword:passes,0.7
+10501640692,pass_speed,feature,keyword:passes,0.7
 10501640692,pass_vip,feature,keyword:passes,0.7
 10501640692,Survival,genre,roblox,1.0
 10501640692,collect_index,mechanic,keyword:description,0.4
+10501640692,grow_farm,mechanic,keyword:passes_badges,0.7
 10501640692,hatch_gacha,mechanic,keyword:passes_badges,0.7
 10501640692,1 vs All,subgenre,roblox,1.0
 10501640692,superheroes,theme,keyword:description,0.4
@@ -58475,9 +58581,8 @@ universe_id,tag,tag_type,source,confidence
 10520292284,ice_fire,theme,keyword:description,0.4
 10520829450,pass_cosmetic,feature,keyword:passes,0.7
 10520829450,pass_vip,feature,keyword:passes,0.7
-10520829450,pvp,feature,keyword:description,0.6
 10520829450,Party & Casual,genre,roblox,1.0
-10520829450,fight_battle,mechanic,keyword:description,0.4
+10520829450,seasonal,theme,keyword:description,0.6
 10520859168,codes,feature,keyword:description,0.6
 10520859168,pass_multiplier,feature,keyword:passes,0.7
 10520859168,emoji,formula,regex:name,1.0
@@ -59354,10 +59459,15 @@ universe_id,tag,tag_type,source,confidence
 10567073221,military,theme,keyword:description,0.6
 10567390088,Roleplay & Avatar Sim,genre,roblox,1.0
 10567390088,Animal Sim,subgenre,roblox,1.0
+10568246609,pass_cosmetic,feature,keyword:passes,0.7
+10568246609,pass_multiplier,feature,keyword:passes,0.7
+10568246609,pass_speed,feature,keyword:passes,0.7
+10568246609,pass_vip,feature,keyword:passes,0.7
 10568246609,emoji,formula,regex:name,1.0
 10568246609,Simulation,genre,roblox,1.0
 10568246609,collect_index,mechanic,keyword:description,0.4
 10568246609,party_minigames,mechanic,keyword:description,0.4
+10568246609,survive_nights,mechanic,keyword:passes_badges,0.7
 10568246609,anime_fighting,niche,keyword:description,0.4
 10568246609,Sandbox,subgenre,roblox,1.0
 10568246609,anime,theme,keyword:description,0.4
@@ -59434,6 +59544,7 @@ universe_id,tag,tag_type,source,confidence
 10572887321,pass_multiplier,feature,keyword:passes,0.7
 10572887321,pass_vip,feature,keyword:passes,0.7
 10572887321,pvp,feature,keyword:name,0.9
+10572887321,update_tag,formula,regex:name,1.0
 10572887321,Action,genre,roblox,1.0
 10572887321,fight_battle,mechanic,keyword:name,0.9
 10572887321,hit_swing,mechanic,keyword:description,0.6
@@ -59733,7 +59844,7 @@ universe_id,tag,tag_type,source,confidence
 10586283632,pass_multiplier,feature,keyword:passes,0.7
 10586283632,pass_speed,feature,keyword:passes,0.7
 10586283632,Survival,genre,roblox,1.0
-10586283632,fight_battle,mechanic,keyword:description,0.4
+10586283632,fight_battle,mechanic,keyword:passes_badges,0.7
 10586283632,rng_roll,mechanic,keyword:name,0.9
 10586283632,sell_shop,mechanic,keyword:description,0.6
 10586283632,shooter,mechanic,keyword:description,0.4
@@ -59964,6 +60075,8 @@ universe_id,tag,tag_type,source,confidence
 10593970310,memes,theme,keyword:description,0.6
 10593970310,vehicles,theme,keyword:description,0.4
 10595036919,luck_boost,feature,keyword:description,0.6
+10595036919,pass_multiplier,feature,keyword:passes,0.7
+10595036919,pass_vip,feature,keyword:passes,0.7
 10595036919,rebirth,feature,keyword:description,0.6
 10595036919,emoji,formula,regex:name,1.0
 10595036919,Simulation,genre,roblox,1.0
@@ -60075,6 +60188,7 @@ universe_id,tag,tag_type,source,confidence
 10599406058,emoji,formula,regex:name,1.0
 10599406058,Simulation,genre,roblox,1.0
 10599406058,grow_farm,mechanic,keyword:description,0.6
+10599406058,story,niche,keyword:name,0.9
 10599406058,Incremental Simulator,subgenre,roblox,1.0
 10599406058,giant,theme,keyword:description,0.4
 10599406058,ice_fire,theme,keyword:name,0.9
@@ -60755,7 +60869,6 @@ universe_id,tag,tag_type,source,confidence
 10632524471,horror,theme,keyword:description,0.4
 10632524471,money,theme,keyword:description,0.6
 10634461028,pass_multiplier,feature,keyword:passes,0.7
-10634461028,emoji,formula,regex:name,1.0
 10634461028,Simulation,genre,roblox,1.0
 10634461028,job_shift,mechanic,keyword:description,0.4
 10634461028,race_drive,mechanic,keyword:name,0.9
@@ -62551,6 +62664,14 @@ universe_id,tag,tag_type,source,confidence
 10747304833,merge,mechanic,keyword:name,0.9
 10747304833,tycoon_build,mechanic,keyword:description,0.6
 10747304833,Tycoon,subgenre,roblox,1.0
+10747384912,codes,feature,keyword:description,0.6
+10747384912,emoji,formula,regex:name,1.0
+10747384912,Survival,genre,roblox,1.0
+10747384912,fight_battle,mechanic,keyword:description,0.4
+10747384912,survive_nights,mechanic,keyword:description,0.6
+10747384912,tycoon_build,mechanic,keyword:description,0.4
+10747384912,survival,niche,keyword:description,0.4
+10747384912,Escape,subgenre,roblox,1.0
 10747710159,leaderboards,feature,keyword:description,0.6
 10747710159,pass_multiplier,feature,keyword:passes,0.7
 10747710159,pass_speed,feature,keyword:passes,0.7
@@ -63142,6 +63263,7 @@ universe_id,tag,tag_type,source,confidence
 10757545671,animals,theme,keyword:name,0.9
 10757545671,money,theme,keyword:description,0.4
 10757664290,base_building,feature,keyword:name,0.9
+10757664290,pass_storage,feature,keyword:passes,0.7
 10757664290,Simulation,genre,roblox,1.0
 10757664290,break_mine,mechanic,keyword:description,0.4
 10757664290,forge_craft,mechanic,keyword:description,0.6
@@ -63451,7 +63573,7 @@ universe_id,tag,tag_type,source,confidence
 10759534802,pass_multiplier,feature,keyword:passes,0.7
 10759534802,pass_speed,feature,keyword:passes,0.7
 10759534802,pass_vip,feature,keyword:passes,0.7
-10759534802,update_tag,formula,regex:name,1.0
+10759534802,emoji,formula,regex:name,1.0
 10759534802,Simulation,genre,roblox,1.0
 10759534802,fight_battle,mechanic,keyword:name,0.9
 10759534802,plus_one_stat,mechanic,keyword:description,0.4
@@ -64504,6 +64626,7 @@ universe_id,tag,tag_type,source,confidence
 10764774543,codes,feature,keyword:description,0.6
 10764774543,limited_events,feature,keyword:description,0.6
 10764774543,offline_earnings,feature,keyword:name,0.9
+10764774543,pass_multiplier,feature,keyword:passes,0.7
 10764774543,pvp,feature,keyword:name,0.9
 10764774543,emoji,formula,regex:name,1.0
 10764774543,Action,genre,roblox,1.0
@@ -64741,6 +64864,7 @@ universe_id,tag,tag_type,source,confidence
 10764982657,pass_speed,feature,keyword:passes,0.7
 10764982657,pass_vip,feature,keyword:passes,0.7
 10764982657,emoji,formula,regex:name,1.0
+10764982657,update_tag,formula,regex:name,1.0
 10764982657,Strategy,genre,roblox,1.0
 10764982657,hatch_gacha,mechanic,keyword:description,0.6
 10764982657,obby_climb,mechanic,keyword:name,0.9
@@ -64796,7 +64920,7 @@ universe_id,tag,tag_type,source,confidence
 10765012427,pass_luck,feature,keyword:passes,0.7
 10765012427,pass_multiplier,feature,keyword:passes,0.7
 10765012427,pass_speed,feature,keyword:passes,0.7
-10765012427,emoji,formula,regex:name,1.0
+10765012427,build_a,formula,regex:name,1.0
 10765012427,Simulation,genre,roblox,1.0
 10765012427,hatch_gacha,mechanic,keyword:passes_badges,0.7
 10765012427,job_shift,mechanic,keyword:description,0.4
@@ -65409,6 +65533,7 @@ universe_id,tag,tag_type,source,confidence
 10765526558,Party & Casual,genre,roblox,1.0
 10765526558,dice_cards,mechanic,keyword:description,0.4
 10765526558,fight_battle,mechanic,keyword:name,0.9
+10765526558,fishing,mechanic,keyword:description,0.4
 10765526558,hit_swing,mechanic,keyword:description,0.4
 10765526558,obby_climb,mechanic,keyword:description,0.6
 10765526558,party_minigames,mechanic,keyword:name,0.9
@@ -65417,11 +65542,17 @@ universe_id,tag,tag_type,source,confidence
 10765526558,rng_roll,mechanic,keyword:passes_badges,0.7
 10765526558,survive_nights,mechanic,keyword:passes_badges,0.7
 10765526558,trade,mechanic,keyword:passes_badges,0.7
+10765526558,fishing,niche,keyword:description,0.4
 10765526558,obby,niche,keyword:description,0.4
-10765526558,racing_driving,niche,keyword:description,0.6
+10765526558,racing_driving,niche,keyword:description,0.4
 10765526558,sports,niche,keyword:description,0.6
 10765526558,Minigame,subgenre,roblox,1.0
+10765526558,animals,theme,keyword:description,0.4
+10765526558,military,theme,keyword:description,0.4
+10765526558,music,theme,keyword:description,0.4
+10765526558,ocean,theme,keyword:description,0.4
 10765526558,sports,theme,keyword:description,0.6
+10765526558,stone_rocks,theme,keyword:description,0.4
 10765529256,Roleplay & Avatar Sim,genre,roblox,1.0
 10765529256,roleplay_life,mechanic,keyword:name,0.9
 10765529256,roleplay_city,niche,keyword:name,0.9
@@ -67117,7 +67248,6 @@ universe_id,tag,tag_type,source,confidence
 10766352755,pass_speed,feature,keyword:passes,0.7
 10766352755,pass_storage,feature,keyword:passes,0.7
 10766352755,pass_vip,feature,keyword:passes,0.7
-10766352755,emoji,formula,regex:name,1.0
 10766352755,plus_one,formula,regex:name,1.0
 10766352755,Simulation,genre,roblox,1.0
 10766352755,break_mine,mechanic,keyword:description,0.4
@@ -67492,6 +67622,11 @@ universe_id,tag,tag_type,source,confidence
 10766588474,Shooter,genre,roblox,1.0
 10766588474,shooter,mechanic,keyword:description,0.4
 10766588474,Deathmatch Shooter,subgenre,roblox,1.0
+10766591585,pass_auto,feature,keyword:passes,0.7
+10766591585,pass_multiplier,feature,keyword:passes,0.7
+10766591585,pass_speed,feature,keyword:passes,0.7
+10766591585,pass_storage,feature,keyword:passes,0.7
+10766591585,pass_vip,feature,keyword:passes,0.7
 10766591585,rebirth,feature,keyword:description,0.6
 10766591585,emoji,formula,regex:name,1.0
 10766591585,plus_one,formula,regex:name,1.0
@@ -68548,6 +68683,11 @@ universe_id,tag,tag_type,source,confidence
 10767425315,escape,niche,keyword:name,0.9
 10767425315,Incremental Simulator,subgenre,roblox,1.0
 10767425315,vehicles,theme,keyword:description,0.4
+10767440283,pass_auto,feature,keyword:passes,0.7
+10767440283,pass_luck,feature,keyword:passes,0.7
+10767440283,pass_multiplier,feature,keyword:passes,0.7
+10767440283,pass_speed,feature,keyword:passes,0.7
+10767440283,pass_vip,feature,keyword:passes,0.7
 10767440283,Simulation,genre,roblox,1.0
 10767440283,grow_farm,mechanic,keyword:name,0.9
 10767440283,hatch_gacha,mechanic,keyword:name,0.9
@@ -68582,7 +68722,7 @@ universe_id,tag,tag_type,source,confidence
 10767494536,stealing,feature,keyword:description,0.6
 10767494536,verb_for_noun,formula,regex:name,1.0
 10767494536,Simulation,genre,roblox,1.0
-10767494536,collect_index,mechanic,keyword:description,0.4
+10767494536,collect_index,mechanic,keyword:passes_badges,0.7
 10767494536,hatch_gacha,mechanic,keyword:name,0.9
 10767494536,obby_climb,mechanic,keyword:description,0.4
 10767494536,steal_raid,mechanic,keyword:description,0.4
@@ -69704,6 +69844,7 @@ universe_id,tag,tag_type,source,confidence
 10767957681,tycoon_build,mechanic,keyword:name,0.9
 10767957681,tycoon,niche,keyword:name,0.9
 10767957681,Tycoon,subgenre,roblox,1.0
+10767959822,update_tag,formula,regex:name,1.0
 10767959822,Action,genre,roblox,1.0
 10767959822,clicker,mechanic,keyword:description,0.4
 10767959822,fight_battle,mechanic,keyword:name,0.9
@@ -69721,6 +69862,7 @@ universe_id,tag,tag_type,source,confidence
 10767968712,pass_auto,feature,keyword:passes,0.7
 10767968712,pass_multiplier,feature,keyword:passes,0.7
 10767968712,pass_vip,feature,keyword:passes,0.7
+10767968712,emoji,formula,regex:name,1.0
 10767968712,simulator,formula,regex:name,1.0
 10767968712,Simulation,genre,roblox,1.0
 10767968712,break_mine,mechanic,keyword:description,0.4
@@ -70325,7 +70467,6 @@ universe_id,tag,tag_type,source,confidence
 10768266283,leaderboards,feature,keyword:description,0.6
 10768266283,pass_multiplier,feature,keyword:passes,0.7
 10768266283,trading,feature,keyword:description,0.6
-10768266283,emoji,formula,regex:name,1.0
 10768266283,Shooter,genre,roblox,1.0
 10768266283,collect_index,mechanic,keyword:passes_badges,0.7
 10768266283,dress_style,mechanic,keyword:description,0.4
@@ -70523,6 +70664,19 @@ universe_id,tag,tag_type,source,confidence
 10768358494,Tycoon,subgenre,roblox,1.0
 10768358494,animals,theme,keyword:description,0.4
 10768358494,money,theme,keyword:description,0.6
+10768359714,daily_rewards,feature,keyword:description,0.6
+10768359714,pvp,feature,keyword:description,0.6
+10768359714,rebirth,feature,keyword:description,0.6
+10768359714,Simulation,genre,roblox,1.0
+10768359714,fight_battle,mechanic,keyword:description,0.6
+10768359714,hit_swing,mechanic,keyword:description,0.4
+10768359714,rng_roll,mechanic,keyword:description,0.4
+10768359714,anime_fighting,niche,keyword:description,0.4
+10768359714,Incremental Simulator,subgenre,roblox,1.0
+10768359714,giant,theme,keyword:description,0.4
+10768359714,money,theme,keyword:description,0.4
+10768359714,nature,theme,keyword:description,0.4
+10768359714,vehicles,theme,keyword:description,0.6
 10768362181,pass_auto,feature,keyword:passes,0.7
 10768362181,pass_cosmetic,feature,keyword:passes,0.7
 10768362181,pass_luck,feature,keyword:passes,0.7
@@ -70573,7 +70727,6 @@ universe_id,tag,tag_type,source,confidence
 10768371213,shooter,niche,keyword:description,0.4
 10768371213,Battlegrounds & Fighting,subgenre,roblox,1.0
 10768371213,ice_fire,theme,keyword:description,0.6
-10768372261,emoji,formula,regex:name,1.0
 10768372261,Simulation,genre,roblox,1.0
 10768372261,collect_index,mechanic,keyword:description,0.4
 10768372261,race_drive,mechanic,keyword:description,0.4
@@ -71330,8 +71483,9 @@ universe_id,tag,tag_type,source,confidence
 10768628464,simulator,niche,keyword:name,0.9
 10768628464,Incremental Simulator,subgenre,roblox,1.0
 10768628464,anime,theme,keyword:name,0.9
+10768629002,pass_multiplier,feature,keyword:passes,0.7
+10768629002,pass_vip,feature,keyword:passes,0.7
 10768629002,emoji,formula,regex:name,1.0
-10768629002,update_tag,formula,regex:name,1.0
 10768629002,Action,genre,roblox,1.0
 10768629002,Battlegrounds & Fighting,subgenre,roblox,1.0
 10768629002,ice_fire,theme,keyword:name,0.9
@@ -71346,6 +71500,7 @@ universe_id,tag,tag_type,source,confidence
 10768630078,animals,theme,keyword:name,0.9
 10768634654,luck_boost,feature,keyword:description,0.6
 10768634654,pass_speed,feature,keyword:passes,0.7
+10768634654,emoji,formula,regex:name,1.0
 10768634654,Action,genre,roblox,1.0
 10768634654,fight_battle,mechanic,keyword:description,0.6
 10768634654,hit_swing,mechanic,keyword:description,0.4
@@ -72644,7 +72799,7 @@ universe_id,tag,tag_type,source,confidence
 10769196533,pass_speed,feature,keyword:passes,0.7
 10769196533,pass_vip,feature,keyword:passes,0.7
 10769196533,stealing,feature,keyword:name,0.9
-10769196533,steal_a,formula,regex:name,1.0
+10769196533,emoji,formula,regex:name,1.0
 10769196533,Simulation,genre,roblox,1.0
 10769196533,hatch_gacha,mechanic,keyword:name,0.9
 10769196533,party_minigames,mechanic,keyword:description,0.6
@@ -72952,7 +73107,6 @@ universe_id,tag,tag_type,source,confidence
 10769338802,grow_farm,mechanic,keyword:description,0.4
 10769338802,hit_swing,mechanic,keyword:name,0.9
 10769338802,plus_one_stat,mechanic,keyword:name,0.9
-10769338802,sports,niche,keyword:description,0.4
 10769338802,Incremental Simulator,subgenre,roblox,1.0
 10769338802,sports,theme,keyword:name,0.9
 10769338802,vehicles,theme,keyword:description,0.4
@@ -73097,8 +73251,6 @@ universe_id,tag,tag_type,source,confidence
 10769393753,pass_multiplier,feature,keyword:passes,0.7
 10769393753,pass_storage,feature,keyword:passes,0.7
 10769393753,pass_vip,feature,keyword:passes,0.7
-10769393753,emoji,formula,regex:name,1.0
-10769393753,update_tag,formula,regex:name,1.0
 10769393753,Sports & Racing,genre,roblox,1.0
 10769393753,paint_create,mechanic,keyword:description,0.6
 10769393753,shooter,mechanic,keyword:description,0.6
@@ -73243,7 +73395,6 @@ universe_id,tag,tag_type,source,confidence
 10769448887,collect_index,mechanic,keyword:description,0.4
 10769448887,dress_style,mechanic,keyword:description,0.4
 10769448887,fight_battle,mechanic,keyword:description,0.6
-10769448887,party_minigames,mechanic,keyword:description,0.4
 10769448887,rng_roll,mechanic,keyword:description,0.4
 10769448887,tycoon_build,mechanic,keyword:description,0.4
 10769448887,anime_fighting,niche,keyword:name,0.9
@@ -73550,6 +73701,7 @@ universe_id,tag,tag_type,source,confidence
 10769542070,shooter,niche,keyword:description,0.4
 10769542070,Racing,subgenre,roblox,1.0
 10769542070,money,theme,keyword:description,0.4
+10769542070,seasonal,theme,keyword:name,0.9
 10769542070,vehicles,theme,keyword:description,0.6
 10769543567,codes,feature,keyword:description,0.6
 10769543567,pass_multiplier,feature,keyword:passes,0.7
@@ -73709,9 +73861,10 @@ universe_id,tag,tag_type,source,confidence
 10769569077,pass_skip,feature,keyword:passes,0.7
 10769569077,pass_storage,feature,keyword:passes,0.7
 10769569077,pass_vip,feature,keyword:passes,0.7
+10769569077,pvp,feature,keyword:name,0.9
 10769569077,emoji,formula,regex:name,1.0
 10769569077,Action,genre,roblox,1.0
-10769569077,fight_battle,mechanic,keyword:description,0.6
+10769569077,fight_battle,mechanic,keyword:name,0.9
 10769569077,forge_craft,mechanic,keyword:description,0.4
 10769569077,merge,mechanic,keyword:description,0.4
 10769569077,survive_nights,mechanic,keyword:description,0.4
@@ -73719,7 +73872,6 @@ universe_id,tag,tag_type,source,confidence
 10769569077,anime_fighting,niche,keyword:description,0.6
 10769569077,Open World Action,subgenre,roblox,1.0
 10769569077,horror,theme,keyword:description,0.4
-10769569077,seasonal,theme,keyword:name,0.9
 10769569077,superheroes,theme,keyword:description,0.4
 10769569954,pass_multiplier,feature,keyword:passes,0.7
 10769569954,pass_vip,feature,keyword:passes,0.7
@@ -73748,13 +73900,13 @@ universe_id,tag,tag_type,source,confidence
 10769574323,Deathmatch Shooter,subgenre,roblox,1.0
 10769578217,codes,feature,keyword:description,0.6
 10769578217,leaderboards,feature,keyword:description,0.6
-10769578217,limited_events,feature,keyword:description,0.6
 10769578217,pvp,feature,keyword:name,0.9
 10769578217,Shooter,genre,roblox,1.0
 10769578217,fight_battle,mechanic,keyword:name,0.9
-10769578217,forge_craft,mechanic,keyword:description,0.6
+10769578217,forge_craft,mechanic,keyword:description,0.4
 10769578217,Battle Royale,subgenre,roblox,1.0
-10769578217,seasonal,theme,keyword:name,0.9
+10769578217,food,theme,keyword:description,0.4
+10769578217,nature,theme,keyword:description,0.4
 10769578834,Adventure,genre,roblox,1.0
 10769578834,collect_index,mechanic,keyword:description,0.4
 10769578834,Scavenger Hunt,subgenre,roblox,1.0
@@ -73771,6 +73923,7 @@ universe_id,tag,tag_type,source,confidence
 10769582272,Action,genre,roblox,1.0
 10769582272,Open World Action,subgenre,roblox,1.0
 10769582466,Survival,genre,roblox,1.0
+10769593089,pass_vip,feature,keyword:passes,0.7
 10769593089,emoji,formula,regex:name,1.0
 10769593089,Social,genre,roblox,1.0
 10769593089,dress_style,mechanic,keyword:description,0.4
@@ -73918,7 +74071,6 @@ universe_id,tag,tag_type,source,confidence
 10769630190,pass_multiplier,feature,keyword:passes,0.7
 10769630190,pass_speed,feature,keyword:passes,0.7
 10769630190,pass_vip,feature,keyword:passes,0.7
-10769630190,update_tag,formula,regex:name,1.0
 10769630190,Simulation,genre,roblox,1.0
 10769630190,forge_craft,mechanic,keyword:description,0.4
 10769630190,rng_roll,mechanic,keyword:description,0.4
@@ -74616,7 +74768,6 @@ universe_id,tag,tag_type,source,confidence
 10769850125,pass_vip,feature,keyword:passes,0.7
 10769850125,emoji,formula,regex:name,1.0
 10769850125,simulator,formula,regex:name,1.0
-10769850125,update_tag,formula,regex:name,1.0
 10769850125,Sports & Racing,genre,roblox,1.0
 10769850125,fight_battle,mechanic,keyword:name,0.9
 10769850125,simulator,niche,keyword:name,0.9
@@ -74979,7 +75130,7 @@ universe_id,tag,tag_type,source,confidence
 10769973437,hangout,niche,keyword:description,0.4
 10769973437,simulator,niche,keyword:description,0.4
 10769973437,Incremental Simulator,subgenre,roblox,1.0
-10769973437,ocean,theme,keyword:description,0.4
+10769973437,ocean,theme,keyword:description,0.6
 10769973437,vehicles,theme,keyword:description,0.4
 10769990881,pass_vip,feature,keyword:passes,0.7
 10769990881,emoji,formula,regex:name,1.0
@@ -75751,6 +75902,9 @@ universe_id,tag,tag_type,source,confidence
 10770306793,Incremental Simulator,subgenre,roblox,1.0
 10770306793,seasonal,theme,keyword:description,0.4
 10770306793,stone_rocks,theme,keyword:description,0.4
+10770308102,emoji,formula,regex:name,1.0
+10770308102,Roleplay & Avatar Sim,genre,roblox,1.0
+10770308102,Life,subgenre,roblox,1.0
 10770316327,daily_rewards,feature,keyword:description,0.6
 10770316327,leaderboards,feature,keyword:description,0.6
 10770316327,pvp,feature,keyword:name,0.9
@@ -76172,6 +76326,7 @@ universe_id,tag,tag_type,source,confidence
 10770504297,shooter,niche,keyword:description,0.6
 10770504297,Deathmatch Shooter,subgenre,roblox,1.0
 10770526777,base_building,feature,keyword:description,0.6
+10770526777,emoji,formula,regex:name,1.0
 10770526777,Survival,genre,roblox,1.0
 10770526777,tycoon_build,mechanic,keyword:description,0.4
 10770526777,disaster,theme,keyword:description,0.4
@@ -76469,7 +76624,6 @@ universe_id,tag,tag_type,source,confidence
 10770631219,pass_skip,feature,keyword:passes,0.7
 10770631219,pass_vip,feature,keyword:passes,0.7
 10770631219,pvp,feature,keyword:description,0.6
-10770631219,update_tag,formula,regex:name,1.0
 10770631219,Action,genre,roblox,1.0
 10770631219,fight_battle,mechanic,keyword:name,0.9
 10770631219,hatch_gacha,mechanic,keyword:description,0.4
@@ -76790,7 +76944,6 @@ universe_id,tag,tag_type,source,confidence
 10770784203,superheroes,theme,keyword:description,0.4
 10770788664,base_building,feature,keyword:description,0.6
 10770788664,pass_vip,feature,keyword:passes,0.7
-10770788664,update_tag,formula,regex:name,1.0
 10770788664,Simulation,genre,roblox,1.0
 10770788664,race_drive,mechanic,keyword:description,0.6
 10770788664,tycoon_build,mechanic,keyword:description,0.6
@@ -76937,6 +77090,7 @@ universe_id,tag,tag_type,source,confidence
 10770853593,vehicles,theme,keyword:description,0.4
 10770854672,daily_rewards,feature,keyword:description,0.6
 10770854672,leaderboards,feature,keyword:description,0.6
+10770854672,limited_events,feature,keyword:description,0.6
 10770854672,offline_earnings,feature,keyword:description,0.6
 10770854672,pass_luck,feature,keyword:passes,0.7
 10770854672,pass_multiplier,feature,keyword:passes,0.7
@@ -76948,14 +77102,17 @@ universe_id,tag,tag_type,source,confidence
 10770854672,Simulation,genre,roblox,1.0
 10770854672,break_mine,mechanic,keyword:description,0.4
 10770854672,clicker,mechanic,keyword:description,0.4
-10770854672,collect_index,mechanic,keyword:description,0.4
+10770854672,collect_index,mechanic,keyword:description,0.6
 10770854672,grow_farm,mechanic,keyword:description,0.6
 10770854672,trade,mechanic,keyword:description,0.4
 10770854672,incremental,niche,keyword:name,0.9
 10770854672,pet_collecting,niche,keyword:description,0.6
 10770854672,Incremental Simulator,subgenre,roblox,1.0
 10770854672,animals,theme,keyword:description,0.6
+10770854672,disaster,theme,keyword:description,0.4
 10770854672,giant,theme,keyword:description,0.4
+10770854672,nature,theme,keyword:description,0.4
+10770854672,seasonal,theme,keyword:name,0.9
 10770854672,space,theme,keyword:description,0.6
 10770854672,stone_rocks,theme,keyword:description,0.4
 10770879065,pass_multiplier,feature,keyword:passes,0.7
@@ -77014,6 +77171,14 @@ universe_id,tag,tag_type,source,confidence
 10770904982,codes,feature,keyword:description,0.6
 10770904982,leaderboards,feature,keyword:description,0.6
 10770904982,limited_events,feature,keyword:description,0.6
+10770904982,pass_auto,feature,keyword:passes,0.7
+10770904982,pass_cosmetic,feature,keyword:passes,0.7
+10770904982,pass_luck,feature,keyword:passes,0.7
+10770904982,pass_multiplier,feature,keyword:passes,0.7
+10770904982,pass_skip,feature,keyword:passes,0.7
+10770904982,pass_speed,feature,keyword:passes,0.7
+10770904982,pass_storage,feature,keyword:passes,0.7
+10770904982,pass_vip,feature,keyword:passes,0.7
 10770904982,pets,feature,keyword:description,0.6
 10770904982,rebirth,feature,keyword:description,0.6
 10770904982,emoji,formula,regex:name,1.0
@@ -77021,10 +77186,10 @@ universe_id,tag,tag_type,source,confidence
 10770904982,collect_index,mechanic,keyword:description,0.4
 10770904982,fight_battle,mechanic,keyword:description,0.6
 10770904982,grow_farm,mechanic,keyword:description,0.4
-10770904982,hatch_gacha,mechanic,keyword:description,0.6
+10770904982,hatch_gacha,mechanic,keyword:passes_badges,0.7
 10770904982,obby_climb,mechanic,keyword:description,0.4
 10770904982,race_drive,mechanic,keyword:description,0.4
-10770904982,rng_roll,mechanic,keyword:description,0.6
+10770904982,rng_roll,mechanic,keyword:passes_badges,0.7
 10770904982,survive_nights,mechanic,keyword:name,0.9
 10770904982,tycoon_build,mechanic,keyword:description,0.4
 10770904982,pet_collecting,niche,keyword:description,0.6
@@ -77171,8 +77336,12 @@ universe_id,tag,tag_type,source,confidence
 10770939387,fishing,niche,keyword:name,0.9
 10770939387,brainrot,theme,keyword:description,0.4
 10770958899,base_building,feature,keyword:description,0.6
+10770958899,pass_vip,feature,keyword:passes,0.7
 10770958899,Survival,genre,roblox,1.0
+10770958899,collect_index,mechanic,keyword:passes_badges,0.7
+10770958899,forge_craft,mechanic,keyword:passes_badges,0.7
 10770958899,race_drive,mechanic,keyword:description,0.4
+10770958899,roleplay_life,mechanic,keyword:passes_badges,0.7
 10770958899,survive_nights,mechanic,keyword:name,0.9
 10770958899,tycoon_build,mechanic,keyword:description,0.4
 10770958899,ice_fire,theme,keyword:description,0.4
@@ -77409,6 +77578,8 @@ universe_id,tag,tag_type,source,confidence
 10771093259,simulator,niche,keyword:name,0.9
 10771093259,Vehicle Sim,subgenre,roblox,1.0
 10771093259,vehicles,theme,keyword:description,0.4
+10771096069,pass_multiplier,feature,keyword:passes,0.7
+10771096069,pass_speed,feature,keyword:passes,0.7
 10771096069,Simulation,genre,roblox,1.0
 10771096069,survive_nights,mechanic,keyword:passes_badges,0.7
 10771096069,Tycoon,subgenre,roblox,1.0
@@ -77551,10 +77722,11 @@ universe_id,tag,tag_type,source,confidence
 10771126583,racing_driving,niche,keyword:description,0.6
 10771126583,ancient,theme,keyword:description,0.6
 10771126583,horror,theme,keyword:description,0.4
-10771143770,one_word,formula,regex:name,1.0
+10771143770,pvp,feature,keyword:name,0.9
 10771143770,Shooter,genre,roblox,1.0
 10771143770,fight_battle,mechanic,keyword:description,0.4
-10771143770,hatch_gacha,mechanic,keyword:description,0.4
+10771143770,shooter,mechanic,keyword:description,0.4
+10771143770,shooter,niche,keyword:description,0.4
 10771143770,Deathmatch Shooter,subgenre,roblox,1.0
 10771155665,base_building,feature,keyword:description,0.6
 10771155665,codes,feature,keyword:description,0.6
@@ -77761,10 +77933,17 @@ universe_id,tag,tag_type,source,confidence
 10771303470,Story,subgenre,roblox,1.0
 10771303470,horror,theme,keyword:description,0.4
 10771303470,vehicles,theme,keyword:description,0.4
+10771317358,base_building,feature,keyword:description,0.6
 10771317358,pass_speed,feature,keyword:passes,0.7
 10771317358,x_vs_y,formula,regex:name,1.0
 10771317358,Strategy,genre,roblox,1.0
+10771317358,collect_index,mechanic,keyword:description,0.4
 10771317358,grow_farm,mechanic,keyword:name,0.9
+10771317358,obby_climb,mechanic,keyword:description,0.4
+10771317358,roleplay_life,mechanic,keyword:description,0.4
+10771317358,tower_defense,mechanic,keyword:description,0.6
+10771317358,tycoon_build,mechanic,keyword:description,0.4
+10771317358,tower_defense,niche,keyword:description,0.4
 10771317358,Tower Defense,subgenre,roblox,1.0
 10771317358,zombies,theme,keyword:name,0.9
 10771327607,pass_auto,feature,keyword:passes,0.7
@@ -78046,9 +78225,14 @@ universe_id,tag,tag_type,source,confidence
 10771447228,codes,feature,keyword:description,0.6
 10771447228,daily_rewards,feature,keyword:description,0.6
 10771447228,limited_events,feature,keyword:description,0.6
+10771447228,pass_auto,feature,keyword:passes,0.7
+10771447228,pass_multiplier,feature,keyword:passes,0.7
+10771447228,pass_skip,feature,keyword:passes,0.7
+10771447228,pass_speed,feature,keyword:passes,0.7
+10771447228,pass_vip,feature,keyword:passes,0.7
 10771447228,pvp,feature,keyword:description,0.6
 10771447228,RPG,genre,roblox,1.0
-10771447228,fight_battle,mechanic,keyword:description,0.6
+10771447228,fight_battle,mechanic,keyword:passes_badges,0.7
 10771447228,hatch_gacha,mechanic,keyword:description,0.4
 10771447228,roleplay_life,mechanic,keyword:description,0.4
 10771447228,tycoon_build,mechanic,keyword:description,0.4
@@ -78321,15 +78505,12 @@ universe_id,tag,tag_type,source,confidence
 10771611437,vehicles,theme,keyword:description,0.4
 10771620506,base_building,feature,keyword:name,0.9
 10771620506,pass_storage,feature,keyword:passes,0.7
-10771620506,emoji,formula,regex:name,1.0
-10771620506,update_tag,formula,regex:name,1.0
 10771620506,Simulation,genre,roblox,1.0
 10771620506,collect_index,mechanic,keyword:description,0.4
 10771620506,cook_serve,mechanic,keyword:description,0.4
 10771620506,steal_raid,mechanic,keyword:description,0.4
 10771620506,tycoon_build,mechanic,keyword:name,0.9
 10771620506,Tycoon,subgenre,roblox,1.0
-10771620506,seasonal,theme,keyword:description,0.4
 10771643321,base_building,feature,keyword:description,0.6
 10771643321,codes,feature,keyword:description,0.6
 10771643321,pass_luck,feature,keyword:passes,0.7
@@ -78484,9 +78665,11 @@ universe_id,tag,tag_type,source,confidence
 10771744914,emoji,formula,regex:name,1.0
 10771744914,Simulation,genre,roblox,1.0
 10771744914,collect_index,mechanic,keyword:name,0.9
+10771744914,grow_farm,mechanic,keyword:name,0.9
 10771744914,hit_swing,mechanic,keyword:description,0.4
 10771744914,roleplay_life,mechanic,keyword:description,0.4
 10771744914,tycoon_build,mechanic,keyword:description,0.4
+10771744914,gardening_farming,niche,keyword:name,0.9
 10771744914,pet_collecting,niche,keyword:name,0.9
 10771744914,Incremental Simulator,subgenre,roblox,1.0
 10771744914,animals,theme,keyword:name,0.9
@@ -78644,6 +78827,7 @@ universe_id,tag,tag_type,source,confidence
 10771812023,rebirth,feature,keyword:description,0.6
 10771812023,emoji,formula,regex:name,1.0
 10771812023,plus_one,formula,regex:name,1.0
+10771812023,update_tag,formula,regex:name,1.0
 10771812023,Simulation,genre,roblox,1.0
 10771812023,break_mine,mechanic,keyword:description,0.4
 10771812023,clicker,mechanic,keyword:name,0.9
@@ -79552,13 +79736,11 @@ universe_id,tag,tag_type,source,confidence
 10772223777,vehicles,theme,keyword:description,0.4
 10772237634,emoji,formula,regex:name,1.0
 10772237634,simulator,formula,regex:name,1.0
-10772237634,update_tag,formula,regex:name,1.0
 10772237634,Action,genre,roblox,1.0
 10772237634,hit_swing,mechanic,keyword:description,0.6
 10772237634,simulator,niche,keyword:name,0.9
 10772237634,Music & Rhythm,subgenre,roblox,1.0
 10772237634,music,theme,keyword:description,0.6
-10772237634,seasonal,theme,keyword:name,0.9
 10772242017,daily_rewards,feature,keyword:description,0.6
 10772242017,leaderboards,feature,keyword:description,0.6
 10772242017,luck_boost,feature,keyword:description,0.6
@@ -79648,6 +79830,7 @@ universe_id,tag,tag_type,source,confidence
 10772273905,pass_multiplier,feature,keyword:passes,0.7
 10772273905,pass_speed,feature,keyword:passes,0.7
 10772273905,pvp,feature,keyword:description,0.6
+10772273905,emoji,formula,regex:name,1.0
 10772273905,Action,genre,roblox,1.0
 10772273905,clicker,mechanic,keyword:description,0.4
 10772273905,fight_battle,mechanic,keyword:name,0.9
@@ -79682,7 +79865,9 @@ universe_id,tag,tag_type,source,confidence
 10772284025,limited_events,feature,keyword:description,0.6
 10772284025,luck_boost,feature,keyword:description,0.6
 10772284025,offline_earnings,feature,keyword:description,0.6
+10772284025,pass_luck,feature,keyword:passes,0.7
 10772284025,pass_multiplier,feature,keyword:passes,0.7
+10772284025,pass_vip,feature,keyword:passes,0.7
 10772284025,pets,feature,keyword:description,0.6
 10772284025,update_tag,formula,regex:name,1.0
 10772284025,Simulation,genre,roblox,1.0
@@ -79730,11 +79915,24 @@ universe_id,tag,tag_type,source,confidence
 10772288055,Simulation,genre,roblox,1.0
 10772288055,paint_create,mechanic,keyword:name,0.9
 10772288055,Sandbox,subgenre,roblox,1.0
+10772296119,pass_multiplier,feature,keyword:passes,0.7
 10772296119,Simulation,genre,roblox,1.0
 10772296119,break_mine,mechanic,keyword:description,0.4
 10772296119,race_drive,mechanic,keyword:name,0.9
 10772296119,money,theme,keyword:description,0.4
 10772296119,vehicles,theme,keyword:description,0.6
+10772307715,limited_events,feature,keyword:name,0.9
+10772307715,pvp,feature,keyword:description,0.6
+10772307715,emoji,formula,regex:name,1.0
+10772307715,update_tag,formula,regex:name,1.0
+10772307715,Adventure,genre,roblox,1.0
+10772307715,collect_index,mechanic,keyword:description,0.4
+10772307715,fight_battle,mechanic,keyword:description,0.6
+10772307715,hit_swing,mechanic,keyword:description,0.4
+10772307715,shooter,niche,keyword:description,0.4
+10772307715,Story,subgenre,roblox,1.0
+10772307715,stone_rocks,theme,keyword:description,0.4
+10772307715,vehicles,theme,keyword:description,0.4
 10772309189,codes,feature,keyword:description,0.6
 10772309189,leaderboards,feature,keyword:description,0.6
 10772309189,luck_boost,feature,keyword:description,0.6
@@ -80191,11 +80389,9 @@ universe_id,tag,tag_type,source,confidence
 10772606307,pass_vip,feature,keyword:passes,0.7
 10772606307,Simulation,genre,roblox,1.0
 10772606307,job_shift,mechanic,keyword:description,0.4
-10772606307,race_drive,mechanic,keyword:name,0.9
 10772606307,tycoon_build,mechanic,keyword:description,0.6
 10772606307,Vehicle Sim,subgenre,roblox,1.0
 10772606307,giant,theme,keyword:description,0.4
-10772606307,vehicles,theme,keyword:name,0.9
 10772611738,limited_events,feature,keyword:name,0.9
 10772611738,pass_cosmetic,feature,keyword:passes,0.7
 10772611738,pass_multiplier,feature,keyword:passes,0.7
@@ -81032,6 +81228,8 @@ universe_id,tag,tag_type,source,confidence
 10773207222,Battlegrounds & Fighting,subgenre,roblox,1.0
 10773207222,ice_fire,theme,keyword:description,0.4
 10773220786,codes,feature,keyword:description,0.6
+10773220786,pass_multiplier,feature,keyword:passes,0.7
+10773220786,pass_storage,feature,keyword:passes,0.7
 10773220786,Action,genre,roblox,1.0
 10773220786,break_mine,mechanic,keyword:description,0.4
 10773220786,fight_battle,mechanic,keyword:name,0.9
@@ -81302,7 +81500,6 @@ universe_id,tag,tag_type,source,confidence
 10773393923,giant,theme,keyword:description,0.6
 10773416193,base_building,feature,keyword:description,0.6
 10773416193,pvp,feature,keyword:description,0.6
-10773416193,emoji,formula,regex:name,1.0
 10773416193,Shooter,genre,roblox,1.0
 10773416193,break_mine,mechanic,keyword:description,0.4
 10773416193,fight_battle,mechanic,keyword:description,0.6
@@ -81381,8 +81578,8 @@ universe_id,tag,tag_type,source,confidence
 10773464016,offline_earnings,feature,keyword:description,0.6
 10773464016,pass_auto,feature,keyword:passes,0.7
 10773464016,pass_multiplier,feature,keyword:passes,0.7
+10773464016,build_a,formula,regex:name,1.0
 10773464016,emoji,formula,regex:name,1.0
-10773464016,update_tag,formula,regex:name,1.0
 10773464016,Simulation,genre,roblox,1.0
 10773464016,tycoon_build,mechanic,keyword:name,0.9
 10773464016,Tycoon,subgenre,roblox,1.0
@@ -81446,6 +81643,23 @@ universe_id,tag,tag_type,source,confidence
 10773488984,animals,theme,keyword:name,0.9
 10773488984,money,theme,keyword:description,0.6
 10773488984,vehicles,theme,keyword:description,0.4
+10773490788,pvp,feature,keyword:description,0.6
+10773490788,trading,feature,keyword:description,0.6
+10773490788,emoji,formula,regex:name,1.0
+10773490788,update_tag,formula,regex:name,1.0
+10773490788,Strategy,genre,roblox,1.0
+10773490788,fight_battle,mechanic,keyword:description,0.4
+10773490788,grow_farm,mechanic,keyword:description,0.6
+10773490788,hatch_gacha,mechanic,keyword:description,0.4
+10773490788,hit_swing,mechanic,keyword:description,0.4
+10773490788,obby_climb,mechanic,keyword:description,0.6
+10773490788,roleplay_life,mechanic,keyword:description,0.4
+10773490788,sell_shop,mechanic,keyword:description,0.4
+10773490788,tower_defense,mechanic,keyword:description,0.4
+10773490788,trade,mechanic,keyword:description,0.4
+10773490788,anime_fighting,niche,keyword:description,0.4
+10773490788,military,theme,keyword:description,0.4
+10773490788,money,theme,keyword:description,0.4
 10773493909,daily_rewards,feature,keyword:description,0.6
 10773493909,pass_multiplier,feature,keyword:passes,0.7
 10773493909,emoji,formula,regex:name,1.0
@@ -81526,6 +81740,7 @@ universe_id,tag,tag_type,source,confidence
 10773517934,pass_vip,feature,keyword:passes,0.7
 10773517934,emoji,formula,regex:name,1.0
 10773517934,tycoon,formula,regex:name,1.0
+10773517934,update_tag,formula,regex:name,1.0
 10773517934,Simulation,genre,roblox,1.0
 10773517934,escape_run,mechanic,keyword:description,0.4
 10773517934,obby_climb,mechanic,keyword:description,0.4
@@ -81584,13 +81799,12 @@ universe_id,tag,tag_type,source,confidence
 10773551785,pass_multiplier,feature,keyword:passes,0.7
 10773551785,pass_vip,feature,keyword:passes,0.7
 10773551785,pvp,feature,keyword:description,0.6
-10773551785,one_word,formula,regex:name,1.0
 10773551785,Shooter,genre,roblox,1.0
 10773551785,collect_index,mechanic,keyword:description,0.4
 10773551785,hit_swing,mechanic,keyword:description,0.6
 10773551785,rng_roll,mechanic,keyword:description,0.4
-10773551785,shooter,mechanic,keyword:description,0.4
-10773551785,shooter,niche,keyword:description,0.4
+10773551785,shooter,mechanic,keyword:name,0.9
+10773551785,shooter,niche,keyword:name,0.9
 10773551785,Deathmatch Shooter,subgenre,roblox,1.0
 10773551785,school,theme,keyword:description,0.4
 10773557013,pass_multiplier,feature,keyword:passes,0.7
@@ -82044,15 +82258,34 @@ universe_id,tag,tag_type,source,confidence
 10773755885,tycoon_build,mechanic,keyword:description,0.4
 10773755885,shooter,niche,keyword:description,0.6
 10773755885,Deathmatch Shooter,subgenre,roblox,1.0
+10773797495,base_building,feature,keyword:description,0.6
+10773797495,codes,feature,keyword:name,0.9
+10773797495,leaderboards,feature,keyword:description,0.6
+10773797495,offline_earnings,feature,keyword:description,0.6
+10773797495,emoji,formula,regex:name,1.0
+10773797495,simulator,formula,regex:name,1.0
+10773797495,Simulation,genre,roblox,1.0
+10773797495,collect_index,mechanic,keyword:description,0.4
+10773797495,obby_climb,mechanic,keyword:description,0.4
+10773797495,roleplay_life,mechanic,keyword:description,0.4
+10773797495,tycoon_build,mechanic,keyword:description,0.4
+10773797495,simulator,niche,keyword:name,0.9
+10773797495,Vehicle Sim,subgenre,roblox,1.0
+10773797495,food,theme,keyword:description,0.4
 10773801168,base_building,feature,keyword:description,0.6
 10773801168,daily_rewards,feature,keyword:description,0.6
 10773801168,limited_events,feature,keyword:description,0.6
 10773801168,luck_boost,feature,keyword:description,0.6
 10773801168,mutations,feature,keyword:description,0.6
+10773801168,pass_luck,feature,keyword:passes,0.7
+10773801168,pass_multiplier,feature,keyword:passes,0.7
+10773801168,pass_speed,feature,keyword:passes,0.7
+10773801168,pass_storage,feature,keyword:passes,0.7
+10773801168,pass_vip,feature,keyword:passes,0.7
 10773801168,emoji,formula,regex:name,1.0
 10773801168,Simulation,genre,roblox,1.0
 10773801168,collect_index,mechanic,keyword:description,0.4
-10773801168,fishing,mechanic,keyword:description,0.6
+10773801168,fishing,mechanic,keyword:passes_badges,0.7
 10773801168,hatch_gacha,mechanic,keyword:description,0.6
 10773801168,hit_swing,mechanic,keyword:description,0.6
 10773801168,sell_shop,mechanic,keyword:description,0.4
@@ -82234,6 +82467,22 @@ universe_id,tag,tag_type,source,confidence
 10773908096,Strategy,genre,roblox,1.0
 10773908096,obby_climb,mechanic,keyword:description,0.4
 10773908096,robots,theme,keyword:description,0.4
+10773908300,mutations,feature,keyword:description,0.6
+10773908300,offline_earnings,feature,keyword:description,0.6
+10773908300,emoji,formula,regex:name,1.0
+10773908300,verb_for_noun,formula,regex:name,1.0
+10773908300,Simulation,genre,roblox,1.0
+10773908300,break_mine,mechanic,keyword:description,0.4
+10773908300,collect_index,mechanic,keyword:description,0.6
+10773908300,fight_battle,mechanic,keyword:description,0.4
+10773908300,hit_swing,mechanic,keyword:name,0.9
+10773908300,sports,niche,keyword:name,0.9
+10773908300,Incremental Simulator,subgenre,roblox,1.0
+10773908300,animals,theme,keyword:name,0.9
+10773908300,food,theme,keyword:description,0.6
+10773908300,money,theme,keyword:description,0.6
+10773908300,sports,theme,keyword:name,0.9
+10773908300,vehicles,theme,keyword:description,0.4
 10773908876,base_building,feature,keyword:description,0.6
 10773908876,codes,feature,keyword:description,0.6
 10773908876,pass_multiplier,feature,keyword:passes,0.7
@@ -82394,7 +82643,8 @@ universe_id,tag,tag_type,source,confidence
 10774051115,Simulation,genre,roblox,1.0
 10774051115,collect_index,mechanic,keyword:description,0.4
 10774051115,hit_swing,mechanic,keyword:description,0.4
-10774051115,roleplay_life,mechanic,keyword:description,0.6
+10774051115,roleplay_life,mechanic,keyword:passes_badges,0.7
+10774051115,sell_shop,mechanic,keyword:passes_badges,0.7
 10774051115,pet_collecting,niche,keyword:description,0.6
 10774051115,story,niche,keyword:description,0.4
 10774051115,Incremental Simulator,subgenre,roblox,1.0
@@ -82494,6 +82744,7 @@ universe_id,tag,tag_type,source,confidence
 10774112978,Life,subgenre,roblox,1.0
 10774112978,money,theme,keyword:description,0.4
 10774112978,school,theme,keyword:description,0.6
+10774112978,seasonal,theme,keyword:name,0.9
 10774112978,vehicles,theme,keyword:description,0.6
 10774115183,codes,feature,keyword:description,0.6
 10774115183,pass_multiplier,feature,keyword:passes,0.7
@@ -82517,6 +82768,17 @@ universe_id,tag,tag_type,source,confidence
 10774115938,escape,niche,keyword:description,0.6
 10774115938,roleplay_city,niche,keyword:description,0.6
 10774115938,Life,subgenre,roblox,1.0
+10774137238,daily_rewards,feature,keyword:description,0.6
+10774137238,emoji,formula,regex:name,1.0
+10774137238,update_tag,formula,regex:name,1.0
+10774137238,Sports & Racing,genre,roblox,1.0
+10774137238,dice_cards,mechanic,keyword:description,0.6
+10774137238,hit_swing,mechanic,keyword:description,0.4
+10774137238,job_shift,mechanic,keyword:description,0.4
+10774137238,obby_climb,mechanic,keyword:description,0.4
+10774137238,rng_roll,mechanic,keyword:description,0.4
+10774137238,roleplay_life,mechanic,keyword:name,0.9
+10774137238,Sports,subgenre,roblox,1.0
 10774140770,mutations,feature,keyword:description,0.6
 10774140770,offline_earnings,feature,keyword:description,0.6
 10774140770,pass_multiplier,feature,keyword:passes,0.7
@@ -83043,7 +83305,7 @@ universe_id,tag,tag_type,source,confidence
 10774467628,roleplay_life,mechanic,keyword:description,0.4
 10774467628,tycoon_build,mechanic,keyword:description,0.4
 10774467628,racing_driving,niche,keyword:description,0.4
-10774467628,Incremental Simulator,subgenre,roblox,1.0
+10774467628,Tycoon,subgenre,roblox,1.0
 10774467628,money,theme,keyword:name,0.9
 10774467628,space,theme,keyword:description,0.4
 10774467628,vehicles,theme,keyword:description,0.4
@@ -83116,6 +83378,7 @@ universe_id,tag,tag_type,source,confidence
 10774500456,pass_cosmetic,feature,keyword:passes,0.7
 10774500456,pass_luck,feature,keyword:passes,0.7
 10774500456,pass_multiplier,feature,keyword:passes,0.7
+10774500456,pass_skip,feature,keyword:passes,0.7
 10774500456,pass_speed,feature,keyword:passes,0.7
 10774500456,pass_vip,feature,keyword:passes,0.7
 10774500456,emoji,formula,regex:name,1.0
@@ -83165,6 +83428,10 @@ universe_id,tag,tag_type,source,confidence
 10774533985,shooter,mechanic,keyword:description,0.4
 10774533985,shooter,niche,keyword:description,0.4
 10774533985,Deathmatch Shooter,subgenre,roblox,1.0
+10774538332,emoji,formula,regex:name,1.0
+10774538332,Simulation,genre,roblox,1.0
+10774538332,job_shift,mechanic,keyword:description,0.4
+10774538332,Incremental Simulator,subgenre,roblox,1.0
 10774542255,emoji,formula,regex:name,1.0
 10774542255,Simulation,genre,roblox,1.0
 10774542255,paint_create,mechanic,keyword:name,0.9
@@ -83268,8 +83535,6 @@ universe_id,tag,tag_type,source,confidence
 10774598130,leaderboards,feature,keyword:description,0.6
 10774598130,pass_vip,feature,keyword:passes,0.7
 10774598130,pvp,feature,keyword:description,0.6
-10774598130,emoji,formula,regex:name,1.0
-10774598130,update_tag,formula,regex:name,1.0
 10774598130,Simulation,genre,roblox,1.0
 10774598130,break_mine,mechanic,keyword:description,0.6
 10774598130,clicker,mechanic,keyword:description,0.4
@@ -83669,7 +83934,6 @@ universe_id,tag,tag_type,source,confidence
 10774797593,pass_storage,feature,keyword:passes,0.7
 10774797593,pass_vip,feature,keyword:passes,0.7
 10774797593,stealing,feature,keyword:description,0.6
-10774797593,update_tag,formula,regex:name,1.0
 10774797593,Simulation,genre,roblox,1.0
 10774797593,grow_farm,mechanic,keyword:description,0.4
 10774797593,steal_raid,mechanic,keyword:description,0.6
@@ -83939,6 +84203,15 @@ universe_id,tag,tag_type,source,confidence
 10775036022,money,theme,keyword:description,0.4
 10775036022,school,theme,keyword:description,0.4
 10775036022,vehicles,theme,keyword:name,0.9
+10775036366,Survival,genre,roblox,1.0
+10775036366,escape_run,mechanic,keyword:description,0.4
+10775036366,survive_nights,mechanic,keyword:name,0.9
+10775036366,escape,niche,keyword:description,0.4
+10775036366,horror,niche,keyword:name,0.9
+10775036366,story,niche,keyword:description,0.4
+10775036366,survival,niche,keyword:description,0.6
+10775036366,horror,theme,keyword:name,0.9
+10775036366,seasonal,theme,keyword:name,0.9
 10775039999,base_building,feature,keyword:description,0.6
 10775039999,luck_boost,feature,keyword:name,0.9
 10775039999,pass_cosmetic,feature,keyword:passes,0.7
@@ -84221,6 +84494,10 @@ universe_id,tag,tag_type,source,confidence
 10775270346,ocean,theme,keyword:name,0.9
 10775281234,daily_rewards,feature,keyword:description,0.6
 10775281234,luck_boost,feature,keyword:description,0.6
+10775281234,pass_luck,feature,keyword:passes,0.7
+10775281234,pass_multiplier,feature,keyword:passes,0.7
+10775281234,pass_storage,feature,keyword:passes,0.7
+10775281234,pass_vip,feature,keyword:passes,0.7
 10775281234,pvp,feature,keyword:name,0.9
 10775281234,Survival,genre,roblox,1.0
 10775281234,escape_run,mechanic,keyword:description,0.4
@@ -84311,6 +84588,7 @@ universe_id,tag,tag_type,source,confidence
 10775331568,pass_speed,feature,keyword:passes,0.7
 10775331568,pass_storage,feature,keyword:passes,0.7
 10775331568,pets,feature,keyword:description,0.6
+10775331568,emoji,formula,regex:name,1.0
 10775331568,Roleplay & Avatar Sim,genre,roblox,1.0
 10775331568,grow_farm,mechanic,keyword:passes_badges,0.7
 10775331568,job_shift,mechanic,keyword:description,0.4
@@ -84366,7 +84644,9 @@ universe_id,tag,tag_type,source,confidence
 10775400864,giant,theme,keyword:description,0.4
 10775400864,ocean,theme,keyword:description,0.6
 10775401445,codes,feature,keyword:description,0.6
+10775401445,limited_events,feature,keyword:name,0.9
 10775401445,pass_multiplier,feature,keyword:passes,0.7
+10775401445,emoji,formula,regex:name,1.0
 10775401445,Simulation,genre,roblox,1.0
 10775401445,roleplay_life,mechanic,keyword:description,0.4
 10775401445,Vehicle Sim,subgenre,roblox,1.0
@@ -84839,6 +85119,7 @@ universe_id,tag,tag_type,source,confidence
 10775667396,food,theme,keyword:name,0.9
 10775667396,giant,theme,keyword:description,0.4
 10775667396,money,theme,keyword:description,0.4
+10775667396,seasonal,theme,keyword:description,0.4
 10775667396,vehicles,theme,keyword:description,0.4
 10775678632,pass_luck,feature,keyword:passes,0.7
 10775678632,pass_multiplier,feature,keyword:passes,0.7
@@ -84959,6 +85240,10 @@ universe_id,tag,tag_type,source,confidence
 10775759810,money,theme,keyword:description,0.6
 10775759810,ocean,theme,keyword:description,0.6
 10775759810,vehicles,theme,keyword:description,0.4
+10775784518,emoji,formula,regex:name,1.0
+10775784518,Social,genre,roblox,1.0
+10775784518,pet_care,mechanic,keyword:description,0.4
+10775799971,pass_vip,feature,keyword:passes,0.7
 10775799971,Simulation,genre,roblox,1.0
 10775799971,dress_style,mechanic,keyword:description,0.4
 10775799971,fight_battle,mechanic,keyword:description,0.4
@@ -85096,6 +85381,14 @@ universe_id,tag,tag_type,source,confidence
 10775965400,animals,theme,keyword:name,0.9
 10775965400,money,theme,keyword:description,0.4
 10775965400,vehicles,theme,keyword:description,0.4
+10775983011,codes,feature,keyword:description,0.6
+10775983011,Strategy,genre,roblox,1.0
+10775983011,collect_index,mechanic,keyword:description,0.4
+10775983011,fight_battle,mechanic,keyword:description,0.4
+10775983011,obby_climb,mechanic,keyword:description,0.4
+10775983011,anime,theme,keyword:description,0.4
+10775983011,robots,theme,keyword:description,0.4
+10775983011,stone_rocks,theme,keyword:description,0.4
 10775999929,daily_rewards,feature,keyword:description,0.6
 10775999929,emoji,formula,regex:name,1.0
 10775999929,Shopping,genre,roblox,1.0
@@ -85152,20 +85445,19 @@ universe_id,tag,tag_type,source,confidence
 10776161673,money,theme,keyword:description,0.6
 10776161673,vehicles,theme,keyword:description,0.4
 10776162764,pass_multiplier,feature,keyword:passes,0.7
-10776162764,pvp,feature,keyword:description,0.6
 10776162764,Simulation,genre,roblox,1.0
-10776162764,escape_run,mechanic,keyword:description,0.4
-10776162764,fight_battle,mechanic,keyword:description,0.6
 10776162764,hit_swing,mechanic,keyword:description,0.4
 10776162764,job_shift,mechanic,keyword:description,0.4
+10776162764,obby_climb,mechanic,keyword:description,0.6
 10776162764,shooter,mechanic,keyword:description,0.4
 10776162764,shooter,niche,keyword:description,0.4
+10776162764,sports,niche,keyword:description,0.4
 10776162764,Physics Sim,subgenre,roblox,1.0
 10776162764,giant,theme,keyword:description,0.4
 10776162764,ice_fire,theme,keyword:description,0.4
-10776162764,military,theme,keyword:description,0.4
-10776162764,space,theme,keyword:description,0.4
-10776162764,sports,theme,keyword:description,0.4
+10776162764,sports,theme,keyword:description,0.6
+10776162764,superheroes,theme,keyword:description,0.4
+10776162764,toys,theme,keyword:description,0.4
 10776162764,vehicles,theme,keyword:description,0.4
 10776176370,pass_storage,feature,keyword:passes,0.7
 10776176370,pass_vip,feature,keyword:passes,0.7
@@ -85194,7 +85486,6 @@ universe_id,tag,tag_type,source,confidence
 10776189082,escape,niche,keyword:description,0.4
 10776189082,shooter,niche,keyword:description,0.4
 10776189082,Physics Sim,subgenre,roblox,1.0
-10776189082,money,theme,keyword:description,0.4
 10776189082,robots,theme,keyword:description,0.4
 10776193497,leaderboards,feature,keyword:description,0.6
 10776193497,pass_cosmetic,feature,keyword:passes,0.7
@@ -85346,6 +85637,12 @@ universe_id,tag,tag_type,source,confidence
 10776373857,Simulation,genre,roblox,1.0
 10776373857,steal_raid,mechanic,keyword:name,0.9
 10776373857,Tycoon,subgenre,roblox,1.0
+10776383964,codes,feature,keyword:description,0.6
+10776383964,Simulation,genre,roblox,1.0
+10776383964,race_drive,mechanic,keyword:description,0.4
+10776383964,Vehicle Sim,subgenre,roblox,1.0
+10776383964,ocean,theme,keyword:description,0.4
+10776383964,vehicles,theme,keyword:name,0.9
 10776404377,base_building,feature,keyword:name,0.9
 10776404377,pass_storage,feature,keyword:passes,0.7
 10776404377,emoji,formula,regex:name,1.0
@@ -85373,6 +85670,10 @@ universe_id,tag,tag_type,source,confidence
 10776408857,eggs,theme,keyword:description,0.6
 10776408857,money,theme,keyword:description,0.4
 10776408857,vehicles,theme,keyword:description,0.4
+10776415800,Survival,genre,roblox,1.0
+10776415800,survive_nights,mechanic,keyword:description,0.4
+10776415800,survival,niche,keyword:description,0.4
+10776415800,1 vs All,subgenre,roblox,1.0
 10776421165,leaderboards,feature,keyword:description,0.6
 10776421165,pass_luck,feature,keyword:passes,0.7
 10776421165,pass_multiplier,feature,keyword:passes,0.7
@@ -85402,6 +85703,11 @@ universe_id,tag,tag_type,source,confidence
 10776453630,paint_create,mechanic,keyword:description,0.4
 10776453630,Physics Sim,subgenre,roblox,1.0
 10776453630,fantasy,theme,keyword:description,0.4
+10776474824,daily_rewards,feature,keyword:name,0.9
+10776474824,Puzzle,genre,roblox,1.0
+10776474824,race_drive,mechanic,keyword:description,0.4
+10776474824,racing_driving,niche,keyword:description,0.4
+10776474824,giant,theme,keyword:description,0.4
 10776505075,base_building,feature,keyword:name,0.9
 10776505075,pass_multiplier,feature,keyword:passes,0.7
 10776505075,pass_vip,feature,keyword:passes,0.7
@@ -85544,6 +85850,8 @@ universe_id,tag,tag_type,source,confidence
 10776811037,giant,theme,keyword:description,0.4
 10776811037,ice_fire,theme,keyword:description,0.4
 10776811037,seasonal,theme,keyword:name,0.9
+10776813757,pass_auto,feature,keyword:passes,0.7
+10776813757,pass_multiplier,feature,keyword:passes,0.7
 10776813757,Simulation,genre,roblox,1.0
 10776813757,paint_create,mechanic,keyword:description,0.4
 10776813757,simulator,niche,keyword:description,0.4
@@ -85706,6 +86014,20 @@ universe_id,tag,tag_type,source,confidence
 10777011514,disaster,theme,keyword:description,0.6
 10777011514,ice_fire,theme,keyword:description,0.4
 10777011514,superheroes,theme,keyword:description,0.6
+10777054197,offline_earnings,feature,keyword:description,0.6
+10777054197,emoji,formula,regex:name,1.0
+10777054197,update_tag,formula,regex:name,1.0
+10777054197,Simulation,genre,roblox,1.0
+10777054197,collect_index,mechanic,keyword:description,0.4
+10777054197,hit_swing,mechanic,keyword:description,0.6
+10777054197,race_drive,mechanic,keyword:name,0.9
+10777054197,Incremental Simulator,subgenre,roblox,1.0
+10777054197,giant,theme,keyword:description,0.4
+10777054197,ice_fire,theme,keyword:description,0.4
+10777054197,money,theme,keyword:description,0.4
+10777054197,space,theme,keyword:description,0.4
+10777054197,stone_rocks,theme,keyword:description,0.4
+10777054197,vehicles,theme,keyword:name,0.9
 10777060991,pass_multiplier,feature,keyword:passes,0.7
 10777060991,pass_skip,feature,keyword:passes,0.7
 10777060991,pass_speed,feature,keyword:passes,0.7
@@ -85808,6 +86130,7 @@ universe_id,tag,tag_type,source,confidence
 10777141507,base_building,feature,keyword:description,0.6
 10777141507,daily_rewards,feature,keyword:description,0.6
 10777141507,pass_vip,feature,keyword:passes,0.7
+10777141507,emoji,formula,regex:name,1.0
 10777141507,Simulation,genre,roblox,1.0
 10777141507,hit_swing,mechanic,keyword:description,0.4
 10777141507,tycoon_build,mechanic,keyword:description,0.4
@@ -85815,7 +86138,7 @@ universe_id,tag,tag_type,source,confidence
 10777141507,Physics Sim,subgenre,roblox,1.0
 10777141507,anime,theme,keyword:description,0.4
 10777141507,fantasy,theme,keyword:description,0.4
-10777141507,superheroes,theme,keyword:description,0.4
+10777141507,superheroes,theme,keyword:name,0.9
 10777146849,pass_multiplier,feature,keyword:passes,0.7
 10777146849,pass_vip,feature,keyword:passes,0.7
 10777146849,emoji,formula,regex:name,1.0
@@ -85825,6 +86148,11 @@ universe_id,tag,tag_type,source,confidence
 10777146849,dress_up,niche,keyword:name,0.9
 10777146849,Tower Obby,subgenre,roblox,1.0
 10777146849,seasonal,theme,keyword:name,0.9
+10777154054,Action,genre,roblox,1.0
+10777154054,break_mine,mechanic,keyword:description,0.4
+10777154054,dress_style,mechanic,keyword:description,0.4
+10777154054,Open World Action,subgenre,roblox,1.0
+10777154054,vehicles,theme,keyword:description,0.4
 10777186015,base_building,feature,keyword:description,0.6
 10777186015,pass_vip,feature,keyword:passes,0.7
 10777186015,pvp,feature,keyword:name,0.9
@@ -85937,6 +86265,11 @@ universe_id,tag,tag_type,source,confidence
 10777339959,tycoon_build,mechanic,keyword:name,0.9
 10777339959,Sandbox,subgenre,roblox,1.0
 10777339959,nature,theme,keyword:description,0.6
+10777351303,Simulation,genre,roblox,1.0
+10777351303,break_mine,mechanic,keyword:description,0.4
+10777351303,race_drive,mechanic,keyword:description,0.4
+10777351303,Physics Sim,subgenre,roblox,1.0
+10777351303,vehicles,theme,keyword:name,0.9
 10777355901,pass_multiplier,feature,keyword:passes,0.7
 10777355901,pass_vip,feature,keyword:passes,0.7
 10777355901,Survival,genre,roblox,1.0
@@ -86006,6 +86339,10 @@ universe_id,tag,tag_type,source,confidence
 10777388673,music,theme,keyword:description,0.4
 10777388673,seasonal,theme,keyword:description,0.4
 10777397124,base_building,feature,keyword:description,0.6
+10777397124,pass_auto,feature,keyword:passes,0.7
+10777397124,pass_multiplier,feature,keyword:passes,0.7
+10777397124,pass_speed,feature,keyword:passes,0.7
+10777397124,pass_vip,feature,keyword:passes,0.7
 10777397124,emoji,formula,regex:name,1.0
 10777397124,Simulation,genre,roblox,1.0
 10777397124,break_mine,mechanic,keyword:name,0.9
@@ -86038,25 +86375,19 @@ universe_id,tag,tag_type,source,confidence
 10777401497,Simulation,genre,roblox,1.0
 10777401497,hit_swing,mechanic,keyword:description,0.4
 10777401497,Physics Sim,subgenre,roblox,1.0
-10777424285,base_building,feature,keyword:description,0.6
 10777424285,codes,feature,keyword:description,0.6
-10777424285,limited_events,feature,keyword:description,0.6
-10777424285,luck_boost,feature,keyword:description,0.6
-10777424285,mutations,feature,keyword:description,0.6
-10777424285,offline_earnings,feature,keyword:description,0.6
+10777424285,pass_auto,feature,keyword:passes,0.7
+10777424285,pass_multiplier,feature,keyword:passes,0.7
+10777424285,pass_vip,feature,keyword:passes,0.7
 10777424285,emoji,formula,regex:name,1.0
 10777424285,Simulation,genre,roblox,1.0
-10777424285,collect_index,mechanic,keyword:description,0.4
+10777424285,collect_index,mechanic,keyword:description,0.6
 10777424285,hit_swing,mechanic,keyword:name,0.9
-10777424285,rng_roll,mechanic,keyword:description,0.4
-10777424285,tycoon_build,mechanic,keyword:description,0.4
-10777424285,rng,niche,keyword:description,0.4
 10777424285,sports,niche,keyword:description,0.4
 10777424285,Incremental Simulator,subgenre,roblox,1.0
-10777424285,giant,theme,keyword:description,0.6
-10777424285,money,theme,keyword:description,0.6
-10777424285,sports,theme,keyword:description,0.4
-10777424285,vehicles,theme,keyword:description,0.6
+10777424285,money,theme,keyword:description,0.4
+10777424285,sports,theme,keyword:description,0.6
+10777424285,vehicles,theme,keyword:description,0.4
 10777464027,codes,feature,keyword:description,0.6
 10777464027,pass_luck,feature,keyword:passes,0.7
 10777464027,pass_multiplier,feature,keyword:passes,0.7
@@ -86081,6 +86412,9 @@ universe_id,tag,tag_type,source,confidence
 10777507700,fashion,theme,keyword:description,0.4
 10777507700,money,theme,keyword:description,0.4
 10777507700,school,theme,keyword:description,0.6
+10777508357,pass_multiplier,feature,keyword:passes,0.7
+10777508357,pass_speed,feature,keyword:passes,0.7
+10777508357,pass_storage,feature,keyword:passes,0.7
 10777508357,survive_x,formula,regex:name,1.0
 10777508357,Party & Casual,genre,roblox,1.0
 10777508357,party_minigames,mechanic,keyword:description,0.4
@@ -86127,12 +86461,15 @@ universe_id,tag,tag_type,source,confidence
 10777548575,emoji,formula,regex:name,1.0
 10777548575,update_tag,formula,regex:name,1.0
 10777548575,Party & Casual,genre,roblox,1.0
+10777548575,collect_index,mechanic,keyword:description,0.4
+10777548575,dress_style,mechanic,keyword:description,0.4
 10777548575,fight_battle,mechanic,keyword:name,0.9
 10777548575,hatch_gacha,mechanic,keyword:passes_badges,0.7
-10777548575,paint_create,mechanic,keyword:description,0.4
-10777548575,pet_collecting,niche,keyword:description,0.4
+10777548575,party_minigames,mechanic,keyword:description,0.6
+10777548575,pet_collecting,niche,keyword:description,0.6
 10777548575,Coloring & Drawing,subgenre,roblox,1.0
 10777548575,animals,theme,keyword:description,0.4
+10777548575,eggs,theme,keyword:description,0.4
 10777548575,fashion,theme,keyword:name,0.9
 10777548575,money,theme,keyword:description,0.4
 10777560701,daily_rewards,feature,keyword:description,0.6
@@ -86394,6 +86731,30 @@ universe_id,tag,tag_type,source,confidence
 10778033190,anime,theme,keyword:name,0.9
 10778033190,ocean,theme,keyword:description,0.4
 10778033190,space,theme,keyword:description,0.4
+10778175217,base_building,feature,keyword:description,0.6
+10778175217,codes,feature,keyword:description,0.6
+10778175217,Action,genre,roblox,1.0
+10778175217,break_mine,mechanic,keyword:description,0.4
+10778175217,collect_index,mechanic,keyword:description,0.4
+10778175217,fight_battle,mechanic,keyword:description,0.4
+10778175217,forge_craft,mechanic,keyword:description,0.4
+10778175217,obby_climb,mechanic,keyword:description,0.4
+10778175217,tycoon_build,mechanic,keyword:description,0.6
+10778175217,obby,niche,keyword:description,0.4
+10778175217,Battlegrounds & Fighting,subgenre,roblox,1.0
+10778175217,fantasy,theme,keyword:description,0.6
+10778175217,money,theme,keyword:description,0.6
+10778175217,ocean,theme,keyword:description,0.4
+10778175217,school,theme,keyword:description,0.4
+10778195311,plus_one,formula,regex:name,1.0
+10778195311,Simulation,genre,roblox,1.0
+10778195311,collect_index,mechanic,keyword:description,0.4
+10778195311,fight_battle,mechanic,keyword:description,0.4
+10778195311,forge_craft,mechanic,keyword:description,0.4
+10778195311,hatch_gacha,mechanic,keyword:description,0.4
+10778195311,plus_one_stat,mechanic,keyword:name,0.9
+10778195311,Incremental Simulator,subgenre,roblox,1.0
+10778195311,stone_rocks,theme,keyword:description,0.4
 10778200454,pass_vip,feature,keyword:passes,0.7
 10778200454,Action,genre,roblox,1.0
 10778200454,rng_roll,mechanic,keyword:name,0.9
@@ -86471,6 +86832,13 @@ universe_id,tag,tag_type,source,confidence
 10778340044,racing_driving,niche,keyword:description,0.4
 10778340044,survival,niche,keyword:description,0.4
 10778340044,horror,theme,keyword:description,0.4
+10778401722,emoji,formula,regex:name,1.0
+10778401722,Simulation,genre,roblox,1.0
+10778401722,Physics Sim,subgenre,roblox,1.0
+10778417193,Simulation,genre,roblox,1.0
+10778417193,break_mine,mechanic,keyword:name,0.9
+10778417193,job_shift,mechanic,keyword:description,0.4
+10778417193,Incremental Simulator,subgenre,roblox,1.0
 10778441463,codes,feature,keyword:description,0.6
 10778441463,pass_vip,feature,keyword:passes,0.7
 10778441463,Sports & Racing,genre,roblox,1.0
@@ -86508,6 +86876,15 @@ universe_id,tag,tag_type,source,confidence
 10778484247,Simulation,genre,roblox,1.0
 10778484247,Sandbox,subgenre,roblox,1.0
 10778484247,ice_fire,theme,keyword:description,0.4
+10778498499,base_building,feature,keyword:name,0.9
+10778498499,build_a,formula,regex:name,1.0
+10778498499,Simulation,genre,roblox,1.0
+10778498499,collect_index,mechanic,keyword:description,0.4
+10778498499,hatch_gacha,mechanic,keyword:description,0.4
+10778498499,tycoon_build,mechanic,keyword:name,0.9
+10778498499,Tycoon,subgenre,roblox,1.0
+10778498499,money,theme,keyword:description,0.4
+10778498499,vehicles,theme,keyword:name,0.9
 10778535258,Shooter,genre,roblox,1.0
 10778535258,fight_battle,mechanic,keyword:description,0.4
 10778535258,survive_nights,mechanic,keyword:description,0.4
@@ -86591,6 +86968,21 @@ universe_id,tag,tag_type,source,confidence
 10778709503,survival,niche,keyword:description,0.4
 10778709503,Escape,subgenre,roblox,1.0
 10778709503,horror,theme,keyword:description,0.4
+10778720672,pvp,feature,keyword:description,0.6
+10778720672,emoji,formula,regex:name,1.0
+10778720672,Action,genre,roblox,1.0
+10778720672,break_mine,mechanic,keyword:description,0.4
+10778720672,collect_index,mechanic,keyword:description,0.4
+10778720672,fight_battle,mechanic,keyword:description,0.6
+10778720672,fishing,mechanic,keyword:description,0.4
+10778720672,roleplay_life,mechanic,keyword:description,0.6
+10778720672,shooter,mechanic,keyword:description,0.4
+10778720672,fishing,niche,keyword:description,0.4
+10778720672,roleplay_city,niche,keyword:description,0.4
+10778720672,shooter,niche,keyword:description,0.4
+10778720672,Open World Action,subgenre,roblox,1.0
+10778720672,animals,theme,keyword:description,0.6
+10778720672,zombies,theme,keyword:name,0.9
 10778733030,pass_multiplier,feature,keyword:passes,0.7
 10778733030,pass_vip,feature,keyword:passes,0.7
 10778733030,emoji,formula,regex:name,1.0
@@ -86657,6 +87049,22 @@ universe_id,tag,tag_type,source,confidence
 10778869268,tycoon_build,mechanic,keyword:name,0.9
 10778869268,Showcase & Hub,subgenre,roblox,1.0
 10778869268,giant,theme,keyword:description,0.4
+10778875696,base_building,feature,keyword:description,0.6
+10778875696,stealing,feature,keyword:name,0.9
+10778875696,Action,genre,roblox,1.0
+10778875696,collect_index,mechanic,keyword:description,0.4
+10778875696,forge_craft,mechanic,keyword:description,0.4
+10778875696,hit_swing,mechanic,keyword:description,0.4
+10778875696,race_drive,mechanic,keyword:description,0.4
+10778875696,sell_shop,mechanic,keyword:description,0.6
+10778875696,shooter,mechanic,keyword:description,0.4
+10778875696,steal_raid,mechanic,keyword:name,0.9
+10778875696,tycoon_build,mechanic,keyword:description,0.4
+10778875696,shooter,niche,keyword:description,0.4
+10778875696,Open World Action,subgenre,roblox,1.0
+10778875696,money,theme,keyword:description,0.4
+10778875696,prison,theme,keyword:description,0.4
+10778875696,vehicles,theme,keyword:description,0.4
 10778887318,daily_rewards,feature,keyword:description,0.6
 10778887318,pass_multiplier,feature,keyword:passes,0.7
 10778887318,pass_vip,feature,keyword:passes,0.7
@@ -86678,6 +87086,8 @@ universe_id,tag,tag_type,source,confidence
 10778913594,lucky_block,niche,keyword:description,0.4
 10778913594,Coloring & Drawing,subgenre,roblox,1.0
 10778913594,money,theme,keyword:description,0.6
+10778951107,pass_multiplier,feature,keyword:passes,0.7
+10778951107,pass_vip,feature,keyword:passes,0.7
 10778951107,emoji,formula,regex:name,1.0
 10778951107,update_tag,formula,regex:name,1.0
 10778951107,Survival,genre,roblox,1.0
@@ -86744,11 +87154,31 @@ universe_id,tag,tag_type,source,confidence
 10779095542,eggs,theme,keyword:name,0.9
 10779095542,money,theme,keyword:description,0.4
 10779095542,vehicles,theme,keyword:description,0.4
+10779163602,leaderboards,feature,keyword:description,0.6
+10779163602,pvp,feature,keyword:name,0.9
+10779163602,stealing,feature,keyword:description,0.6
+10779163602,emoji,formula,regex:name,1.0
+10779163602,Action,genre,roblox,1.0
+10779163602,collect_index,mechanic,keyword:description,0.4
+10779163602,fight_battle,mechanic,keyword:name,0.9
+10779163602,obby_climb,mechanic,keyword:description,0.4
+10779163602,steal_raid,mechanic,keyword:description,0.4
+10779163602,Battlegrounds & Fighting,subgenre,roblox,1.0
+10779163602,money,theme,keyword:description,0.4
 10779494095,pass_multiplier,feature,keyword:passes,0.7
 10779494095,pass_skip,feature,keyword:passes,0.7
 10779494095,pass_storage,feature,keyword:passes,0.7
 10779494095,RPG,genre,roblox,1.0
 10779494095,Action RPG,subgenre,roblox,1.0
+10779613180,simulator,formula,regex:name,1.0
+10779613180,update_tag,formula,regex:name,1.0
+10779613180,Entertainment,genre,roblox,1.0
+10779613180,collect_index,mechanic,keyword:description,0.4
+10779613180,hit_swing,mechanic,keyword:description,0.6
+10779613180,job_shift,mechanic,keyword:description,0.4
+10779613180,simulator,niche,keyword:name,0.9
+10779613180,Music & Audio,subgenre,roblox,1.0
+10779613180,music,theme,keyword:description,0.6
 10779812853,pass_multiplier,feature,keyword:passes,0.7
 10779812853,pass_vip,feature,keyword:passes,0.7
 10779812853,Survival,genre,roblox,1.0
@@ -86792,3 +87222,6 @@ universe_id,tag,tag_type,source,confidence
 10780214258,pass_cosmetic,feature,keyword:passes,0.7
 10780214258,Survival,genre,roblox,1.0
 10780214258,break_mine,mechanic,keyword:description,0.4
+10781071412,Survival,genre,roblox,1.0
+10781071412,shooter,mechanic,keyword:name,0.9
+10781071412,shooter,niche,keyword:name,0.9
