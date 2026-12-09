@@ -55,7 +55,7 @@
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
 | Roleplay & Avatar Sim | +54% | | Sports & Racing | -27% |
-| Social | +7% | | Survival | -27% |
+| Social | +8% | | Survival | -27% |
 | RPG | +7% | | Simulation | -25% |
 | Shooter | -5% | | Adventure | -23% |
 | Shopping | -5% | | Obby & Platformer | -20% |
