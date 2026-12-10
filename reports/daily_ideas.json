@@ -1,396 +1,394 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "ideas": [
     {
-      "title": "Barter with Aliens 👽",
+      "title": "Sell Rations to the Front 🪖",
       "scope": "medium",
       "genre": "Simulation · Tycoon",
       "mechanics": [
         "Sell / run a shop",
-        "Collect / index"
+        "Cook / serve"
       ],
-      "theme": "Space",
-      "hook": "Run a trading post on a crater. Alien shoppers land with strange items, you haggle, swap and resell, and every species pays in its own currency.",
+      "theme": "Military / war",
+      "hook": "Run the field canteen behind the lines. Squads march in hungry between battles, you cook and pack rations fast, and a well-fed squad sends back medals you spend on a bigger camp.",
       "core_loop": [
-        "A saucer lands and its alien lists what it wants and what it offers",
-        "Haggle with a price slider before its patience bar empties",
-        "Put the traded item on your shelf for the next alien",
-        "Spend currency on bigger landing pads and rarer shelf space",
-        "Open new moons where richer species shop"
+        "A squad arrives and shouts its order: soup, crates or hot coffee",
+        "Cook and pack the order before morale drops",
+        "Sell it for medals and get a tip if the squad wins its next battle",
+        "Spend medals on new stoves, supply trucks and helpers",
+        "Unlock new fronts (snow, desert, jungle) with tougher orders"
       ],
-      "twist": "Each alien species is a collectible: trade with one for the first time and it joins your species index, and a full planet set unlocks a new moon.",
+      "twist": "Squads you feed well come back stronger: the battle map shows which squads you fed, and winning fronts unlock rare recipes from the enemy side.",
       "monetization": [
-        "2x currency multiplier",
-        "Storage pass for more shelf space",
-        "Speed pass so saucers land faster",
-        "VIP landing pad",
-        "Luck pass for rare alien visitors"
+        "2x medal multiplier",
+        "VIP officer's tent with faster cooking",
+        "Speed pass for quicker supply trucks",
+        "Storage pass for more ration crates",
+        "Auto-cook helper"
       ],
       "retention": [
-        "Species index with a reward per planet set",
-        "Rare mothership trader that visits once a day",
-        "New moon and species each update",
-        "Offline sales from an auto-trader robot"
+        "Daily supply drop with a rare ingredient",
+        "New front each update with its own menu",
+        "Camp upgrades that keep selling while you are offline",
+        "Leaderboard for most squads fed"
       ],
-      "why_now": "Sell / run a shop × Space is the top gap in the data (score 6.84, thin). Sell / run a shop is the fastest rising mechanic at 2.52 (up 1.47 this week, though one game holds 88% of its new-game CCU) and Space is rising at 2.02 (18 new games, 169,238 new-game CCU). Throw An Egg Into Space (68,881 CCU at 29 days) shows space pulls, and Clean The Ballpit! (21,147) shows a simple shop loop works.",
+      "why_now": "Sell / run a shop × Military / war is the third gap in the data (score 4.75, thin). Sell / run a shop is the fastest rising mechanic at 2.54 (up 1.48 this week, though one game holds 89% of its new-game CCU) and Military / war is rising at 1.28 with 17 new games spread out. Clean The Ballpit! (15,931 CCU at 40 days) shows a plain service loop works, and Voxel Wars (19,774) shows the war theme pulls new players.",
       "inspired_by": [
-        "Throw An Egg Into Space",
-        "Clean The Ballpit!"
+        "Clean The Ballpit!",
+        "Voxel Wars"
       ],
-      "differentiator": "Trading by haggling with a patience bar instead of fixed shelf prices, and the customers are the collectible.",
-      "art_style": "simulator_bright",
-      "map_style": "zone_progression"
+      "differentiator": "A shop whose customers go off to fight: how well you feed them changes a live battle map, instead of customers just leaving.",
+      "art_style": "stylized",
+      "map_style": "plot_base"
     },
     {
-      "title": "Race Ants for Crumbs 🐜",
-      "scope": "medium",
-      "genre": "Party · Minigames",
+      "title": "Trade Powers for Fame ⚡",
+      "scope": "large",
+      "genre": "Action · Battlegrounds",
       "mechanics": [
-        "Party / minigames"
+        "Trading",
+        "Fight / battle"
       ],
-      "theme": "Giant / huge",
-      "hook": "Everyone is an ant on a giant picnic blanket. Each round is a new minigame against the huge stuff around you, and winners carry the biggest crumbs home.",
+      "theme": "Superheroes / powers",
+      "hook": "Every hero starts with one random power card. Swap powers with other players in the plaza, build a combo nobody else has, then prove it in the arena for fame.",
       "core_loop": [
-        "Spawn on the blanket as an ant with up to 12 players",
-        "Play a 60-second round: dodge the swatter, climb the soda can, push a grape",
-        "Top finishers grab bigger crumbs",
-        "Crumbs buy ant hats, colours and trails",
-        "Vote the next round from three picnic spots"
+        "Roll your starting power card",
+        "Meet players in the trade plaza and swap cards",
+        "Test combos in short arena fights",
+        "Win fights for fame and new card packs",
+        "Trade up toward a legendary set"
       ],
-      "twist": "Rounds change with the giant picnic around you: when a giant hand reaches down, every ant scatters and the last one standing gets a bonus crumb.",
+      "twist": "Powers combine: holding two matching cards fuses them into a new power, so a trade can create something neither player had.",
       "monetization": [
-        "2x crumb multiplier",
-        "VIP with extra round votes",
-        "Speed trail pass",
-        "Cosmetic ant hat packs"
+        "VIP plaza with a private trade booth",
+        "2x fame multiplier",
+        "Extra card slots (storage)",
+        "Speed pass for faster card cooldowns",
+        "Cosmetic hero suits"
       ],
       "retention": [
-        "New picnic spot and round each update",
-        "Daily crumb streak",
-        "Weekly crown for most wins",
-        "Ant cosmetic index"
+        "Weekly limited power that only drops in trades",
+        "Fusion index with a reward per set",
+        "Ranked arena seasons",
+        "Daily free card pack"
       ],
-      "why_now": "Giant / huge is rising at 1.79 (40 new games, 193,725 new-game CCU), and party rounds are a cheap way to use it: Skip School! (4,066 CCU at 16 days) and Bro Vs Bro [1-8 Players]🎄 (2,728) show quick round games still find players. In the party niche's art, bright head-to-head scenes with one big prompt are the common look.",
+      "why_now": "Trading × Superheroes / powers is a top gap (score 4.56, thin). Superheroes / powers is rising at 2.35 (up 1.67 this week, though one game holds 98% of its new-game CCU) and Trading is rising at 1.25. Fight / battle + Hatch / gacha is the second strongest pair (9 new games, 740,314 CCU). [UPD3] Anime Pixel Legends (720,184 CCU at 35 days) shows power fantasy pulls, and [2x🍀] Defeat Ragdolls for Powers! (5,818) shows a power hook on a small game.",
+      "inspired_by": [
+        "[UPD3] Anime Pixel Legends",
+        "[2x🍀] Defeat Ragdolls for Powers!"
+      ],
+      "differentiator": "Powers come from trading other players, not from grinding or rolling, and fusing two cards makes new ones.",
+      "art_style": "anime",
+      "map_style": "arena"
+    },
+    {
+      "title": "Giant Picnic Party 🧺",
+      "scope": "medium",
+      "genre": "Party & Casual · Minigames",
+      "mechanics": [
+        "Party / minigames",
+        "Hit / swing / launch"
+      ],
+      "theme": "Giant / huge",
+      "hook": "You are ant-sized on a giant's picnic blanket. Short rounds play out on the food: dodge the fork, race across the sandwich, launch grapes at rivals before the giant wakes up.",
+      "core_loop": [
+        "Join a lobby of up to 12 players",
+        "Play a 60-second round on one dish (sandwich, cake, soda can)",
+        "Score points for survival and hits",
+        "Earn crumbs to unlock outfits and launchers",
+        "Final round: everyone escapes the giant's swatting hand"
+      ],
+      "twist": "The giant reacts to the whole lobby: the more noise players make, the sooner the hand comes down, so teams have to decide when to be loud.",
+      "monetization": [
+        "Cosmetic ant outfits",
+        "VIP lobby with dish voting",
+        "2x crumb multiplier",
+        "Speed boost pass for races"
+      ],
+      "retention": [
+        "New dish map each update",
+        "Daily challenge round",
+        "Win streak rewards",
+        "Seasonal picnic themes"
+      ],
+      "why_now": "Party / minigames × Giant / huge is the top non-thin gap (score 3.66). Giant / huge is rising at 1.82 (40 new games) and Party / minigames at 1.13 (17 new games, spread out). Skip School! (5,110 CCU at 17 days) and Bro Vs Bro [1-8 Players]🎄 (5,770) show party rounds still bring new players, and Hyper Realistic Ragdoll (92,725) shows giant scale pulls.",
       "inspired_by": [
         "Skip School!",
-        "Bro Vs Bro [1-8 Players]🎄"
+        "Bro Vs Bro [1-8 Players]🎄",
+        "Hyper Realistic Ragdoll"
       ],
-      "differentiator": "Every minigame is set against one giant shared scene, so the map itself is the hook in thumbnails.",
+      "differentiator": "Every minigame happens on one giant's picnic, with a shared threat that wakes up based on the lobby's noise.",
       "art_style": "stylized",
       "map_style": "lobby_rounds"
     },
     {
-      "title": "Shatter Sky Islands for Ore ⛏️",
-      "scope": "small",
-      "genre": "Simulation · Mining",
-      "mechanics": [
-        "Break / mine / dig",
-        "Hit / swing / launch"
-      ],
-      "theme": "Fantasy / medieval",
-      "hook": "Swing your hammer at floating block islands. Every hit knocks chunks loose, they fall to the clouds below, and the island core holds the rarest ore.",
-      "core_loop": [
-        "Jump onto a floating block island",
-        "Swing to crack blocks and send them tumbling",
-        "Catch falling ore before it drops into the clouds",
-        "Sell ore for bigger hammers and longer swings",
-        "Unlock higher islands with tougher blocks"
-      ],
-      "twist": "When an island loses enough blocks it breaks in half and both halves fall, so the whole server races to grab the core.",
-      "monetization": [
-        "2x ore multiplier",
-        "VIP gold hammer",
-        "Storage pass for a bigger ore bag",
-        "Speed pass for faster swings"
-      ],
-      "retention": [
-        "Island index with a reward per sky layer",
-        "Daily giant island that spawns for every server",
-        "New sky layer each update",
-        "Leaderboard for most islands shattered"
-      ],
-      "why_now": "Voxel / blocky is the top rising art style at 1.96 (20 new games, spread out), led by One Block Horrors But Gun (45,754 CCU at 22 days). Break / mine / dig + Hit / swing / launch is a strong pair (12 new games, 110,436 new-game CCU), Hit / swing / launch is rising at 1.92 and Break / mine / dig at 1.27. [🎄] Hide & Block⛏️ (16,351) shows block breaking pulls.",
-      "inspired_by": [
-        "One Block Horrors But Gun",
-        "[🎄] Hide & Block⛏️"
-      ],
-      "differentiator": "Breaking in mid-air: blocks fall away under you, so mining doubles as a falling-platform challenge.",
-      "art_style": "voxel_blocky",
-      "map_style": "zone_progression"
-    },
-    {
-      "title": "Bat Clams for Pearls 🦪",
-      "scope": "small",
-      "genre": "Simulation · Clicker",
-      "mechanics": [
-        "Hit / swing / launch",
-        "RNG roll"
-      ],
-      "theme": "Ocean / pirates",
-      "hook": "Clams wash up on the tide and you smack them up the beach with a bat. The farther they fly, the better the roll when they crack open.",
-      "core_loop": [
-        "Wait for the wave to drop a clam",
-        "Time your swing for distance",
-        "The clam lands and cracks open with a pearl roll",
-        "Sell pearls or keep rare ones for your index",
-        "Upgrade bats for longer hits and better rolls"
-      ],
-      "twist": "Distance is luck: every 100 studs a clam flies adds a rarity tier to its roll, so power and aim both matter.",
-      "monetization": [
-        "Luck pass",
-        "2x pearl multiplier",
-        "VIP golden bat",
-        "Speed pass for faster tides"
-      ],
-      "retention": [
-        "Pearl index with rarity tiers",
-        "Hourly giant clam tide",
-        "New beach each update",
-        "Rare pearl announcement to the server"
-      ],
-      "why_now": "Hit / swing / launch is rising at 1.92 (86 new games, spread out) and Ocean / pirates at 1.48 (up 0.22 this week). Half Punch (41,363 CCU at 44 days) shows a hit + RNG loop works, and [🔱TITANS] Cast For Sea Monsters! (6,607) shows ocean catch loops work.",
-      "inspired_by": [
-        "Half Punch",
-        "[🔱TITANS] Cast For Sea Monsters!"
-      ],
-      "differentiator": "Hit distance feeds the RNG roll, so the swing skill matters instead of pure luck.",
-      "art_style": "simulator_bright",
-      "map_style": "zone_progression"
-    },
-    {
-      "title": "Be a Paramedic 🚑",
-      "scope": "large",
-      "genre": "Roleplay · Vehicle Sim",
-      "mechanics": [
-        "Race / drive",
-        "Roleplay / life sim"
-      ],
-      "theme": "Vehicles",
-      "hook": "A realistic city full of players crashing cars and bikes. You drive the ambulance, race to each crash, and patch people up before the timer runs out.",
-      "core_loop": [
-        "Take a call when someone crashes on the map",
-        "Drive the ambulance through traffic with sirens",
-        "Load the ragdolled player and rush to hospital",
-        "Earn pay and rating for speed and care",
-        "Unlock faster ambulances, a helicopter and bigger hospitals"
-      ],
-      "twist": "Other players are the patients: crash-physics stunts anywhere on the map create real calls, so drivers and crashers feed each other.",
-      "monetization": [
-        "VIP with a custom ambulance",
-        "2x pay multiplier",
-        "Helicopter early access pass",
-        "Speed pass for faster vehicles"
-      ],
-      "retention": [
-        "Paramedic rank ladder",
-        "Daily big pile-up event",
-        "New city district each update",
-        "Saved vehicles and uniforms"
-      ],
-      "why_now": "Race / drive + Roleplay / life sim is the top-volume pair (18 new games, 86,035 new-game CCU). Realistic art is rising at 1.44 (64 new games, spread out), Physics Sim at 2.05 and Vehicle Sim at 1.23. Realistic Bike Crashes (25,074 CCU at 15 days) and BloxNG [CRASH PHYSICS] 💥 (21,355 at 57 days) show crashes pull players. The \"Be a ___\" formula is rising at 1.22.",
-      "inspired_by": [
-        "BloxNG [CRASH PHYSICS] 💥",
-        "Realistic Bike Crashes"
-      ],
-      "differentiator": "Turns crash-physics fans into the patient supply for a roleplay job, so one map serves two kinds of player.",
-      "art_style": "realistic",
-      "map_style": "town_roleplay"
-    },
-    {
-      "title": "Treat Patients Till Dawn 🏥",
+      "title": "+1 Crop Per Storm 🌪️",
       "scope": "medium",
-      "genre": "Horror · Roleplay",
-      "mechanics": [
-        "Roleplay / life sim",
-        "Survive"
-      ],
-      "theme": "Horror",
-      "hook": "Work the night shift at an empty hospital. Treat the patients who come in, but something walks the halls after midnight, and the lights keep failing.",
-      "core_loop": [
-        "Clock in and pick a role: nurse, doctor or porter",
-        "Treat patients by finding the right medicine on the ward",
-        "Keep the generators running as the power drops",
-        "Hide when the thing on the ward gets close",
-        "Survive till 6 AM to get paid and unlock the next floor"
-      ],
-      "twist": "Some patients are not human: check their chart for wrong details and lock them out before they reach the ward.",
-      "monetization": [
-        "VIP with a better torch",
-        "2x pay multiplier",
-        "Revive developer product",
-        "Uniform cosmetic packs"
-      ],
-      "retention": [
-        "One new hospital floor per night survived",
-        "Weekly hard night event",
-        "New creature each update",
-        "Patient chart index"
-      ],
-      "why_now": "Roleplay / life sim + Survive is a strong pair (16 new games, 69,382 new-game CCU), led by Road to Area 51 (40,823 CCU at 24 days). Horror is rising at 1.37 (47 new games, spread out) and Interiors / corridors at 1.45 (63 new games). Horror Stories [The Hob] (38,680) and Stay the Night (24,782) show night horror in interiors works.",
-      "inspired_by": [
-        "Road to Area 51",
-        "Stay the Night"
-      ],
-      "differentiator": "Roleplay jobs inside a survival night, plus an anomaly-check step on each patient.",
-      "art_style": "dark_gritty",
-      "map_style": "interior"
-    },
-    {
-      "title": "Be a Soap Bubble 🫧",
-      "scope": "small",
-      "genre": "Obby · Escape",
-      "mechanics": [
-        "Escape / run",
-        "Obby / climb / jump"
-      ],
-      "theme": "Giant / huge",
-      "hook": "You are a soap bubble floating up through a giant house. Dodge the cat, the fan and sharp corners, and reach the roof before you pop.",
-      "core_loop": [
-        "Drift up from the bathtub with simple float controls",
-        "Dodge hazards in each giant room",
-        "Grab soap drops to grow and heal",
-        "Reach the next room checkpoint",
-        "Clear the roof for a skin reward"
-      ],
-      "twist": "Bigger bubbles float faster but pop from one hit, so players choose between speed and safety each room.",
-      "monetization": [
-        "Skip stage developer product",
-        "VIP rainbow bubble",
-        "Speed pass",
-        "Extra life pass"
-      ],
-      "retention": [
-        "Bubble skin index",
-        "Daily speedrun leaderboard",
-        "New giant room each update",
-        "Co-op mode where two bubbles can merge"
-      ],
-      "why_now": "Giant / huge is rising at 1.79 (40 new games, 193,725 new-game CCU) and Disaster / weather at 1.82. untitled monkey game (33,796 CCU at 22 days) shows escape-through-rooms works, and [🐶PETS] Flood a House (17,476) shows a house-scale escape theme pulls. The \"Be a ___\" formula is rising at 1.22.",
-      "inspired_by": [
-        "untitled monkey game",
-        "[🐶PETS] Flood a House"
-      ],
-      "differentiator": "A fragile player instead of a running avatar: float physics and a size trade-off make each room a choice.",
-      "art_style": "stylized",
-      "map_style": "linear_course"
-    },
-    {
-      "title": "+1 Hero Per Rescue 🦸",
-      "scope": "small",
-      "genre": "Simulation · +1",
-      "mechanics": [
-        "+1 stat per action",
-        "Escape / run"
-      ],
-      "theme": "Superheroes / powers",
-      "hook": "Run through a city in a disaster. Every person you rescue joins your hero squad as +1, and a big squad can lift cars and stop meteors.",
-      "core_loop": [
-        "Run down a disaster street",
-        "Grab civilians to add +1 hero to your squad",
-        "Use squad size to clear blockers like cars and rubble",
-        "Reach the shelter to bank heroes",
-        "Rebirth for more power per rescue"
-      ],
-      "twist": "Your squad trails behind you in a line, and each hero has a small random power that changes what blockers you can clear.",
-      "monetization": [
-        "2x heroes per rescue",
-        "Auto-run pass",
-        "Storage pass for a bigger shelter",
-        "VIP hero costume"
-      ],
-      "retention": [
-        "Rebirth ladder",
-        "Hero power index",
-        "New disaster world each update",
-        "Leaderboard for biggest squad"
-      ],
-      "why_now": "Superheroes / powers is rising at 2.30 (up 1.65 this week, though one game holds 97% of its new-game CCU) and Disaster / weather at 1.82. +1 stat per action is rising at 1.11 and the \"+1 ___\" title formula at 1.27 (40 new games, spread out), with [🌍W5] +1 Jutsu Evolution (7,905 CCU) and [2x🍀] Defeat Ragdolls for Powers! (5,818) showing +1 power loops work.",
-      "inspired_by": [
-        "[🌍W5] +1 Jutsu Evolution",
-        "[2x🍀] Defeat Ragdolls for Powers!"
-      ],
-      "differentiator": "The stat is a visible squad of rescued people, not a number, so growth shows on screen.",
-      "art_style": "simulator_bright",
-      "map_style": "linear_course"
-    },
-    {
-      "title": "Grow Fruit for Battles 🍓",
-      "scope": "large",
-      "genre": "RPG · Turn-based",
+      "genre": "Simulation · Farming",
       "mechanics": [
         "Grow / farm",
-        "Fight / battle",
-        "Collect / index"
+        "+1 stat per action"
       ],
-      "theme": "Anime",
-      "hook": "Plant seeds that grow into fruit fighters. Raise a team in your garden, then take them into turn-based battles against other players and bosses.",
+      "theme": "Disaster / weather",
+      "hook": "Your farm sits in the storm belt. Every storm that hits your field makes the crops grow +1 size, but stronger storms can rip them out. Tie down, ride it out, harvest giants.",
       "core_loop": [
-        "Plant seeds on your plot and water them",
-        "Harvest fruit fighters with random stats and moves",
-        "Pick a team of three for turn-based battles",
-        "Win seeds and fertilizer from battles",
-        "Fuse duplicate fruit to power up and fill your index"
+        "Plant seeds on your plot",
+        "A storm rolls in: lightning, hail, tornado",
+        "Brace crops with stakes and nets so they survive",
+        "Each storm survived gives +1 size to every crop",
+        "Sell giant crops and buy stronger storms to attract"
       ],
-      "twist": "Weather on your plot changes what grows: rain makes water-type fruit, sun makes fire-type, so players time planting for the team they need.",
+      "twist": "You can pick which storm to call next. Tornadoes give the most growth but can fling crops onto other players' plots, where they can keep them.",
       "monetization": [
-        "Luck pass for rare seeds",
-        "2x growth speed",
-        "Storage pass for a bigger garden",
-        "VIP golden watering can"
+        "2x growth multiplier",
+        "Storage pass for bigger silos",
+        "Storm shelter that saves crops",
+        "Luck pass for rare storm seeds"
       ],
       "retention": [
-        "Fruit fighter index",
-        "Daily boss battle",
-        "Offline growth",
-        "New fruit set each update"
+        "Weather forecast with a daily super storm",
+        "Crop size leaderboard",
+        "Seed index with rewards per set",
+        "Offline growth from mild rain"
       ],
-      "why_now": "Turn-based RPG is the top rising subgenre at 2.82 (one game holds 99% of its new-game CCU, so treat it as early), led by [UPD3] Anime Pixel Legends (719,272 CCU at 34 days). Grow / farm is rising at 1.45 (50 new games, spread out), Fight / battle at 1.30 and Anime at 1.98. Grow Wings! (31,954) and [🌙] ANIMEMON (3,356) show both halves work.",
+      "why_now": "Grow / farm × Disaster / weather is a top gap (score 3.57, thin). Disaster / weather is rising at 1.87 (19 new games), Grow / farm at 1.39 (47 new games, spread out) and the \"+1 ___\" formula at 1.26 (38 new games, spread out). [🐶PETS] Flood a House (11,701 CCU) shows weather as a hook and Grow Wings! (25,458 at 33 days) shows growth loops still pull.",
       "inspired_by": [
-        "[UPD3] Anime Pixel Legends",
+        "[🐶PETS] Flood a House",
         "Grow Wings!"
       ],
-      "differentiator": "Your team is grown, not hatched, so the farm loop feeds the battle loop.",
-      "art_style": "anime",
+      "differentiator": "Growth comes from surviving storms, not from waiting, so every harvest is a small risk.",
+      "art_style": "simulator_bright",
       "map_style": "plot_base"
     },
     {
-      "title": "Sell Candles to Ghosts 🕯️",
-      "scope": "medium",
-      "genre": "Horror · Tycoon",
+      "title": "Fling Plushies for Tickets 🎟️",
+      "scope": "small",
+      "genre": "Simulation · Physics",
       "mechanics": [
-        "Sell / run a shop",
-        "Survive"
+        "Hit / swing / launch",
+        "Collect / index"
       ],
-      "theme": "Horror",
-      "hook": "Run a candle shop that only opens at night. Ghost customers drift in asking for scents. Sell them the right candle, or they turn on you.",
+      "theme": "Toys / plush",
+      "hook": "Grab a plushie from the claw machine and fling it down the arcade lanes. Farther throws hit higher prize slots and win more tickets for rarer plushies.",
       "core_loop": [
-        "Open the shop at dusk",
-        "Read each ghost's order from its mood and colour",
-        "Make and sell the right candle before it gets angry",
-        "Spend coins on new scents, shelves and wards",
-        "Survive till dawn to keep the night's profit"
+        "Win a plushie from the claw machine",
+        "Wind up and fling it down the lane",
+        "Land in prize slots for tickets",
+        "Swap tickets for rarer, heavier plushies that fly farther",
+        "Unlock longer lanes through the arcade"
       ],
-      "twist": "Unhappy ghosts stay in the shop and get stronger, so one bad sale makes the rest of the night harder.",
+      "twist": "Each plushie has its own physics (floppy, bouncy, spinny), so the collection is also your set of throwing tools.",
       "monetization": [
-        "2x coin multiplier",
-        "Storage pass for more stock",
-        "Speed pass for faster candle making",
-        "VIP with a protective ward"
+        "2x ticket multiplier",
+        "VIP prize counter",
+        "Speed pass for faster claw",
+        "Lucky claw pass"
       ],
       "retention": [
-        "Ghost index with a reward per haunting",
-        "Weekly full-moon night with rare ghosts",
-        "New shop room each update",
-        "Offline candle sales"
+        "Plushie index with set rewards",
+        "Daily jackpot lane",
+        "New arcade wing each update",
+        "Throw distance leaderboard"
       ],
-      "why_now": "Sell / run a shop is rising at 2.52 (up 1.47 this week) and Horror at 1.37 (47 new games, spread out). In the shop niche's art, 3 of 4 new games use dark horror stores; [❄️] Midnight Shopping (5,214 CCU) is one. Sell Fish to Survive Winter ❄️🐟 (4,330) shows sell + survive works.",
+      "why_now": "Hit / swing / launch × Toys / plush is an open gap (score 2.63, thin). Hit / swing / launch is rising at 1.99 with 85 new games spread out, and Physics Sim at 2.11. Throw An Egg Into Space (48,451 CCU at 30 days) and Hyper Realistic Ragdoll (92,725) show launch games are hot right now.",
       "inspired_by": [
-        "[❄️] Midnight Shopping",
-        "Sell Fish to Survive Winter ❄️🐟"
+        "Throw An Egg Into Space",
+        "Hyper Realistic Ragdoll"
       ],
-      "differentiator": "Customers are the threat: a bad sale turns a shop sim into a survival night.",
-      "art_style": "dark_gritty",
-      "map_style": "interior"
+      "differentiator": "The thing you throw is the collectible, and each plush throws differently.",
+      "art_style": "simulator_bright",
+      "map_style": "linear_course"
+    },
+    {
+      "title": "Party on a Pirate Ship 🏴‍☠️",
+      "scope": "small",
+      "genre": "Party & Casual · Minigames",
+      "mechanics": [
+        "Party / minigames"
+      ],
+      "theme": "Ocean / pirates",
+      "hook": "Quick rounds on a pirate ship that is slowly sinking. Bail water, swing across masts, win cannon duels, and the last pirate on deck keeps the treasure.",
+      "core_loop": [
+        "Board the ship with up to 10 players",
+        "Play a 45-second round (cannon duel, plank balance, bail race)",
+        "Losers walk the plank into the sea",
+        "The ship sinks a little lower each round",
+        "Winner takes the treasure chest coins"
+      ],
+      "twist": "Players knocked into the sea become sharks who can bump the ship and hunt the winners, so nobody is out for long.",
+      "monetization": [
+        "Cosmetic pirate hats and parrots",
+        "VIP captain's cabin",
+        "2x coin multiplier"
+      ],
+      "retention": [
+        "New ship each update",
+        "Daily treasure map challenge",
+        "Win streak flags on your ship"
+      ],
+      "why_now": "Party / minigames × Ocean / pirates is an open gap (score 2.61). Ocean / pirates is rising at 1.47 (25 new games) and Party / minigames at 1.13 (17 new games, spread out). Lifeguard Sim🌊 (10,810 CCU) shows the sea setting pulls, and Bro Vs Bro [1-8 Players]🎄 (5,770) shows short party rounds work.",
+      "inspired_by": [
+        "Lifeguard Sim🌊",
+        "Bro Vs Bro [1-8 Players]🎄"
+      ],
+      "differentiator": "One ship that sinks across the match, and losers come back as sharks.",
+      "art_style": "stylized",
+      "map_style": "lobby_rounds"
+    },
+    {
+      "title": "Plant a Toy 🧸",
+      "scope": "small",
+      "genre": "Simulation · Farming",
+      "mechanics": [
+        "Grow / farm",
+        "Hatch / gacha"
+      ],
+      "theme": "Toys / plush",
+      "hook": "Plant a button, water it, and a toy grows out of the ground. Most are plain teddies, but some come out golden, giant or mutated.",
+      "core_loop": [
+        "Buy a toy seed (button, bead, yarn ball)",
+        "Plant and water it on your plot",
+        "Harvest a random toy with a rarity roll",
+        "Sell toys or keep them on display shelves",
+        "Buy rarer seeds"
+      ],
+      "twist": "Toys on your shelf come alive at night and walk to the shop to sell themselves, so a good display earns while you sleep.",
+      "monetization": [
+        "Luck pass for rarer toys",
+        "2x growth",
+        "Storage pass for more shelves",
+        "Auto-water sprinkler"
+      ],
+      "retention": [
+        "Toy index with mutations",
+        "Night market event",
+        "Daily rare seed",
+        "New seed set each update"
+      ],
+      "why_now": "Grow / farm × Toys / plush is an open gap (score 1.84, thin). Grow / farm is rising at 1.39 (47 new games, spread out) and Hatch / gacha at 1.41 (up 0.87 this week). [🎄UPD] Chop a Tree and Grow an Egg (27,697 CCU at 36 days) shows grow-a-random-reward loops work.",
+      "inspired_by": [
+        "[🎄UPD] Chop a Tree and Grow an Egg"
+      ],
+      "differentiator": "Crops are toys with rarity rolls, and they sell themselves at night.",
+      "art_style": "simulator_bright",
+      "map_style": "plot_base"
+    },
+    {
+      "title": "Dig Through the Toy Box ⛏️",
+      "scope": "medium",
+      "genre": "Simulation · Mining",
+      "mechanics": [
+        "Break / mine / dig",
+        "Collect / index"
+      ],
+      "theme": "Giant / huge",
+      "hook": "You are tiny at the top of a giant's toy box. Dig down through layers of blocks, marbles and stuffing to find lost toys, each layer older and rarer.",
+      "core_loop": [
+        "Smash through toy blocks with your pickaxe",
+        "Collect loose toys and parts",
+        "Sell them for coins at the lid",
+        "Upgrade pickaxes and backpack",
+        "Reach deeper layers with older, rarer toys"
+      ],
+      "twist": "The giant's hand sometimes reaches in and shakes the box, mixing layers and bringing rare toys near the top for a short window.",
+      "monetization": [
+        "Storage pass for bigger backpack",
+        "VIP pickaxe",
+        "2x coins",
+        "Luck pass for rare finds"
+      ],
+      "retention": [
+        "Toy index by layer",
+        "Daily shake event",
+        "New bottom layer each update",
+        "Depth leaderboard"
+      ],
+      "why_now": "Break / mine / dig × Toys / plush is an open gap (score 1.59, thin). Voxel / blocky art is the fastest rising art style at 1.97 (20 new games, spread out), Giant / huge is rising at 1.82 and Break / mine / dig at 1.31. [🎄] Hide & Block⛏️ (13,045 CCU) and One Block Horrors But Gun (45,754) show the block look pulls right now.",
+      "inspired_by": [
+        "[🎄] Hide & Block⛏️",
+        "One Block Horrors But Gun"
+      ],
+      "differentiator": "A mining game where the layers are toys, and the giant's shake reshuffles the dig.",
+      "art_style": "voxel_blocky",
+      "map_style": "linear_course"
+    },
+    {
+      "title": "Be a Wrecking Ball 🏗️",
+      "scope": "small",
+      "genre": "Simulation · Physics",
+      "mechanics": [
+        "Hit / swing / launch",
+        "Break / mine / dig"
+      ],
+      "theme": "Disaster / weather",
+      "hook": "You are the wrecking ball. Swing on your chain into buildings, knock them down, and earn cash for every floor you flatten.",
+      "core_loop": [
+        "Pick a demolition job",
+        "Swing and aim into the building",
+        "Earn cash per block destroyed",
+        "Upgrade chain length, ball weight and spikes",
+        "Unlock bigger buildings and city blocks"
+      ],
+      "twist": "Two players can link chains and swing as a pair, hitting much harder but only if they time it together.",
+      "monetization": [
+        "2x cash",
+        "Heavier ball skins",
+        "VIP crane",
+        "Speed pass"
+      ],
+      "retention": [
+        "Daily skyscraper",
+        "Destruction leaderboard",
+        "New city each update"
+      ],
+      "why_now": "The \"Be a ___\" title formula is rising at 1.18 and Hit / swing / launch at 1.99 (85 new games, spread out). Physics Sim is rising at 2.11 and Disaster / weather at 1.87. Hyper Realistic Ragdoll (92,725 CCU at 42 days) and [🌎] Crash Engine (13,312 at 23 days) show physics destruction pulls.",
+      "inspired_by": [
+        "Hyper Realistic Ragdoll",
+        "[🌎] Crash Engine"
+      ],
+      "differentiator": "You play as the demolition tool itself, with chain-swing physics and co-op linking.",
+      "art_style": "realistic",
+      "map_style": "open_world"
+    },
+    {
+      "title": "Trade Parts for Bigger Bots 🤖",
+      "scope": "large",
+      "genre": "Action · Battlegrounds",
+      "mechanics": [
+        "Trading",
+        "Hatch / gacha",
+        "Fight / battle"
+      ],
+      "theme": "Robots / mechs",
+      "hook": "Open crates for random robot parts, trade with other players to complete a set, then build a bot and send it into the arena.",
+      "core_loop": [
+        "Open crates for random parts",
+        "Trade parts with players in the hangar",
+        "Assemble a bot from a full set",
+        "Fight in the arena for coins and crates",
+        "Rebuild bigger bots with rarer sets"
+      ],
+      "twist": "Mixed sets work but give strange abilities, so trading a missing arm might give you a weird but strong combo.",
+      "monetization": [
+        "Luck pass for rare crates",
+        "VIP hangar",
+        "2x coins",
+        "Storage pass for more parts"
+      ],
+      "retention": [
+        "Part index",
+        "Weekly limited set",
+        "Ranked arena seasons",
+        "Daily crate"
+      ],
+      "why_now": "Trading × Robots / mechs is an open gap (score 2.14, thin). Robots / mechs is rising at 1.49 (11 new games, spread out), Trading at 1.25 and Hatch / gacha at 1.41 (up 0.87 this week). Fight / battle + Hatch / gacha is a top pair (9 new games, 740,314 CCU). RoChess! (8,670 CCU) and [UPDATE 🎉] running monkeys (7,641) show the robot theme pulls.",
+      "inspired_by": [
+        "RoChess!",
+        "[UPDATE 🎉] running monkeys"
+      ],
+      "differentiator": "Bots are built from parts you get by trading, and mixed sets give odd combos.",
+      "art_style": "voxel_blocky",
+      "map_style": "arena"
     }
   ]
 }

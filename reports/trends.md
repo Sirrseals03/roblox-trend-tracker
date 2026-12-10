@@ -66,16 +66,18 @@ Momentum = a category's share of young-game CCU divided by its share of all CCU.
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
 | Voxel / blocky | 1.97x | high (20 new games, spread out) | 20 | 152,638 | 50 | One Block Horrors But Gun (45,754) |
-| Realistic | 1.4x | high (64 new games, spread out) | 64 | 330,044 | 162 | คนใต้เนทีฟ - Native Southerner (36,507) |
-| Anime / cel-shaded | 1.48x | low (one game holds 93% of new-game CCU) | 23 | 776,709 | 152 | [UPD3] Anime Pixel Legends (720,184) |
+| Realistic | 1.49x | high (69 new games, spread out) | 69 | 369,011 | 166 | คนใต้เนทีฟ - Native Southerner (36,507) |
+| Anime / cel-shaded | 1.47x | low (one game holds 93% of new-game CCU) | 23 | 776,709 | 153 | [UPD3] Anime Pixel Legends (720,184) |
+| Low poly | 1.07x | medium (7 new games, top one 39% of their CCU) | 7 | 23,569 | 19 | Cross Country 🚗 [Road Trip] (9,262) |
 
 ## Rising map styles
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Hub + zones / worlds | 1.8x | medium (156 new games, top one 60% of their CCU) | 156 | 1,202,036 | 955 | [UPD3] Anime Pixel Legends (720,184) |
-| Interiors / corridors | 1.34x | high (61 new games, spread out) | 61 | 314,482 | 194 | Horror Stories [The Hob] (38,694) |
-| Linear course / stages | 1.09x | high (84 new games, spread out) | 84 | 277,226 | 912 | Road to Area 51 (48,006) |
+| Arena / battleground | 1.71x | low (one game holds 61% of new-game CCU) | 110 | 1,188,413 | 643 | [UPD3] Anime Pixel Legends (720,184) |
+| Interiors / corridors | 1.42x | high (65 new games, spread out) | 65 | 346,847 | 197 | Horror Stories [The Hob] (38,694) |
+| Linear course / stages | 1.14x | high (84 new games, spread out) | 84 | 299,430 | 912 | Road to Area 51 (48,006) |
+| Hub + zones / worlds | 1.11x | high (151 new games, spread out) | 151 | 459,124 | 948 | Snipe For Animals (166,557) |
 
 ## Untapped combinations (rising mechanic x strong theme, no tracked game)
 
