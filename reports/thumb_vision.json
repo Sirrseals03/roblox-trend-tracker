@@ -1,49 +1,53 @@
 {
   "niches": {
     "mechanic:break_mine": {
-      "art_style": "simulator-bright / stylized (~8/12); a few dark",
+      "art_style": "Bright stylized ragdoll renders dominate (~6/12), with voxel and anime minorities.",
       "avoid": [
-        "Dark night shots with tiny subjects"
+        "Wide shots where the impact is tiny"
       ],
-      "date": "2026-12-10",
-      "direction": "Icon: a tool smashing a block with cubes flying. Thumbnail: first-person digging revealing a chest, with a grid of unlockable tools.",
+      "date": "2026-12-11",
+      "direction": "Icon: shocked white ragdoll mid-hit by an oversized tool. Thumbnail: tool striking the dummy with sparks and debris, short logo top-left.",
       "do": [
-        "Freeze the smash with flying chunks",
-        "Show the tool in first person",
-        "Bright sky background",
-        "Tease treasure under the surface"
+        "Use a white dummy with an exaggerated shocked face",
+        "Show one big tool or power hitting it",
+        "Bright sky and green baseplate",
+        "Add debris/sparks"
       ],
       "icon_patterns": [
         {
           "count": "5/12",
-          "pattern": "white ragdoll or monster as target"
+          "pattern": "White ragdoll/dummy character as subject"
         },
         {
-          "count": "6/12",
-          "pattern": "debris/particles flying"
-        },
-        {
-          "count": "6/12",
-          "pattern": "bright sky background"
-        }
-      ],
-      "members_hash": "58e1e6753b",
-      "newcomer_shift": "NEW games show a huge collection grid of tools or a first-person dig into sand/treasure",
-      "source": "vision",
-      "summary": "Break/mine games show a ragdoll or monster being smashed with debris flying, or a drill/tool cutting into terrain.",
-      "text_usage": "Little text; logos only",
-      "thumbnail_patterns": [
-        {
-          "count": "6/12",
-          "pattern": "destruction moment with chunks"
-        },
-        {
-          "count": "2/12",
-          "pattern": "item/weapon inventory grid"
+          "count": "5/12",
+          "pattern": "Bright blue sky + green baseplate"
         },
         {
           "count": "3/12",
-          "pattern": "first-person tool in shot"
+          "pattern": "Big machine or drill"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Pixel/voxel style icon"
+        }
+      ],
+      "members_hash": "1a378c9476",
+      "newcomer_shift": "NEW break games focus on the ragdoll's face and a single exaggerated weapon or arm (spider arms, energy ball, wrench).",
+      "source": "vision",
+      "summary": "Break games lead with a white ragdoll/dummy or a big tool being destroyed or destroying, on bright sky backgrounds.",
+      "text_usage": "Mostly no text, or a short logo top-left.",
+      "thumbnail_patterns": [
+        {
+          "count": "4/12",
+          "pattern": "Ragdoll being hit or grabbed by mechanical arms, shocked face"
+        },
+        {
+          "count": "5/12",
+          "pattern": "Destruction effects (sparks, fire, debris)"
+        },
+        {
+          "count": "1/12",
+          "pattern": "Item grid/inventory backdrop"
         }
       ]
     },
@@ -240,49 +244,58 @@
       ]
     },
     "mechanic:fight_battle": {
-      "art_style": "anime / stylized (~7/12), with a few realistic or minimal",
+      "art_style": "Anime illustration dominates the top (Anime Pixel Legends, Blox Fruits, Anime Champions); realistic/gritty shooters second.",
       "avoid": [
-        "Flat static poses"
+        "Flat low-energy screenshots without a focal character",
+        "Tiny unreadable text"
       ],
-      "date": "2026-12-10",
-      "direction": "Icon: an energised hero face with glowing eyes. Thumbnail: diagonal split of two fighters clashing with fire effects and the logo.",
+      "date": "2026-12-11",
+      "direction": "Icon: one fighter's intense face lit by a power aura, logo at the bottom. Thumbnail: two rivals on a diagonal split with fire vs ice energy, short logo text.",
       "do": [
-        "Use a glowing hero close-up",
-        "Diagonal VS split",
-        "Bold logo bottom",
-        "Fire or lightning effects"
+        "Show two fighters facing off with a clear VS split",
+        "Use fire/energy glow behind the main character",
+        "Keep the logo short and in the lower third",
+        "Give the hero an intense close-up face"
       ],
       "icon_patterns": [
         {
           "count": "5/12",
-          "pattern": "anime character face with energy/fire"
+          "pattern": "Anime or stylized character art filling the frame"
         },
         {
-          "count": "3/12",
-          "pattern": "VS split or two opponents"
+          "count": "6/12",
+          "pattern": "Character face/bust with intense expression"
         },
         {
           "count": "5/12",
-          "pattern": "logo text bottom"
+          "pattern": "Game logo text in the icon"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Festive Santa hat seasonal touch"
         }
       ],
-      "members_hash": "7a201f8d76",
-      "newcomer_shift": "NEW games split between realistic military and horror faces, plus mystery ??? silhouettes",
+      "members_hash": "4d62d11ac6",
+      "newcomer_shift": "NEW fighters skew to voxel/block PVP and horror survival (Night with Grandma), plus raw gameplay screenshots with HUD.",
       "source": "vision",
-      "summary": "Fight games are dominated by anime-styled heroes with fire/energy effects and VS splits.",
-      "text_usage": "Logos and slogans (AWAKEN YOUR POWER!)",
+      "summary": "Fight games split between polished anime splash art and gritty first-person/realistic combat shots.",
+      "text_usage": "Logo text on most anime ones; shooters and battlegrounds often use no text.",
       "thumbnail_patterns": [
         {
-          "count": "6/12",
-          "pattern": "intense close-up action with glow"
+          "count": "4/12",
+          "pattern": "Two rivals facing off, split or diagonal composition"
         },
         {
-          "count": "3/12",
-          "pattern": "diagonal split composition"
+          "count": "5/12",
+          "pattern": "Fire, energy or glow effects"
         },
         {
-          "count": "6/12",
-          "pattern": "logo text"
+          "count": "2/12",
+          "pattern": "In-game gameplay screenshot (HUD visible)"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Realistic military/rifle scene"
         }
       ]
     },
@@ -382,49 +395,113 @@
       ]
     },
     "mechanic:grow_farm": {
-      "art_style": "stylized/simulator-bright (~8/12); realistic for animal survival titles",
+      "art_style": "Split: bright simulator (~6/12) vs realistic/painted (~5/12).",
       "avoid": [
-        "Dim interior scenes for farming games"
+        "Small crops lost in a wide field"
       ],
-      "date": "2026-12-10",
-      "direction": "Icon: a giant glowing crop with a small avatar holding a seed. Thumbnail: the seed being planted next to a black ??? silhouette of the rare outcome.",
+      "date": "2026-12-11",
+      "direction": "Icon: player beside a towering glowing plant on a bright sky. Thumbnail: before/after growth with a ? silhouette of the final form and an income number.",
       "do": [
-        "Make one crop huge next to a tiny avatar",
-        "Use a black ??? silhouette to tease the rare result",
-        "Keep colours saturated green/blue",
-        "Add one income number"
+        "Show one huge crop or creature dwarfing the player",
+        "Add a ? silhouette of the next growth stage",
+        "Use bright sky and grass colours",
+        "Mention offline growth if the game has it"
+      ],
+      "icon_patterns": [
+        {
+          "count": "5/12",
+          "pattern": "Single oversized crop/creature as the subject"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Timer/countdown icon (hourglass/clock + HOURS)"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Roblox avatar next to the growing thing"
+        },
+        {
+          "count": "1/12",
+          "pattern": "GROWS OFFLINE text badge"
+        }
+      ],
+      "members_hash": "2d98498444",
+      "newcomer_shift": "NEW growers (FERAL, Plant grass on Mars, Throw a Seed) use a bigger world scale (planet, savanna) or a mystery silhouette.",
+      "source": "vision",
+      "summary": "Grow games mix bright 'giant crop' simulator art with a strong minority of realistic/cozy scenes.",
+      "text_usage": "Short title plus income numbers; mystery silhouettes with ?.",
+      "thumbnail_patterns": [
+        {
+          "count": "5/12",
+          "pattern": "Giant growing object with player beside it"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Big money numbers ($89,121/s, $999999999)"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Realistic/painted scenes (durian, Roburbia, lion vs tiger)"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Mystery ? silhouette of what it grows into"
+        }
+      ]
+    },
+    "mechanic:hatch_gacha": {
+      "art_style": "Bright simulator/voxel style dominates (~9/12).",
+      "avoid": [
+        "Crowded grids of many pets",
+        "Dark backgrounds"
+      ],
+      "date": "2026-12-11",
+      "direction": "Icon: shocked Roblox avatar holding a glowing oversized egg on a bright sky. Thumbnail: the rare egg with a '1 in 50,000' rainbow label, red arrow pointing at it, player mid-action.",
+      "do": [
+        "Put one giant rare egg or creature centre frame",
+        "Add a 1-in-X rarity number in rainbow text",
+        "Use a red arrow and !! next to a shocked avatar",
+        "Show the action you do to the egg (melt, throw, steal)"
       ],
       "icon_patterns": [
         {
           "count": "7/12",
-          "pattern": "one oversized plant, fruit or creature as the subject"
+          "pattern": "Giant egg or creature as the focus"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Classic Roblox avatar carrying or reacting to the prize"
         },
         {
           "count": "7/12",
-          "pattern": "bright saturated cartoon colours"
-        },
-        {
-          "count": "5/12",
-          "pattern": "Roblox avatar beside the subject for scale"
-        }
-      ],
-      "members_hash": "aa2b9e679a",
-      "newcomer_shift": "NEW games show a whole planet or mystery silhouette (?) to tease what grows",
-      "source": "vision",
-      "summary": "Grow games show one oversized crop or creature as the hero, mostly bright stylized art, with newcomers using mystery silhouettes and planets.",
-      "text_usage": "Short logos; some money-per-second and ??? callouts",
-      "thumbnail_patterns": [
-        {
-          "count": "5/12",
-          "pattern": "giant crop/creature dwarfing the player"
+          "pattern": "Bright blue sky/saturated backgrounds"
         },
         {
           "count": "3/12",
-          "pattern": "realistic animal or survival scene"
+          "pattern": "Seasonal snow/Santa elements"
+        }
+      ],
+      "members_hash": "2e98944ba0",
+      "newcomer_shift": "NEW hatchers (Melt & Steal an Egg, Flood a House, Steal an Phone) add a verb action on the egg (melting, flooding, stealing) rather than just showing it.",
+      "source": "vision",
+      "summary": "Hatch games sell the rare reward: a giant egg or creature, a rarity number, and a shocked Roblox avatar.",
+      "text_usage": "Item name + per-second income or 1-in-X rarity in rainbow gradient caps, top corner.",
+      "thumbnail_patterns": [
+        {
+          "count": "4/12",
+          "pattern": "Rarity or income numbers in bright gradient text (1 in 50,000, $89,121/s)"
         },
         {
           "count": "4/12",
-          "pattern": "logo text in corner"
+          "pattern": "Red curved arrow pointing at the egg/prize"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Red !! exclamation marks next to the avatar"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Player lifting a huge egg overhead"
         }
       ]
     },
@@ -575,49 +652,57 @@
       ]
     },
     "mechanic:paint_create": {
-      "art_style": "stylized cartoon / simulator-bright (~8/12), some dark anime",
+      "art_style": "Bright stylized simulator renders (~7/12) with a few realistic/dark (Hideout, Jujutsu Ragdoll).",
       "avoid": [
-        "Grim war scenes for creative games"
+        "Showing only the character without the thing they made"
       ],
-      "date": "2026-12-10",
-      "direction": "Icon: a hand drawing a bright line that turns into an object. Thumbnail: before/after split with an arrow and a meter showing resource left.",
+      "date": "2026-12-11",
+      "direction": "Icon: the half-built creation with the tool touching it, bright background. Thumbnail: player standing proud next to a finished creation with a blueprint-grid or ink-meter hint.",
       "do": [
-        "Show the creation half-done with the tool in shot",
-        "Use a before\u2192after or arrow",
-        "Bright plain background",
-        "One short verb title"
+        "Make the creation the hero of the image",
+        "Show the drawing/building tool mid-use",
+        "Add a simple UI hint (ink bar, blueprint grid) to show the mechanic",
+        "Keep backgrounds bright and plain"
       ],
       "icon_patterns": [
         {
-          "count": "6/12",
-          "pattern": "the created object shown front and centre"
-        },
-        {
-          "count": "4/12",
-          "pattern": "classic Roblox avatar with tool in hand"
-        },
-        {
-          "count": "6/12",
-          "pattern": "bright solid background"
-        }
-      ],
-      "members_hash": "23164787f7",
-      "newcomer_shift": "NEW games show the drawn line becoming a working object (ink cart) or a before/after transformation",
-      "source": "vision",
-      "summary": "Create games show the creation itself (a drawn object, built house, makeup result) often with a before/after or hand holding a tool.",
-      "text_usage": "Short titles; NEW games add UI hints (INK meter) or a call to action",
-      "thumbnail_patterns": [
-        {
           "count": "5/12",
-          "pattern": "tool or brush visibly making the thing"
+          "pattern": "The thing being built/drawn shown as the main subject (house, drawing, cart, plane)"
         },
         {
           "count": "3/12",
-          "pattern": "red arrow or before\u2192after framing"
+          "pattern": "Ragdoll/white dummy character in a dramatic pose"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Short title text in the icon"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Bright green/blue clean background"
+        }
+      ],
+      "members_hash": "1df52afbad",
+      "newcomer_shift": "NEW create games lean on physics sandboxes and drawn vehicles (Draw Your Cart, Ragdoll Sandbox) with a UI element like an ink bar.",
+      "source": "vision",
+      "summary": "Create games show the creation itself or the tool, with a Roblox character beside it, on bright simple backgrounds.",
+      "text_usage": "Titles short and chunky; ink/meter UI shown on Draw Your Cart.",
+      "thumbnail_patterns": [
+        {
+          "count": "5/12",
+          "pattern": "Tool or creation in use (brush, drawing, building blocks)"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Before/after or transform arrow"
         },
         {
           "count": "4/12",
-          "pattern": "title text"
+          "pattern": "Roblox character reacting next to the creation"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Destruction effects (fire, smoke) on physics sandboxes"
         }
       ]
     },
@@ -862,50 +947,58 @@
       ]
     },
     "mechanic:sell_shop": {
-      "art_style": "stylized cartoon / simulator-bright dominates (~8/12); a few dark-gritty or realistic outliers",
+      "art_style": "Mostly bright stylized/simulator renders (~7/12); a few dark gritty or realistic scenes (Forge, Fatal Baboons, The Pran).",
       "avoid": [
-        "Dark muddy scenes with no visible product",
-        "Long sentences on the icon"
+        "Busy anime collages that hide what you actually do",
+        "Dark scenes unless the game is horror"
       ],
-      "date": "2026-12-10",
-      "direction": "Icon: a close-up of hands finishing the shop's signature product on a bright flat background. Thumbnail: the same product stacked high in the shop with a big money counter and short title.",
+      "date": "2026-12-11",
+      "direction": "Icon: the signature item being crafted, held up close by a blocky Roblox hand, bright background, 2-word title. Thumbnail: first-person workbench view of the item, title across the top, a customer or cash register visible behind.",
       "do": [
-        "Show first-person hands working on the product you sell",
-        "Fill the frame with the product in bulk to signal scale",
-        "Use a bright sky-blue or flat background",
-        "Keep text to the game name or one money number"
+        "Show the product being made or sold, huge in frame, held by a Roblox hand",
+        "Put the shop name in thick outlined type, 2-3 words max",
+        "Use a bright clean background so the item pops",
+        "Show one clear 'make \u2192 sell' moment or before/after"
       ],
       "icon_patterns": [
         {
           "count": "6/12",
-          "pattern": "single big character face or bust filling the frame"
+          "pattern": "Single hero object or tool shown large and close (gun, egg, tree, ballpit vacuum)"
         },
         {
           "count": "6/12",
-          "pattern": "bright blue sky / saturated flat background"
+          "pattern": "Short bold title or word baked into the icon"
         },
         {
-          "count": "3/12",
-          "pattern": "hands or tool shown working on the product in first person"
+          "count": "1/12",
+          "pattern": "Timer/countdown icon (hourglass + hours) for an upcoming update"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Classic blocky Roblox avatar visible"
         }
       ],
-      "members_hash": "3447d3e4c3",
-      "newcomer_shift": "NEW games show the product being made or sold in first person (gun on a workbench, fish stacks, city power) rather than a hero character",
+      "members_hash": "459d5116a6",
+      "newcomer_shift": "NEW shop games (Gun Store, Stand Evolution, Power Tycoon) show the act of crafting or a single exaggerated character up close rather than anime splash art.",
       "source": "vision",
-      "summary": "Shop games mix bright simulator promo art with first-person hands-on-the-product shots; leaders lean anime or dark, newcomers show the item being worked on.",
-      "text_usage": "Short logo or title text in thick white/yellow letters; some money-per-second counters; few long phrases",
+      "summary": "Shop games lead with the product or tool being handled, shown big and close, on bright saturated backgrounds.",
+      "text_usage": "Game name in heavy white or yellow outlined type on about half; money/$ numbers only on simulator-style ones.",
       "thumbnail_patterns": [
         {
-          "count": "6/12",
-          "pattern": "game logo or big title text on image"
-        },
-        {
           "count": "3/12",
-          "pattern": "first-person hands holding the tool/item"
+          "pattern": "First-person hands or tool interacting with the item being sold/made"
         },
         {
-          "count": "4/12",
-          "pattern": "product or stock shown in bulk (piles, rows, stacks)"
+          "count": "6/12",
+          "pattern": "Big bold title text across top or bottom"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Bright blue-sky or saturated colour background"
+        },
+        {
+          "count": "1/12",
+          "pattern": "Red curved arrow pointing at the prize item"
         }
       ]
     },
@@ -1098,44 +1191,52 @@
       ]
     },
     "mechanic:trade": {
-      "art_style": "stylized ~6/12, realistic/dark ~4/12",
+      "art_style": "Mixed: stylized cartoon, realistic, and a few minimal logo-only.",
       "avoid": [
-        "Pure black logo cards"
+        "Logo-only thumbnails with no item"
       ],
-      "date": "2026-12-04",
-      "direction": "Icon: cute item mascot in front of a market stall sign. Thumbnail: busy cozy market with an item swap arrow between two avatars.",
+      "date": "2026-12-11",
+      "direction": "Icon: the rarest tradeable item glowing with a MYTHIC tag. Thumbnail: two players swapping that item with a rarity number above it.",
       "do": [
-        "Show the traded item as a cute mascot",
-        "Warm market lighting",
-        "Clear wooden-sign logo"
+        "Show the single most valuable item big with a rarity tag",
+        "Use a clean logo",
+        "Add a rags-to-riches arrow if progression matters"
       ],
       "icon_patterns": [
         {
-          "count": "5/12",
-          "pattern": "Logo/sign as main element"
+          "count": "6/12",
+          "pattern": "Logo/title as the main element"
         },
         {
-          "count": "3/12",
-          "pattern": "Cute mascot or item"
+          "count": "4/12",
+          "pattern": "Single cute or rare item close up"
+        },
+        {
+          "count": "5/12",
+          "pattern": "Dark backgrounds"
         },
         {
           "count": "1/12",
-          "pattern": "Hourglass countdown"
+          "pattern": "Timer hourglass icon"
         }
       ],
-      "members_hash": "60d5ad0dbd",
-      "newcomer_shift": "NEW games use cozy seasonal market scenes and soccer manager drama.",
+      "members_hash": "fdec54593c",
+      "newcomer_shift": "NEW trading games (Roll a Username, SCASE, Homeless Simulator) show a rarity tag or rags-to-riches arrow.",
       "source": "vision",
-      "summary": "Trading niche is varied; market/tavern games use warm wooden signage and cute item mascots.",
-      "text_usage": "Game logo on wooden sign or banner",
+      "summary": "Trading games are diverse; the common thread is a single desirable item or character shown large with a clean logo.",
+      "text_usage": "Logos large; rarity tags like MYTHIC and 1 in 40,000,000 on NEW ones.",
       "thumbnail_patterns": [
         {
           "count": "4/12",
-          "pattern": "Warm lit market/town scenes"
+          "pattern": "Rare item displayed large (sniper skin, username, slime)"
         },
         {
-          "count": "5/12",
-          "pattern": "Logo text on image"
+          "count": "3/12",
+          "pattern": "Logo centred on plain background"
+        },
+        {
+          "count": "1/12",
+          "pattern": "Rags-to-riches before/after"
         }
       ]
     },
@@ -1184,6 +1285,56 @@
         {
           "count": "4/12",
           "pattern": "Warm interior lighting"
+        }
+      ]
+    },
+    "theme:superheroes": {
+      "art_style": "Bright stylized ragdoll renders and anime illustration roughly split.",
+      "avoid": [
+        "Blurry splash art with tiny logo"
+      ],
+      "date": "2026-12-11",
+      "direction": "Icon: hero ragdoll mid-power with a glowing effect. Thumbnail: power hitting a shocked dummy with +1 floating numbers.",
+      "do": [
+        "Show the power visibly hitting another character",
+        "Use +1 counters if the game is incremental",
+        "Keep a white ragdoll body for readability"
+      ],
+      "icon_patterns": [
+        {
+          "count": "5/12",
+          "pattern": "White ragdoll character with a power effect"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Anime character art"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Element/power orbs or symbols"
+        },
+        {
+          "count": "5/12",
+          "pattern": "Logo text"
+        }
+      ],
+      "members_hash": "347db108cb",
+      "newcomer_shift": "NEW hero games (Roll Your Heroes, Superhero Ragdoll, Avengers Evolution) use +1 counters and dice/rarity rolls.",
+      "source": "vision",
+      "summary": "Power games use either anime splash art or white ragdolls wielding a recognizable power (arms, symbiote, elemental orbs).",
+      "text_usage": "Short logo; NEW ones add +1 counters or rarity text.",
+      "thumbnail_patterns": [
+        {
+          "count": "4/12",
+          "pattern": "Ragdoll hit or grabbed by a power (tentacle arms, symbiote, energy)"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Element choice shown side by side"
+        },
+        {
+          "count": "1/12",
+          "pattern": "Rarity text (1 IN 6 BILLION)"
         }
       ]
     }
