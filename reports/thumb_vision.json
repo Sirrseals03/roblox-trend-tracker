@@ -196,50 +196,54 @@
       ]
     },
     "mechanic:escape_run": {
-      "art_style": "Mixed: about half stylized bright, about half dark gritty horror.",
+      "art_style": "Stylized glossy cartoon renders (about 8/12), with dark gritty horror for the biggest leader.",
       "avoid": [
-        "Static poses",
-        "Empty corridors without a threat"
+        "Empty environment shots with no character",
+        "Text-heavy layouts"
       ],
-      "date": "2026-12-09",
-      "direction": "Icon: a panicked avatar sprinting toward camera with the pursuer looming behind. Thumbnail: a long hallway with the chaser swinging and the runner just ahead.",
+      "date": "2026-12-12",
+      "direction": "Icon: a panicked avatar clutching the escape key with the chaser just behind. Thumbnail: wide action shot of the run with the exit visible, bright glossy cartoon lighting.",
       "do": [
-        "Show the runner's scared face up close",
-        "Put the threat right behind them",
-        "Use motion blur or speed lines",
-        "Keep text to one word"
+        "Show a scared avatar and the threat in the same frame",
+        "Include the escape object (key, door, exit) clearly",
+        "Use bright saturated daylight unless the game is true horror",
+        "Keep text off or to one word"
       ],
       "icon_patterns": [
         {
-          "count": "8/12",
-          "pattern": "Frightened character face mid-run"
+          "count": "6/12",
+          "pattern": "Terrified or panicking character close-up"
         },
         {
-          "count": "5/12",
-          "pattern": "Threat or creature visible behind"
+          "count": "3/12",
+          "pattern": "Key or lock prop as the escape goal"
         },
         {
-          "count": "4/12",
-          "pattern": "Dark horror lighting"
+          "count": "6/12",
+          "pattern": "Bright cartoon render with blue sky/water"
         },
         {
-          "count": "5/12",
-          "pattern": "Bright cartoon scene"
+          "count": "3/12",
+          "pattern": "Dark red/black horror lighting with a monster face"
         }
       ],
-      "members_hash": "1e339b567d",
-      "newcomer_shift": "NEW games use school hallways, monkeys and hammer chasers with motion blur.",
+      "members_hash": "bf146c2bb8",
+      "newcomer_shift": "NEW games use bright daylight and clean white/blue palettes with one clear action (throwing a key, laser eyes, hiding in a locker).",
       "source": "vision",
-      "summary": "Escape games show a scared character fleeing a threat, often with a creature or hammer close behind.",
-      "text_usage": "Mostly no text; a logo or word (OUTRUN, STAGE 14).",
+      "summary": "Escape games sell a scared player and a looming threat or key, mostly in glossy cartoon renders with a few dark horror leaders.",
+      "text_usage": "Mostly none; when present it is a short title (OUTRUN) or +1 counters.",
       "thumbnail_patterns": [
         {
           "count": "6/12",
-          "pattern": "Chase scene with pursuer and target"
+          "pattern": "Player fleeing or reacting while the threat is visible in frame"
         },
         {
-          "count": "4/12",
-          "pattern": "Dark interior corridor"
+          "count": "8/12",
+          "pattern": "Glossy stylized 3D render"
+        },
+        {
+          "count": "9/12",
+          "pattern": "Little or no text on the thumbnail"
         }
       ]
     },
@@ -707,49 +711,54 @@
       ]
     },
     "mechanic:party_minigames": {
-      "art_style": "stylized cartoon (~8/12) with a few dark horror outliers",
+      "art_style": "Bright stylized cartoon renders dominate (about 8/12); a few dark horror or photographic outliers.",
       "avoid": [
-        "Abstract icons with no people"
+        "Busy photographic crowd scenes",
+        "Small unreadable text"
       ],
-      "date": "2026-12-10",
-      "direction": "Icon: two avatars glaring at each other over a VS. Thumbnail: a sample prompt card with players' answers and a YOU arrow.",
+      "date": "2026-12-12",
+      "direction": "Icon: two cartoon avatars mid-reaction (one winning, one panicking) on a bright solid colour. Thumbnail: the same pair over the actual minigame prop with a big outlined headline naming the hook.",
       "do": [
-        "Show two rivals with big expressions",
-        "Print the number of games or a sample prompt",
-        "Solid saturated background",
-        "Answer cards with YOU arrow"
+        "Show two avatars facing off with opposite emotions",
+        "Use a single saturated background colour",
+        "Put a short number hook in big outlined text (e.g. 50+ GAMES)",
+        "Keep the main object or face large and centered"
       ],
       "icon_patterns": [
         {
-          "count": "3/12",
-          "pattern": "two avatars facing each other / VS"
+          "count": "7/12",
+          "pattern": "Roblox avatar(s) with big exaggerated expressions (shock, anger, grin)"
         },
         {
           "count": "6/12",
-          "pattern": "bright purple, blue or green solid background"
+          "pattern": "Highly saturated solid or gradient background (green, purple, blue)"
         },
-        {
-          "count": "5/12",
-          "pattern": "big text in icon"
-        }
-      ],
-      "members_hash": "7d77c93aa8",
-      "newcomer_shift": "NEW games put a word prompt or answer card on the thumbnail (Name an Animal, Name a country)",
-      "source": "vision",
-      "summary": "Party games use two characters facing off or a row of tiny minigame tables, with loud text promising variety.",
-      "text_usage": "Heavy: game counts, prompts and answer cards are the hook",
-      "thumbnail_patterns": [
         {
           "count": "4/12",
-          "pattern": "count of games or prompt text (25+ GAMES, Name a country)"
+          "pattern": "Single bold symbol/object as the whole icon (key cap, hourglass, drill, pickaxe)"
         },
+        {
+          "count": "4/12",
+          "pattern": "Holiday touches (Santa hat, snow)"
+        }
+      ],
+      "members_hash": "fa8740c6e8",
+      "newcomer_shift": "NEW games use one emotional close-up face or a single minimal symbol on a dark/solid background instead of busy multi-character scenes.",
+      "source": "vision",
+      "summary": "Party games lead with two expressive avatars facing off on bright saturated backgrounds, while NEW entries lean on one bold symbol or a single emotional face.",
+      "text_usage": "Short chunky outlined headlines or a game-count hook (25+ GAMES, 150+ GAMES); NEW games use a question or prompt card.",
+      "thumbnail_patterns": [
         {
           "count": "5/12",
-          "pattern": "exaggerated expressions"
+          "pattern": "Two characters reacting to each other / versus framing"
         },
         {
-          "count": "3/12",
-          "pattern": "festive decor"
+          "count": "6/12",
+          "pattern": "Large outlined headline text (game name or count like 25+ GAMES)"
+        },
+        {
+          "count": "8/12",
+          "pattern": "Stylized cartoon render with bright lighting"
         }
       ]
     },
@@ -1285,6 +1294,284 @@
         {
           "count": "4/12",
           "pattern": "Warm interior lighting"
+        }
+      ]
+    },
+    "theme:anime": {
+      "art_style": "Anime cel-shaded illustration (about 9/12), heavy glow VFX.",
+      "avoid": [
+        "Desaturated or blurry backgrounds"
+      ],
+      "date": "2026-12-12",
+      "direction": "Icon: diagonal split of a scared noob and the awakened anime form with a +1 badge. Thumbnail: neon-lit transformation with a rarity number.",
+      "do": [
+        "Use a cel-shaded character with glowing eyes",
+        "Add neon VFX and speed lines",
+        "Show a noob-to-powerful transformation with an arrow",
+        "Include a short logo or +1 badge"
+      ],
+      "icon_patterns": [
+        {
+          "count": "9/12",
+          "pattern": "Cel-shaded anime character close-up with intense eyes"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Logo/title text on the icon"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Diagonal split or two-character composition"
+        },
+        {
+          "count": "4/12",
+          "pattern": "+1 or update badges"
+        }
+      ],
+      "members_hash": "0d962fb565",
+      "newcomer_shift": "NEW games add +1 evolution framing: a scared noob avatar next to a powerful anime form.",
+      "source": "vision",
+      "summary": "Anime leaders use intense cel-shaded character close-ups with diagonal splits, neon VFX and big logo text.",
+      "text_usage": "Big stylized logo on icons; thumbnails use hooks like AWAKEN YOUR POWER, rarity odds, +1.",
+      "thumbnail_patterns": [
+        {
+          "count": "8/12",
+          "pattern": "Neon purple/red/blue VFX and speed lines"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Odds or rarity numbers (1 in 998B, 0.00001%)"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Avatar-to-anime transformation arrows"
+        }
+      ]
+    },
+    "theme:disaster": {
+      "art_style": "Bright stylized renders (about 9/12), one grayscale horror variant.",
+      "avoid": [
+        "Grey, muddy palettes unless horror"
+      ],
+      "date": "2026-12-12",
+      "direction": "Icon: avatar bracing as a giant cyan wave curls overhead. Thumbnail: POV of the player's tool or vehicle facing the incoming disaster.",
+      "do": [
+        "Make the wave or explosion huge and central",
+        "Use saturated cyan water",
+        "Show the player mid-action against the disaster",
+        "Keep text to two or three words"
+      ],
+      "icon_patterns": [
+        {
+          "count": "5/12",
+          "pattern": "Water/wave dominant colour (blue/cyan)"
+        },
+        {
+          "count": "5/12",
+          "pattern": "Single avatar reacting to the disaster"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Logo text (WATER SIM, Natural Disaster Survival)"
+        }
+      ],
+      "members_hash": "286a0b1ff1",
+      "newcomer_shift": "NEW games use POV vehicle/pogo framing over tsunami waves and ragdoll laser chaos.",
+      "source": "vision",
+      "summary": "Disaster games lead with water, waves and explosions in bright saturated renders, often POV or tiny-island framing.",
+      "text_usage": "Sparse; headlines like CHOOSE YOUR ELEMENT or WATER SANDBOX.",
+      "thumbnail_patterns": [
+        {
+          "count": "5/12",
+          "pattern": "Big tsunami wave or explosion as the focal point"
+        },
+        {
+          "count": "2/12",
+          "pattern": "First-person POV hands/vehicle"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Floating island or map overview"
+        }
+      ]
+    },
+    "theme:giant": {
+      "art_style": "Glossy stylized/simulator renders (about 9/12).",
+      "avoid": [
+        "Multiple competing subjects"
+      ],
+      "date": "2026-12-12",
+      "direction": "Icon: the giant creature looming over a small avatar with a ??? silhouette. Thumbnail: the full-size reveal with a big value number.",
+      "do": [
+        "Show a tiny avatar next to a giant subject",
+        "Use bright blue water/sky",
+        "Add one value number or ??? silhouette",
+        "Keep composition simple and centered"
+      ],
+      "icon_patterns": [
+        {
+          "count": "7/12",
+          "pattern": "One oversized subject filling the frame"
+        },
+        {
+          "count": "7/12",
+          "pattern": "Bright blue sky/water backgrounds"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Question marks or hidden silhouette"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Big logo text (WATER SIM, UPDATE)"
+        }
+      ],
+      "members_hash": "e87cc8ae4b",
+      "newcomer_shift": "NEW games use plain white ragdoll avatars with laser eyes or holiday props and minimal text.",
+      "source": "vision",
+      "summary": "Giant/huge games show oversized subjects (sea monsters, giant avatars, crashing planes) in bright glossy renders with question marks or money numbers.",
+      "text_usage": "Light: logo or a single value number.",
+      "thumbnail_patterns": [
+        {
+          "count": "5/12",
+          "pattern": "Scale contrast: tiny avatar vs giant creature/object"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Money or value numbers ($850T/s, +1)"
+        }
+      ]
+    },
+    "theme:horror": {
+      "art_style": "Split between dark gritty horror (about 5/12) and bright stylized cartoon with a scary monster (about 6/12).",
+      "avoid": [
+        "Pitch-black images where nothing reads at icon size"
+      ],
+      "date": "2026-12-12",
+      "direction": "Icon: wide-eyed monster close-up leaning in on a terrified avatar. Thumbnail: the monster towering over a group, bright setting for contrast, with a two-word warning.",
+      "do": [
+        "Make the monster face big and staring at the viewer",
+        "Put a panicked avatar in the same frame",
+        "Try bright snowy colours with a creepy monster for contrast",
+        "Use one short creepy phrase"
+      ],
+      "icon_patterns": [
+        {
+          "count": "7/12",
+          "pattern": "Creepy face/creature close-up with wide eyes"
+        },
+        {
+          "count": "5/12",
+          "pattern": "Dark low-key lighting"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Panicked Roblox avatar beside the monster"
+        }
+      ],
+      "members_hash": "bf5ca162e8",
+      "newcomer_shift": "NEW games put the monster in bright daylight/snow with Santa hats and comedic panic.",
+      "source": "vision",
+      "summary": "Horror leaders show one creepy face or creature close-up, but NEW entries mix horror monsters into bright snowy or blue-sky cartoon scenes.",
+      "text_usage": "Short serif or handwritten creepy phrases; many have none.",
+      "thumbnail_patterns": [
+        {
+          "count": "5/12",
+          "pattern": "Monster towering over scared avatars"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Short creepy text (LET ME IN, DON'T SLIP)"
+        }
+      ]
+    },
+    "theme:robots": {
+      "art_style": "Mixed: realistic mech renders for battle games, flat graphic icons for board games.",
+      "avoid": [
+        "Small mechs lost in a busy scene"
+      ],
+      "date": "2026-12-12",
+      "direction": "Icon: chunky mech with the pilot avatar visible in the cockpit and an explosion behind. Thumbnail: blueprint-to-finished mech side by side with a short headline.",
+      "do": [
+        "Show the mech large with sparks or missiles",
+        "Use a blueprint overlay to sell building",
+        "Add a short action headline",
+        "Use orange/blue contrast"
+      ],
+      "icon_patterns": [
+        {
+          "count": "4/12",
+          "pattern": "Big mech or robot render with sparks/explosions"
+        },
+        {
+          "count": "5/12",
+          "pattern": "Flat minimal single-object icon on a solid colour (chess piece, hourglass)"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Warm orange/red explosive backgrounds"
+        }
+      ],
+      "members_hash": "0b629ca134",
+      "newcomer_shift": "NEW games use blueprint/builder framing and cartoon two-player reactions.",
+      "source": "vision",
+      "summary": "Robot/mech games split between detailed mech renders and very simple flat icons (chess pieces), with NEW games favouring bold builder or comic scenes.",
+      "text_usage": "Headline text on about half (BREAK APART, BUILD A MECH!, PLAY CHESS ONLINE).",
+      "thumbnail_patterns": [
+        {
+          "count": "3/12",
+          "pattern": "Mech in action, mid-battle with debris"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Clean UI or blueprint screenshots with headline text"
+        }
+      ]
+    },
+    "theme:space": {
+      "art_style": "Bright stylized/simulator renders with neon cosmic glow (about 8/12).",
+      "avoid": [
+        "Flat dark space with no focal subject"
+      ],
+      "date": "2026-12-12",
+      "direction": "Icon: avatar launching something toward a glowing black hole with ??? text. Thumbnail: Earth from orbit with a neon progression arrow to the next cosmic tier.",
+      "do": [
+        "Put a glowing planet or black hole behind the avatar",
+        "Add a curiosity hook like ??? or a huge number",
+        "Use purple/blue neon with high contrast",
+        "Show scale: tiny avatar vs huge cosmic object"
+      ],
+      "icon_patterns": [
+        {
+          "count": "4/12",
+          "pattern": "Glowing cosmic element (black hole, planet, galaxy) as backdrop"
+        },
+        {
+          "count": "5/12",
+          "pattern": "Single avatar performing a big action"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Big numbers or score text (+1.5T, ???)"
+        }
+      ],
+      "members_hash": "3df0c14359",
+      "newcomer_shift": "NEW games push scale (GALAXY to UNIVERSE, whole-Earth maps) and curiosity questions.",
+      "source": "vision",
+      "summary": "Space-tagged leaders use cosmic glow (black holes, galaxies, Earth from orbit) behind a single avatar doing an absurd action.",
+      "text_usage": "Short curiosity hooks and huge-number counters; many have none.",
+      "thumbnail_patterns": [
+        {
+          "count": "5/12",
+          "pattern": "Earth or space backdrop with neon purple/blue glow"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Question marks or curiosity hooks (???, HOW HIGH CAN YOU GO?)"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Before/after or progression arrows"
         }
       ]
     },

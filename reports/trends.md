@@ -66,16 +66,17 @@ Momentum = a category's share of young-game CCU divided by its share of all CCU.
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
 | Voxel / blocky | 1.99x | high (24 new games, spread out) | 24 | 218,809 | 53 | One Block Horrors But Gun (45,754) |
-| Realistic | 1.43x | high (67 new games, spread out) | 67 | 500,405 | 170 | คนใต้เนทีฟ - Native Southerner (44,485) |
+| Realistic | 1.44x | high (69 new games, spread out) | 69 | 510,662 | 172 | คนใต้เนทีฟ - Native Southerner (44,485) |
 | Anime / cel-shaded | 1.5x | low (one game holds 90% of new-game CCU) | 28 | 1,034,751 | 163 | Anime Pixel Legends (936,384) |
+| Bright simulator | 1.06x | high (85 new games, spread out) | 85 | 888,014 | 258 | Snipe For Animals (227,761) |
 
 ## Rising map styles
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Hub + zones / worlds | 2.01x | medium (165 new games, top one 58% of their CCU) | 165 | 1,619,933 | 979 | Anime Pixel Legends (936,384) |
-| Interiors / corridors | 1.21x | high (61 new games, spread out) | 61 | 503,729 | 198 | Horror Stories [The Hob] (75,630) |
-| Linear course / stages | 1.09x | high (91 new games, spread out) | 91 | 403,020 | 942 | Road to Area 51 (103,515) |
+| Hub + zones / worlds | 2.0x | medium (163 new games, top one 58% of their CCU) | 163 | 1,601,329 | 977 | Anime Pixel Legends (936,384) |
+| Interiors / corridors | 1.22x | high (64 new games, spread out) | 64 | 518,737 | 202 | Horror Stories [The Hob] (75,630) |
+| Linear course / stages | 1.09x | high (91 new games, spread out) | 91 | 402,615 | 942 | Road to Area 51 (103,515) |
 
 ## Untapped combinations (rising mechanic x strong theme, no tracked game)
 
