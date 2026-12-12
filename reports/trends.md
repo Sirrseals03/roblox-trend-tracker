@@ -1,6 +1,6 @@
-# Uprising trends — 2026-12-11
+# Uprising trends — 2026-12-12
 
-5,920 games tracked · 888 are 60 days old or less and hold 37% of CCU.
+6,003 games tracked · 894 are 60 days old or less and hold 32% of CCU.
 
 Momentum = a category's share of young-game CCU divided by its share of all CCU. Above 1 means new games in it are outperforming its size: it's rising.
 
@@ -8,80 +8,91 @@ Momentum = a category's share of young-game CCU divided by its share of all CCU.
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Sell / run a shop | 2.42x | low (one game holds 94% of new-game CCU) | 32 | 1,503,874 | 151 | Anime Pixel Legends (1,418,385) |
-| Hit / swing / launch | 1.68x | medium (momentum down 0.72 this week) | 85 | 367,555 | 220 | Hyper Realistic Ragdoll (75,072) |
-| Fight / battle | 1.54x | low (one game holds 81% of new-game CCU) | 138 | 1,742,947 | 833 | Anime Pixel Legends (1,418,385) |
-| Paint / create | 1.36x | medium (momentum down 0.39 this week) | 33 | 98,438 | 134 | [🔨] Block Building Sandbox [PLOTS] (21,094) |
-| Hatch / gacha | 1.57x | low (one game holds 85% of new-game CCU) | 80 | 1,672,157 | 483 | Anime Pixel Legends (1,418,385) |
-| Grow / farm | 1.27x | medium (momentum down 0.34 this week) | 52 | 197,252 | 231 | คนใต้เนทีฟ - Native Southerner (45,152) |
-| Trading | 1.29x | low (one game holds 70% of new-game CCU) | 11 | 64,481 | 77 | คนใต้เนทีฟ - Native Southerner (45,152) |
-| Break / mine / dig | 1.06x | medium (momentum down 0.47 this week) | 50 | 152,464 | 225 | Hyper Realistic Ragdoll (75,072) |
+| Sell / run a shop | 2.57x | low (one game holds 88% of new-game CCU) | 33 | 1,065,135 | 153 | Anime Pixel Legends (936,384) |
+| Hit / swing / launch | 1.97x | medium (momentum down 0.34 this week) | 85 | 510,751 | 222 | Hyper Realistic Ragdoll (111,566) |
+| Paint / create | 1.46x | high (32 new games, spread out) | 32 | 140,744 | 133 | [🔨] Block Building Sandbox [PLOTS] (34,769) |
+| Grow / farm | 1.43x | high (55 new games, spread out) | 55 | 257,333 | 240 | คนใต้เนทีฟ - Native Southerner (44,485) |
+| Party / minigames | 1.11x | high (19 new games, spread out) | 19 | 40,305 | 88 | Skip School! (8,118) |
+| Hatch / gacha | 1.55x | low (one game holds 72% of new-game CCU) | 82 | 1,298,156 | 497 | Anime Pixel Legends (936,384) |
+| Break / mine / dig | 1.29x | medium (momentum down 0.30 this week) | 47 | 225,984 | 223 | Hyper Realistic Ragdoll (111,566) |
+| Escape / run | 1.07x | high (46 new games, spread out) | 46 | 176,091 | 377 | untitled monkey game (44,767) |
+| Fight / battle | 1.34x | low (one game holds 66% of new-game CCU) | 143 | 1,417,106 | 860 | Anime Pixel Legends (936,384) |
+| Trading | 1.23x | low (one game holds 64% of new-game CCU) | 12 | 69,587 | 78 | คนใต้เนทีฟ - Native Southerner (44,485) |
 
 ## Rising themes
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Superheroes / powers | 2.32x | low (one game holds 99% of new-game CCU) | 15 | 1,434,831 | 84 | Anime Pixel Legends (1,418,385) |
-| Space | 1.81x | medium (momentum down 0.32 this week) | 19 | 156,048 | 81 | Throw An Egg Into Space (63,341) |
-| Anime | 2.09x | low (one game holds 97% of new-game CCU) | 31 | 1,468,156 | 182 | Anime Pixel Legends (1,418,385) |
-| Robots / mechs | 1.47x | high (13 new games, spread out) | 13 | 45,581 | 28 | [UPD] Break Apart: Mech Battles (10,902) |
-| Giant / huge | 1.51x | medium (momentum down 0.66 this week) | 42 | 146,134 | 135 | Hyper Realistic Ragdoll (75,072) |
-| Disaster / weather | 1.63x | low (one game holds 66% of new-game CCU; momentum down 0.59 this week) | 20 | 113,125 | 79 | Hyper Realistic Ragdoll (75,072) |
-| Horror | 1.15x | high (47 new games, spread out) | 47 | 127,466 | 291 | Horror Stories [The Hob] (31,174) |
-| Fantasy / medieval | 1.24x | medium (momentum down 0.37 this week) | 19 | 63,391 | 124 | Grow Wings! (29,923) |
-| Ocean / pirates | 1.36x | medium (29 new games, top one 55% of their CCU) | 29 | 82,334 | 114 | คนใต้เนทีฟ - Native Southerner (45,152) |
-| Military / war | 1.13x | medium (momentum down 0.38 this week) | 18 | 73,112 | 135 | Voxel Wars (18,894) |
-| Money / rich | 1.06x | medium (momentum down 0.52 this week) | 85 | 139,061 | 425 | [🎄UPD] Chop a Tree and Grow an Egg (30,290) |
-| Toys / plush | 1.1x | low (only 4 new games; one game holds 72% of new-game CCU) | 4 | 7,430 | 15 | My Gun Store [BETA] (5,355) |
+| Space | 2.18x | high (19 new games, spread out) | 19 | 270,993 | 83 | Road to Area 51 (103,515) |
+| Superheroes / powers | 2.44x | low (one game holds 98% of new-game CCU) | 15 | 956,728 | 84 | Anime Pixel Legends (936,384) |
+| Robots / mechs | 1.71x | high (11 new games, spread out) | 11 | 78,929 | 27 | [UPD] Break Apart: Mech Battles (20,837) |
+| Anime | 2.11x | low (one game holds 92% of new-game CCU) | 35 | 1,016,699 | 191 | Anime Pixel Legends (936,384) |
+| Giant / huge | 1.8x | medium (momentum down 0.42 this week) | 44 | 231,364 | 138 | Hyper Realistic Ragdoll (111,566) |
+| Disaster / weather | 1.83x | low (one game holds 64% of new-game CCU; momentum down 0.36 this week) | 20 | 174,063 | 85 | Hyper Realistic Ragdoll (111,566) |
+| Horror | 1.38x | high (48 new games, spread out) | 48 | 244,607 | 299 | Horror Stories [The Hob] (75,630) |
+| Military / war | 1.35x | high (20 new games, spread out) | 20 | 112,221 | 137 | Voxel Wars (27,922) |
+| Fantasy / medieval | 1.31x | medium (20 new games, top one 47% of their CCU) | 20 | 79,690 | 122 | Grow Wings! (37,302) |
+| Money / rich | 1.27x | high (87 new games, spread out) | 87 | 209,651 | 434 | [🎄UPD] Chop a Tree and Grow an Egg (41,894) |
+| Ocean / pirates | 1.38x | medium (29 new games, top one 46% of their CCU) | 29 | 96,236 | 117 | คนใต้เนทีฟ - Native Southerner (44,485) |
+| Vehicles | 1.11x | high (76 new games, spread out) | 76 | 490,375 | 348 | Hyper Realistic Ragdoll (111,566) |
 
 ## Rising title formulas
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| "___ for ___" (Swing for Eggs) | 1.82x | low (one game holds 93% of new-game CCU; momentum down 0.87 this week) | 7 | 177,235 | 53 | Snipe For Animals (164,502) |
-| "+1 ___" | 1.08x | medium (momentum down 0.36 this week) | 39 | 61,244 | 202 | [W5🌍] +1 Heat a Knife (8,516) |
-| "Be a ___" | 1.11x | low (one game holds 66% of new-game CCU) | 5 | 10,690 | 30 | Be a Sniper! [JAPAN! 👹] (7,043) |
+| "___ for ___" (Swing for Eggs) | 2.13x | low (one game holds 90% of new-game CCU; momentum down 0.52 this week) | 6 | 252,679 | 53 | Snipe For Animals (227,761) |
+| "+1 ___" | 1.2x | high (38 new games, spread out) | 38 | 77,358 | 204 | [W5🌍] +1 Heat a Knife (10,731) |
+| "Be a ___" | 1.21x | low (only 4 new games; one game holds 81% of new-game CCU) | 4 | 20,523 | 31 | Be a Sniper! [JAPAN! 👹] (16,635) |
 
 ## Rising subgenres
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Turn-based RPG | 2.55x | low (one game holds 100% of new-game CCU) | 6 | 1,423,847 | 22 | Anime Pixel Legends (1,418,385) |
-| Physics Sim | 1.76x | medium (momentum down 0.85 this week) | 55 | 209,986 | 114 | Hyper Realistic Ragdoll (75,072) |
-| Sandbox | 1.2x | high (18 new games, spread out) | 18 | 56,021 | 117 | [🔨] Block Building Sandbox [PLOTS] (21,094) |
-| Board & Card Games | 1.15x | low (only 4 new games) | 4 | 14,240 | 21 | RoChess! (7,659) |
-| Childhood Game | 1.07x | medium (5 new games, top one 44% of their CCU) | 5 | 20,822 | 33 | [🎄] Hide & Block⛏️ (9,073) |
-| Story | 1.21x | low (one game holds 78% of new-game CCU; momentum down 0.43 this week) | 18 | 40,014 | 112 | Horror Stories [The Hob] (31,174) |
-| Runner | 1.09x | low (only 4 new games; one game holds 73% of new-game CCU) | 4 | 10,996 | 28 | DONT SPLASH (7,989) |
-| Word | 1.06x | low (only 4 new games) | 4 | 8,230 | 22 | Think Fast! Word Duel (3,775) |
+| Turn-based RPG | 2.82x | low (one game holds 99% of new-game CCU) | 6 | 946,163 | 22 | Anime Pixel Legends (936,384) |
+| Physics Sim | 2.06x | medium (momentum down 0.55 this week) | 55 | 297,575 | 116 | Hyper Realistic Ragdoll (111,566) |
+| Sandbox | 1.42x | high (20 new games, spread out) | 20 | 97,827 | 120 | [🔨] Block Building Sandbox [PLOTS] (34,769) |
+| Board & Card Games | 1.2x | low (only 4 new games) | 4 | 24,220 | 20 | RoChess! (13,154) |
+| Childhood Game | 1.21x | medium (5 new games, top one 48% of their CCU) | 5 | 35,597 | 33 | [🎄] Hide & Block⛏️ (17,118) |
+| Story | 1.45x | low (one game holds 87% of new-game CCU) | 16 | 87,099 | 112 | Horror Stories [The Hob] (75,630) |
+| Open World & Survival RPG | 1.22x | low (only 2 new games; one game holds 82% of new-game CCU) | 2 | 20,764 | 16 | Link Start [RELEASE!] (16,994) |
+| Incremental Simulator | 1.11x | high (139 new games, spread out) | 139 | 369,541 | 699 | Clean a Pool!💦 (26,538) |
+| Tycoon | 1.11x | high (139 new games, spread out) | 139 | 727,491 | 791 | Snipe For Animals (227,761) |
+| Vehicle Sim | 1.1x | medium (momentum down 0.33 this week) | 38 | 154,586 | 217 | Realistic Bike Crashes (28,660) |
+| Runner | 1.12x | low (only 4 new games; one game holds 71% of new-game CCU) | 4 | 15,595 | 27 | DONT SPLASH (11,026) |
+| PvE Shooter | 1.08x | low (one game holds 64% of new-game CCU) | 7 | 25,992 | 57 | Be a Sniper! [JAPAN! 👹] (16,635) |
 
 ## Rising art styles
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Voxel / blocky | 1.78x | high (24 new games, spread out) | 24 | 171,872 | 54 | One Block Horrors But Gun (45,754) |
-| Anime / cel-shaded | 1.67x | low (one game holds 96% of new-game CCU) | 26 | 1,474,752 | 158 | Anime Pixel Legends (1,418,385) |
-| Realistic | 1.27x | high (67 new games, spread out) | 67 | 362,468 | 167 | คนใต้เนทีฟ - Native Southerner (45,152) |
+| Voxel / blocky | 1.99x | high (24 new games, spread out) | 24 | 218,809 | 53 | One Block Horrors But Gun (45,754) |
+| Realistic | 1.43x | high (67 new games, spread out) | 67 | 500,405 | 170 | คนใต้เนทีฟ - Native Southerner (44,485) |
+| Anime / cel-shaded | 1.5x | low (one game holds 90% of new-game CCU) | 28 | 1,034,751 | 163 | Anime Pixel Legends (936,384) |
 
 ## Rising map styles
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Hub + zones / worlds | 1.93x | low (one game holds 75% of new-game CCU) | 161 | 1,899,312 | 958 | Anime Pixel Legends (1,418,385) |
-| Interiors / corridors | 1.28x | high (62 new games, spread out) | 62 | 305,071 | 197 | Horror Stories [The Hob] (31,174) |
+| Hub + zones / worlds | 2.01x | medium (165 new games, top one 58% of their CCU) | 165 | 1,619,933 | 979 | Anime Pixel Legends (936,384) |
+| Interiors / corridors | 1.21x | high (61 new games, spread out) | 61 | 503,729 | 198 | Horror Stories [The Hob] (75,630) |
+| Linear course / stages | 1.09x | high (91 new games, spread out) | 91 | 403,020 | 942 | Road to Area 51 (103,515) |
 
 ## Untapped combinations (rising mechanic x strong theme, no tracked game)
 
 | Mechanic | Theme | Score |
 |---|---|---|
-| Sell / run a shop | Space | 5.61 |
-| Trading | Superheroes / powers | 4.66 |
-| Sell / run a shop | Disaster / weather | 4.25 |
-| Sell / run a shop | Military / war | 3.82 |
-| Trading | Giant / huge | 2.75 |
-| Hatch / gacha | Robots / mechs | 2.72 |
-| Paint / create | Robots / mechs | 2.71 |
-| Grow / farm | Disaster / weather | 2.56 |
-| Trading | Robots / mechs | 2.23 |
-| Trading | Military / war | 2.04 |
-| Grow / farm | Toys / plush | 1.52 |
+| Sell / run a shop | Space | 7.95 |
+| Sell / run a shop | Disaster / weather | 5.1 |
+| Sell / run a shop | Military / war | 5.01 |
+| Trading | Superheroes / powers | 4.63 |
+| Paint / create | Robots / mechs | 3.62 |
+| Grow / farm | Disaster / weather | 3.55 |
+| Trading | Giant / huge | 3.08 |
+| Hatch / gacha | Robots / mechs | 3.07 |
+| Party / minigames | Disaster / weather | 2.75 |
+| Escape / run | Military / war | 2.61 |
+| Trading | Robots / mechs | 2.44 |
+| Party / minigames | Ocean / pirates | 2.4 |
+| Trading | Military / war | 2.4 |
+| Grow / farm | Toys / plush | 1.88 |
+| Party / minigames | Toys / plush | 1.46 |
