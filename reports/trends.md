@@ -69,18 +69,19 @@ Momentum = a category's share of young-game CCU divided by its share of all CCU.
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
 | Voxel / blocky | 2.23x | high (23 new games, spread out) | 23 | 214,977 | 54 | One Block Horrors But Gun (45,754) |
-| Realistic | 1.57x | high (67 new games, spread out) | 67 | 518,162 | 173 | คนใต้เนทีฟ - Native Southerner (65,867) |
-| Dark / gritty | 1.06x | high (22 new games, spread out) | 22 | 327,155 | 79 | Road to Area 51 (107,997) |
-| Anime / cel-shaded | 1.21x | low (one game holds 84% of new-game CCU) | 26 | 543,694 | 165 | Anime Pixel Legends (457,237) |
+| Realistic | 1.53x | high (66 new games, spread out) | 66 | 488,431 | 172 | คนใต้เนทีฟ - Native Southerner (65,867) |
+| Dark / gritty | 1.11x | high (21 new games, spread out) | 21 | 219,158 | 78 | Horror Stories [The Hob] (58,486) |
+| Bright simulator | 1.1x | high (83 new games, spread out) | 83 | 860,339 | 257 | Snipe For Animals (226,940) |
 | Low poly | 1.07x | low (one game holds 71% of new-game CCU) | 5 | 29,236 | 17 | Cross Country 🚗 [Road Trip] (20,843) |
+| Anime / cel-shaded | 1.17x | low (one game holds 84% of new-game CCU) | 26 | 543,694 | 166 | Anime Pixel Legends (457,237) |
 
 ## Rising map styles
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Hub + zones / worlds | 2.02x | high (169 new games, spread out) | 169 | 1,110,114 | 1005 | Anime Pixel Legends (457,237) |
-| Interiors / corridors | 1.45x | high (59 new games, spread out) | 59 | 453,100 | 203 | Horror Stories [The Hob] (58,486) |
-| Linear course / stages | 1.23x | high (92 new games, spread out) | 92 | 398,194 | 975 | Road to Area 51 (107,997) |
+| Hub + zones / worlds | 2.05x | high (169 new games, spread out) | 169 | 1,110,114 | 1005 | Anime Pixel Legends (457,237) |
+| Interiors / corridors | 1.36x | high (59 new games, spread out) | 59 | 453,100 | 205 | Horror Stories [The Hob] (58,486) |
+| Linear course / stages | 1.24x | high (92 new games, spread out) | 92 | 398,194 | 974 | Road to Area 51 (107,997) |
 
 ## Untapped combinations (rising mechanic x strong theme, no tracked game)
 
