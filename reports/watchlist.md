@@ -1,91 +1,120 @@
-# Watchlist — 2026-12-11
+# Watchlist — 2026-12-12
 
-Data: 28 day(s) of rollups · 5949 games tracked · CCU floor 50
+Data: 28 day(s) of rollups · 6159 games tracked · CCU floor 50
 
 ## Deep-dive queue (record 3 minutes of each)
 
 | Game | Avg CCU 7d | Growth 7d | Age (days) | Niches | Flags |
 |---|---|---|---|---|---|
-| [Anime Pixel Legends](https://www.roblox.com/games/127888232241302) | 487,862 | – | 36 | anime_fighting, pet_collecting | young_breakout |
-| [Throw An Egg Into Space](https://www.roblox.com/games/128516664027669) | 60,321 | +102% | 31 | pet_collecting | young_breakout |
-| [Ragdoll Soccer](https://www.roblox.com/games/106931373443671) | 34,020 | – | 59 | sports | young_breakout |
-| [Road to Area 51](https://www.roblox.com/games/115862955981341) | 33,546 | – | 26 | – | young_breakout |
-| [คนใต้เนทีฟ - Native Southerner ](https://www.roblox.com/games/129481103505596) | 29,772 | +79% | 33 | – | young_breakout |
-| [[UPD] Build an AI](https://www.roblox.com/games/125668991074299) | 22,494 | – | 27 | – | young_breakout |
-| [[🎄UPD] Chop a Tree and Grow an Egg](https://www.roblox.com/games/86473586185495) | 19,827 | – | 37 | pet_collecting | young_breakout |
-| [Realistic Bike Crashes](https://www.roblox.com/games/86643068378208) | 16,913 | – | 17 | – | young_breakout |
-| [Block PVP](https://www.roblox.com/games/104293512812895) | 13,010 | -6% | 25 | – | coverage_spike |
-| [Ragdoll MMA Club 🥊](https://www.roblox.com/games/130651619661025) | 11,991 | – | 23 | – | young_breakout |
+| [Anime Pixel Legends](https://www.roblox.com/games/127888232241302) | 599,965 | +3855% | 37 | anime_fighting, pet_collecting | young_breakout |
+| [Hyper Realistic Ragdoll](https://www.roblox.com/games/101277003916102) | 101,749 | +1% | 44 | – | young_breakout |
+| [Throw An Egg Into Space](https://www.roblox.com/games/128516664027669) | 64,784 | +97% | 32 | pet_collecting | young_breakout |
+| [Road to Area 51](https://www.roblox.com/games/115862955981341) | 49,012 | – | 27 | – | young_breakout |
+| [Ragdoll Soccer](https://www.roblox.com/games/106931373443671) | 35,907 | – | 60 | sports | young_breakout |
+| [Realistic Ragdoll Traps](https://www.roblox.com/games/91173480534811) | 29,961 | – | 30 | – | coverage_spike |
+| [[UPD] Build an AI](https://www.roblox.com/games/125668991074299) | 28,661 | – | 28 | – | young_breakout |
+| [[🎄UPD] Chop a Tree and Grow an Egg](https://www.roblox.com/games/86473586185495) | 25,490 | – | 38 | pet_collecting | young_breakout |
+| [Realistic Bike Crashes](https://www.roblox.com/games/86643068378208) | 19,555 | – | 18 | – | young_breakout |
+| [Survive the Liminal Train](https://www.roblox.com/games/111362636621019) | 17,520 | – | 24 | survival | young_breakout |
 
 ## Young breakouts
 
 | Game | Avg CCU 7d | Growth 7d | Age (days) | Niches | Flags |
 |---|---|---|---|---|---|
-| [Anime Pixel Legends](https://www.roblox.com/games/127888232241302) | 487,862 | – | 36 | anime_fighting, pet_collecting | young_breakout |
-| [Throw An Egg Into Space](https://www.roblox.com/games/128516664027669) | 60,321 | +102% | 31 | pet_collecting | young_breakout |
-| [Ragdoll Soccer](https://www.roblox.com/games/106931373443671) | 34,020 | – | 59 | sports | young_breakout |
-| [Road to Area 51](https://www.roblox.com/games/115862955981341) | 33,546 | – | 26 | – | young_breakout |
-| [คนใต้เนทีฟ - Native Southerner ](https://www.roblox.com/games/129481103505596) | 29,772 | +79% | 33 | – | young_breakout |
-| [[UPD] Build an AI](https://www.roblox.com/games/125668991074299) | 22,494 | – | 27 | – | young_breakout |
-| [[🎄UPD] Chop a Tree and Grow an Egg](https://www.roblox.com/games/86473586185495) | 19,827 | – | 37 | pet_collecting | young_breakout |
-| [Realistic Bike Crashes](https://www.roblox.com/games/86643068378208) | 16,913 | – | 17 | – | young_breakout |
-| [Ragdoll MMA Club 🥊](https://www.roblox.com/games/130651619661025) | 11,991 | – | 23 | – | young_breakout |
-| [TROLL Hug Glass Bridge](https://www.roblox.com/games/121972252276523) | 9,040 | – | 25 | – | young_breakout |
-| [Cross Country 🚗 [Road Trip]](https://www.roblox.com/games/89144409092527) | 8,554 | – | 21 | – | young_breakout |
-| [Be a Sniper! [JAPAN! 👹]](https://www.roblox.com/games/110352796298780) | 8,479 | – | 26 | shooter | young_breakout |
-| [[UPD 2 🔵] Plant grass on Mars](https://www.roblox.com/games/112715416137665) | 7,612 | – | 23 | – | young_breakout |
-| [(Isle 3!) CUPHEAD Fight!](https://www.roblox.com/games/89975768879199) | 6,537 | +55% | 43 | – | young_breakout |
-| [Burn Every Pixel 🔥](https://www.roblox.com/games/80334177393114) | 6,298 | – | 26 | – | young_breakout |
-| [DONT SLIP](https://www.roblox.com/games/128907779901494) | 6,002 | – | 27 | – | young_breakout |
-| [[⚔️BACK] Unstable SMP FFA](https://www.roblox.com/games/127400920673809) | 5,740 | – | 22 | simulator | young_breakout |
-| [Fist Fight Arena](https://www.roblox.com/games/84192882401159) | 5,348 | +177% | 58 | – | young_breakout |
-| [Fishing Universe 🎣](https://www.roblox.com/games/104499608142331) | 3,610 | +558% | 22 | fishing | young_breakout |
-| [[DAY 11 🎁] Simple Drift](https://www.roblox.com/games/72708474319092) | 3,411 | +56% | 55 | racing_driving | young_breakout |
-| [🏆[LEGACY] Street to Pro: Soccer Career](https://www.roblox.com/games/90860273650968) | 3,337 | – | 32 | sports | young_breakout |
-| [[⚔️] Roll Knights to Fight](https://www.roblox.com/games/73334228007177) | 2,699 | – | 39 | rng | young_breakout |
-| [Think Fast! Word Duel](https://www.roblox.com/games/73228667647696) | 2,600 | – | 18 | – | young_breakout |
-| [[🎄XMAS] Vex's Difficulty Chart Obby](https://www.roblox.com/games/83071937793922) | 2,103 | – | 58 | obby | young_breakout |
-| [Chess Battle](https://www.roblox.com/games/99228700827400) | 1,826 | +80% | 32 | – | young_breakout |
-| [Ragdoll Buddy](https://www.roblox.com/games/130640947085812) | 1,603 | – | 26 | – | young_breakout |
-| [POLICE JR'S PRISON ESCAPE! (OBBY)](https://www.roblox.com/games/104877914515438) | 1,560 | – | 35 | escape, obby | young_breakout |
-| [Ragdoll Samurai](https://www.roblox.com/games/104428502615407) | 1,403 | – | 28 | – | young_breakout |
-| [One Piece Arena](https://www.roblox.com/games/83809164067819) | 1,201 | – | 29 | anime_fighting | young_breakout |
-| [RoSiege [BETA]](https://www.roblox.com/games/125149437999491) | 843 | – | 34 | – | young_breakout |
-| [Steal a cat](https://www.roblox.com/games/121782545452463) | 773 | +40% | 60 | steal_a | young_breakout |
-| [[❄️UPD] +1 Power Level Per Click](https://www.roblox.com/games/136342115096372) | 669 | +9% | 54 | pet_collecting | young_breakout |
-| [[💥] ILLEGAL DRIVING](https://www.roblox.com/games/129197253354167) | 607 | – | 51 | – | young_breakout |
-| [+1 Shinobi Anime Evolution](https://www.roblox.com/games/134631886793649) | 572 | – | 47 | anime_fighting | young_breakout |
-| [POGO OVER TSUNAMI🌊](https://www.roblox.com/games/83515745155759) | 529 | – | 37 | disaster, pet_collecting | young_breakout |
-| [🌸Survive Anime Girls in Area 51](https://www.roblox.com/games/133495899988416) | 520 | – | 26 | anime_fighting, survival | young_breakout |
-| [ Jump To Steal Baddies!](https://www.roblox.com/games/121362092826008) | 501 | – | 56 | – | young_breakout |
-| [Falcon Pass, Roleplay](https://www.roblox.com/games/73344150084970) | 500 | – | 37 | roleplay_city | young_breakout |
-| [[UPDATE 2] Makeup Duels ❄️](https://www.roblox.com/games/119404814950514) | 458 | – | 23 | pet_collecting | young_breakout |
-| [[BACK] Divine Battlegrounds](https://www.roblox.com/games/107046723893988) | 435 | +77% | 51 | anime_fighting | young_breakout |
-| [[💥] Realistic Ragdoll Game](https://www.roblox.com/games/103373287444476) | 406 | – | 39 | – | young_breakout |
-| [[💥POWERS] +1 Speed Superhero Keyboard Escape](https://www.roblox.com/games/80246869049047) | 299 | – | 58 | escape | young_breakout |
-| [End your school day](https://www.roblox.com/games/132535551602123) | 172 | – | 49 | – | young_breakout |
-| [🛍️ Avatar Haven](https://www.roblox.com/games/74254807962761) | 83 | – | 30 | – | young_breakout |
-| [Lucky Blocks World](https://www.roblox.com/games/78923911339336) | 70 | – | 20 | lucky_block | young_breakout |
+| [Anime Pixel Legends](https://www.roblox.com/games/127888232241302) | 599,965 | +3855% | 37 | anime_fighting, pet_collecting | young_breakout |
+| [Hyper Realistic Ragdoll](https://www.roblox.com/games/101277003916102) | 101,749 | +1% | 44 | – | young_breakout |
+| [Throw An Egg Into Space](https://www.roblox.com/games/128516664027669) | 64,784 | +97% | 32 | pet_collecting | young_breakout |
+| [Road to Area 51](https://www.roblox.com/games/115862955981341) | 49,012 | – | 27 | – | young_breakout |
+| [Ragdoll Soccer](https://www.roblox.com/games/106931373443671) | 35,907 | – | 60 | sports | young_breakout |
+| [[UPD] Build an AI](https://www.roblox.com/games/125668991074299) | 28,661 | – | 28 | – | young_breakout |
+| [[🎄UPD] Chop a Tree and Grow an Egg](https://www.roblox.com/games/86473586185495) | 25,490 | – | 38 | pet_collecting | young_breakout |
+| [Realistic Bike Crashes](https://www.roblox.com/games/86643068378208) | 19,555 | – | 18 | – | young_breakout |
+| [Survive the Liminal Train](https://www.roblox.com/games/111362636621019) | 17,520 | – | 24 | survival | young_breakout |
+| [Ragdoll MMA Club 🥊](https://www.roblox.com/games/130651619661025) | 12,417 | – | 24 | – | young_breakout |
+| [Be a Sniper! [JAPAN! 👹]](https://www.roblox.com/games/110352796298780) | 10,596 | – | 27 | shooter | young_breakout |
+| [Cross Country 🚗 [Road Trip]](https://www.roblox.com/games/89144409092527) | 10,308 | – | 22 | – | young_breakout |
+| [TROLL Hug Glass Bridge](https://www.roblox.com/games/121972252276523) | 10,082 | – | 26 | – | young_breakout |
+| [[UPDATE 😈] running monkeys](https://www.roblox.com/games/126402251376886) | 9,453 | – | 17 | incremental | young_breakout |
+| [[UPD 2 🔵] Plant grass on Mars](https://www.roblox.com/games/112715416137665) | 8,407 | – | 24 | – | young_breakout |
+| [DONT SLIP](https://www.roblox.com/games/128907779901494) | 8,401 | – | 28 | – | young_breakout |
+| [Burn Every Pixel 🔥](https://www.roblox.com/games/80334177393114) | 8,382 | – | 27 | – | young_breakout |
+| [[🔱TITANS] Cast For Sea Monsters!](https://www.roblox.com/games/92217196997060) | 7,640 | – | 43 | pet_collecting | young_breakout |
+| [(Isle 3!) CUPHEAD Fight!](https://www.roblox.com/games/89975768879199) | 6,436 | +50% | 44 | – | young_breakout |
+| [[⚔️BACK] Unstable SMP FFA](https://www.roblox.com/games/127400920673809) | 6,304 | – | 23 | simulator | young_breakout |
+| [Fist Fight Arena](https://www.roblox.com/games/84192882401159) | 6,090 | +159% | 59 | – | young_breakout |
+| [+1 Stand Evolution](https://www.roblox.com/games/85462550428477) | 5,201 | – | 21 | – | young_breakout |
+| [[⚔️] LifeSteal PVP!](https://www.roblox.com/games/71223500468569) | 5,030 | – | 16 | – | young_breakout |
+| [Fishing Universe 🎣](https://www.roblox.com/games/104499608142331) | 4,282 | +518% | 23 | fishing | young_breakout |
+| [[UPD] Dig the Desert!](https://www.roblox.com/games/97355502968762) | 3,989 | – | 25 | – | young_breakout |
+| [[DAY 12 🎁] Simple Drift](https://www.roblox.com/games/72708474319092) | 3,986 | +79% | 56 | racing_driving | young_breakout |
+| [Think Fast! Word Duel](https://www.roblox.com/games/73228667647696) | 3,761 | – | 19 | – | young_breakout |
+| [[UPD3🪐] Unlock Container For Cars](https://www.roblox.com/games/95371419505041) | 3,596 | – | 26 | – | young_breakout |
+| [On Christmas Night [HORROR]](https://www.roblox.com/games/96036504306763) | 3,517 | – | 35 | horror, survival | young_breakout |
+| [🏆[LEGACY] Street to Pro: Soccer Career](https://www.roblox.com/games/90860273650968) | 3,488 | – | 33 | sports | young_breakout |
+| [One Block Horrors But Gun](https://www.roblox.com/games/100292535792154) | 3,311 | – | 8 | shooter | young_breakout |
+| [[⛳] Golf For Animals](https://www.roblox.com/games/83797409483112) | 3,106 | – | 42 | sports | young_breakout |
+| [[⚔️] Roll Knights to Fight](https://www.roblox.com/games/73334228007177) | 3,088 | – | 40 | rng | young_breakout |
+| [ 💧Pour a Perfect Glass ](https://www.roblox.com/games/140125813642517) | 2,996 | – | 26 | – | young_breakout |
+| [[🎄] Battle With Ideas](https://www.roblox.com/games/90504535298738) | 2,511 | – | 34 | – | young_breakout |
+| [✨ Byteonix Avatar Editor](https://www.roblox.com/games/80837916134789) | 2,497 | +86% | 42 | – | young_breakout |
+| [[❄️] Roll a Username](https://www.roblox.com/games/92988546226876) | 2,458 | – | 25 | rng | young_breakout |
+| [Chess Battle](https://www.roblox.com/games/99228700827400) | 2,162 | +91% | 33 | – | young_breakout |
+| [[🎄XMAS] Vex's Difficulty Chart Obby](https://www.roblox.com/games/83071937793922) | 2,125 | – | 59 | obby | young_breakout |
+| [+1 Stickman Evolution](https://www.roblox.com/games/74839641911648) | 2,074 | – | 49 | pet_collecting | young_breakout |
+| [[UPD 3]Voxel Magic Battles](https://www.roblox.com/games/126782143050830) | 1,881 | – | 46 | racing_driving | young_breakout |
+| [Ragdoll Buddy](https://www.roblox.com/games/130640947085812) | 1,694 | – | 27 | – | young_breakout |
+| [POLICE JR'S PRISON ESCAPE! (OBBY)](https://www.roblox.com/games/104877914515438) | 1,683 | – | 36 | escape, obby | young_breakout |
+| [[STORY MODE] Pixel Blue Lock](https://www.roblox.com/games/99094629015575) | 1,655 | +6% | 55 | story | young_breakout |
+| [[PVP + UPDATES!] Pixel Shinobi](https://www.roblox.com/games/71447550116982) | 1,597 | – | 56 | story | young_breakout |
+| [Ragdoll Samurai](https://www.roblox.com/games/104428502615407) | 1,530 | – | 29 | – | young_breakout |
+| [[❄️] Jazz Band Simulator](https://www.roblox.com/games/115705328300641) | 1,397 | – | 14 | simulator | young_breakout |
+| [One Piece Arena](https://www.roblox.com/games/83809164067819) | 1,359 | – | 30 | anime_fighting | young_breakout |
+| [RoSiege [BETA]](https://www.roblox.com/games/125149437999491) | 1,219 | – | 35 | – | young_breakout |
+| [[🌍WORLDS!] Pimple Pop Clinic 💥🏥](https://www.roblox.com/games/72905171016695) | 1,050 | +16% | 47 | – | young_breakout |
+| [[UPD] POGO OVER TSUNAMI🌊](https://www.roblox.com/games/83515745155759) | 970 | – | 38 | disaster, pet_collecting | young_breakout |
+| [[🗡️MAJOR UPD] Dead West 1912](https://www.roblox.com/games/128412808773439) | 863 | – | 19 | – | young_breakout |
+| [[SONO] TELEKINETIC (BETA)](https://www.roblox.com/games/114482537587440) | 707 | – | 26 | – | young_breakout |
+| [[❄️W7] +1 Power Level Per Click](https://www.roblox.com/games/136342115096372) | 696 | +10% | 55 | pet_collecting | young_breakout |
+| [[💥] ILLEGAL DRIVING](https://www.roblox.com/games/129197253354167) | 643 | – | 52 | – | young_breakout |
+| [+1 Tesla Roadster Escape](https://www.roblox.com/games/78036821451183) | 599 | – | 53 | escape | young_breakout |
+| [Plane Duels](https://www.roblox.com/games/118507297587949) | 546 | – | 39 | – | young_breakout |
+| [Sharks in the Pool](https://www.roblox.com/games/83481528264453) | 539 | – | 45 | – | young_breakout |
+| [Smash Ball [NEW]](https://www.roblox.com/games/112185780914927) | 523 | +30% | 59 | – | young_breakout |
+| [[BACK] Divine Battlegrounds](https://www.roblox.com/games/107046723893988) | 521 | +98% | 52 | anime_fighting | young_breakout |
+| [Falcon Pass, Roleplay](https://www.roblox.com/games/73344150084970) | 519 | – | 38 | roleplay_city | young_breakout |
+| [ Jump To Steal Baddies!](https://www.roblox.com/games/121362092826008) | 497 | – | 57 | – | young_breakout |
+| [[UPDATE 2] Makeup Duels ❄️](https://www.roblox.com/games/119404814950514) | 432 | – | 24 | pet_collecting | young_breakout |
+| [[💥] Realistic Ragdoll Game](https://www.roblox.com/games/103373287444476) | 421 | – | 40 | – | young_breakout |
+| [Tsunami Playground](https://www.roblox.com/games/128640286311823) | 282 | +117% | 22 | disaster | young_breakout |
+| [[💰WORKS] Simply DONATIONS](https://www.roblox.com/games/114013848468241) | 245 | – | 31 | – | young_breakout |
+| [Spin & Solve Gameshow [Wheel Of Fortune]](https://www.roblox.com/games/90220172144320) | 220 | – | 28 | – | young_breakout |
+| [Lucky block world](https://www.roblox.com/games/134503290438039) | 169 | +28% | 35 | lucky_block | young_breakout |
+| [[Duels] PORTALS](https://www.roblox.com/games/75959630651788) | 137 | +5% | 57 | – | young_breakout |
+| [[ ❆ ] Thai Brain Battle](https://www.roblox.com/games/87105322727096) | 121 | +13% | 35 | – | young_breakout |
+| [Lucky Blocks World](https://www.roblox.com/games/78923911339336) | 86 | – | 21 | lucky_block | young_breakout |
 
 ## Rising niches
 
 | Niche | Games | Total avg CCU | Growth | Platform | Top game share |
 |---|---|---|---|---|---|
-| pet_collecting | 457 | 2,460,543 | +62% | +11% | 29% |
-| anime_fighting | 323 | 838,179 | +92% | +11% | 41% |
-| shooter | 221 | 566,351 | +14% | +11% | 25% |
-| simulator | 332 | 549,631 | +34% | +11% | 28% |
-| horror | 297 | 305,472 | +60% | +11% | 21% |
-| tower_defense | 103 | 244,438 | +26% | +11% | 40% |
-| fishing | 63 | 218,807 | +16% | +11% | 41% |
-| rng | 201 | 184,394 | +34% | +11% | 29% |
-| gardening_farming | 109 | 142,377 | +17% | +11% | 17% |
+| pet_collecting | 464 | 2,514,205 | +62% | +12% | 28% |
+| anime_fighting | 329 | 891,514 | +104% | +12% | 43% |
+| shooter | 226 | 602,267 | +15% | +12% | 24% |
+| simulator | 334 | 541,428 | +30% | +12% | 28% |
+| rng | 206 | 344,252 | +66% | +12% | 43% |
+| horror | 301 | 332,948 | +48% | +12% | 21% |
+| tower_defense | 106 | 244,151 | +23% | +12% | 38% |
+| fishing | 64 | 227,163 | +19% | +12% | 44% |
+| gardening_farming | 111 | 140,500 | +13% | +12% | 20% |
 
 ## Coverage spikes
 
 | Game | Avg CCU 7d | Growth 7d | Age (days) | Niches | Flags |
 |---|---|---|---|---|---|
-| [Block PVP](https://www.roblox.com/games/104293512812895) | 13,010 | -6% | 25 | – | coverage_spike |
+| [Realistic Ragdoll Traps](https://www.roblox.com/games/91173480534811) | 29,961 | – | 30 | – | coverage_spike |
+| [Block PVP](https://www.roblox.com/games/104293512812895) | 13,213 | -5% | 26 | – | coverage_spike |
+| [Shadow Legends [Beta]](https://www.roblox.com/games/129347988554907) | 8,935 | – | 56 | incremental | coverage_spike |
+| [Make Cards! [Set 2]](https://www.roblox.com/games/117149220371069) | 6,550 | -14% | 44 | – | coverage_spike |
 
 ## Added by hand
 
@@ -95,68 +124,68 @@ None yet.
 
 | Game | Avg CCU 7d | Growth 7d | Age (days) | Niches | Flags |
 |---|---|---|---|---|---|
-| [[UPDATE 1] Eternal ](https://www.roblox.com/games/16948929364) | 198 | +14035% | 985 | – |  |
-| [Anime Reborn [🔥RELEASE]](https://www.roblox.com/games/17046374415) | 8,888 | +3365% | 978 | anime_fighting |  |
-| [[GIANT UPD🔥] Westville Florida](https://www.roblox.com/games/139658812744090) | 188 | +2793% | 169 | – |  |
-| [Ride And Tame Pets](https://www.roblox.com/games/126975163516539) | 264 | +2590% | 76 | pet_collecting |  |
-| [[🧊⏳] Universal Tower Defense Z](https://www.roblox.com/games/133410800847665) | 1,182 | +2572% | 616 | tower_defense |  |
-| [Con’s Offroad Simulator [EARLY ACCESS]](https://www.roblox.com/games/78552849473967) | 858 | +2334% | 61 | simulator |  |
-| [[Nightmare] Critical Tower Defense](https://www.roblox.com/games/5543622168) | 1,006 | +1040% | 2312 | tower_defense |  |
-| [Draw Me! 🎨](https://www.roblox.com/games/80898524797320) | 29,594 | +907% | 589 | – |  |
-| [[CAKERTHON] game with evil](https://www.roblox.com/games/82682887450460) | 522 | +903% | 437 | – |  |
-| [911 Dispatch](https://www.roblox.com/games/139792610299212) | 62 | +770% | 66 | – |  |
-| [Speed Draw!](https://www.roblox.com/games/7074772062) | 12,662 | +592% | 1980 | – |  |
-| [[Game Awards] The Block](https://www.roblox.com/games/95047916580305) | 777 | +565% | 500 | – |  |
-| [RIOTFALL [FPS]](https://www.roblox.com/games/7796842481) | 214 | +559% | 1877 | shooter |  |
-| [Fishing Universe 🎣](https://www.roblox.com/games/104499608142331) | 3,610 | +558% | 22 | fishing | young_breakout |
-| [Link Start [RELEASE!]](https://www.roblox.com/games/126607615038559) | 4,737 | +551% | 47 | – |  |
+| [Anime Reborn [🔥RELEASE]](https://www.roblox.com/games/17046374415) | 10,118 | +4071% | 979 | anime_fighting |  |
+| [Anime Pixel Legends](https://www.roblox.com/games/127888232241302) | 599,965 | +3855% | 37 | anime_fighting, pet_collecting | young_breakout |
+| [[🧊⏳] Universal Tower Defense Z](https://www.roblox.com/games/133410800847665) | 1,873 | +3787% | 617 | tower_defense |  |
+| [Ride And Tame Pets](https://www.roblox.com/games/126975163516539) | 325 | +2532% | 77 | pet_collecting |  |
+| [Con’s Offroad Simulator [EARLY ACCESS]](https://www.roblox.com/games/78552849473967) | 1,560 | +2334% | 62 | simulator |  |
+| [【UPD】+1 Speed Skibidi Escape](https://www.roblox.com/games/104500139253018) | 341 | +1473% | 304 | brainrot, escape, obby |  |
+| [[🎄] The Veil](https://www.roblox.com/games/125503525638054) | 62 | +1003% | 538 | – |  |
+| [[GIANT UPD🔥] Westville Florida](https://www.roblox.com/games/139658812744090) | 278 | +817% | 170 | – |  |
+| [Speed Draw!](https://www.roblox.com/games/7074772062) | 14,842 | +748% | 1981 | – |  |
+| [[Storm] Critical Tower Defense](https://www.roblox.com/games/5543622168) | 1,171 | +651% | 2313 | tower_defense |  |
+| [[❄️] US Open Tennis: Champions of the Court](https://www.roblox.com/games/14298053780) | 138 | +645% | 1227 | – |  |
+| [RIOTFALL [FPS]](https://www.roblox.com/games/7796842481) | 218 | +633% | 1878 | shooter |  |
+| [[🎄Christmas part 3+ 4X Event] Trollge Conventions](https://www.roblox.com/games/18237304664) | 199 | +572% | 898 | – |  |
+| [[Bleach + Ricardo + 🎃] Sakura Stand](https://www.roblox.com/games/8534845015) | 1,488 | +560% | 1793 | – |  |
+| [Fishing Universe 🎣](https://www.roblox.com/games/104499608142331) | 4,282 | +518% | 23 | fishing | young_breakout |
 
 ## Biggest games (avg CCU, 7 days)
 
 | Game | Avg CCU 7d | Growth 7d | Age (days) | Niches | Flags |
 |---|---|---|---|---|---|
-| [[DAY 11 🎁] Adopt Me!](https://www.roblox.com/games/920587237) | 732,545 | +34% | 3437 | pet_collecting |  |
-| [Steal An Egg](https://www.roblox.com/games/107778070777162) | 680,084 | -10% | 139 | pet_collecting |  |
-| [Anime Pixel Legends](https://www.roblox.com/games/127888232241302) | 487,862 | – | 36 | anime_fighting, pet_collecting | young_breakout |
-| [Brookhaven 🏡RP](https://www.roblox.com/games/4924922222) | 377,992 | +12% | 2425 | roleplay_city |  |
-| [Blox Fruits](https://www.roblox.com/games/2753915549) | 373,333 | +17% | 2886 | – |  |
-| [🎁 [FREE GIFT] Pet Simulator 99! 🎉](https://www.roblox.com/games/8737899170) | 180,478 | +49% | 1770 | pet_collecting, simulator |  |
-| [Snipe For Animals](https://www.roblox.com/games/134649509355224) | 180,235 | +161% | 27 | – |  |
-| [99 Nights in the Forest 🔦](https://www.roblox.com/games/79546208627805) | 169,484 | -11% | 647 | survival |  |
-| [Murder Mystery 2](https://www.roblox.com/games/142823291) | 152,361 | +18% | 4710 | – |  |
-| [[🎄] RIVALS](https://www.roblox.com/games/17625359962) | 134,765 | -8% | 929 | shooter |  |
-| [Fisch ❄️ [NORTHSTAR CRASH]](https://www.roblox.com/games/16732694052) | 104,381 | +38% | 1003 | fishing |  |
-| [Hyper Realistic Ragdoll](https://www.roblox.com/games/101277003916102) | 99,903 | -5% | 43 | – |  |
-| [Jujutsu Shenanigans](https://www.roblox.com/games/9391468976) | 96,953 | +10% | 1699 | – |  |
-| [[☀️UPD 11.5🌙] Anime Crusaders X](https://www.roblox.com/games/107573139811370) | 81,516 | -29% | 583 | anime_fighting, tower_defense |  |
-| [[☁️UPD] Fish It! 🐟](https://www.roblox.com/games/121864768012064) | 79,682 | +6% | 781 | fishing |  |
+| [[DAY 12 🎁] Adopt Me!](https://www.roblox.com/games/920587237) | 668,387 | +9% | 3438 | pet_collecting |  |
+| [Steal An Egg](https://www.roblox.com/games/107778070777162) | 665,487 | -11% | 140 | pet_collecting |  |
+| [Anime Pixel Legends](https://www.roblox.com/games/127888232241302) | 599,965 | +3855% | 37 | anime_fighting, pet_collecting | young_breakout |
+| [Brookhaven 🏡RP](https://www.roblox.com/games/4924922222) | 391,265 | +16% | 2426 | roleplay_city |  |
+| [Blox Fruits](https://www.roblox.com/games/2753915549) | 368,605 | +9% | 2887 | – |  |
+| [99 Nights in the Forest 🔦](https://www.roblox.com/games/79546208627805) | 251,356 | +37% | 648 | survival |  |
+| [Snipe For Animals](https://www.roblox.com/games/134649509355224) | 188,712 | +104% | 28 | – |  |
+| [🎄 [RNG] Pet Simulator 99! 🎲](https://www.roblox.com/games/8737899170) | 169,955 | +32% | 1771 | pet_collecting, rng, simulator |  |
+| [Murder Mystery 2](https://www.roblox.com/games/142823291) | 158,111 | +22% | 4711 | – |  |
+| [[🎄] RIVALS](https://www.roblox.com/games/17625359962) | 146,662 | +3% | 930 | shooter |  |
+| [Fisch🎄[FISCHMAS]](https://www.roblox.com/games/16732694052) | 107,429 | +18% | 1004 | fishing |  |
+| [Hyper Realistic Ragdoll](https://www.roblox.com/games/101277003916102) | 101,749 | +1% | 44 | – | young_breakout |
+| [Jujutsu Shenanigans](https://www.roblox.com/games/9391468976) | 99,283 | +11% | 1700 | – |  |
+| [🎁 Dandy's World [Christmas]](https://www.roblox.com/games/16116270224) | 98,053 | +34% | 1051 | – |  |
+| [[🎄UPD] Fish It! 🐟](https://www.roblox.com/games/121864768012064) | 82,118 | +8% | 782 | fishing |  |
 
 ## All niches
 
 | Niche | Games | Total avg CCU | Growth | Top-3 share |
 |---|---|---|---|---|
-| pet_collecting | 457 | 2,460,543 | +62% | 69% |
-| anime_fighting | 323 | 838,179 | +92% | 61% |
-| roleplay_city | 358 | 741,657 | -3% | 56% |
-| survival | 416 | 692,814 | -0% | 38% |
-| shooter | 221 | 566,351 | +14% | 41% |
-| simulator | 332 | 549,631 | +34% | 43% |
-| sports | 152 | 309,254 | -8% | 36% |
-| horror | 297 | 305,472 | +60% | 44% |
-| escape | 373 | 260,730 | -7% | 37% |
-| obby | 448 | 248,441 | +8% | 17% |
-| tower_defense | 103 | 244,438 | +26% | 71% |
-| fishing | 63 | 218,807 | +16% | 82% |
-| rng | 201 | 184,394 | +34% | 38% |
-| racing_driving | 169 | 152,424 | -2% | 28% |
-| brainrot | 262 | 146,089 | +29% | 63% |
-| steal_a | 119 | 145,520 | +14% | 60% |
-| tycoon | 274 | 143,461 | +10% | 14% |
-| gardening_farming | 109 | 142,377 | +17% | 46% |
-| incremental | 112 | 139,503 | -4% | 42% |
-| dress_up | 109 | 127,810 | -2% | 58% |
-| story | 132 | 115,821 | -1% | 41% |
-| disaster | 85 | 58,663 | +2% | 49% |
-| lucky_block | 83 | 45,816 | -13% | 46% |
-| hangout | 32 | 25,002 | -1% | 71% |
+| pet_collecting | 464 | 2,514,205 | +62% | 69% |
+| anime_fighting | 329 | 891,514 | +104% | 61% |
+| roleplay_city | 358 | 749,677 | -2% | 57% |
+| survival | 420 | 736,736 | +4% | 41% |
+| shooter | 226 | 602,267 | +15% | 40% |
+| simulator | 334 | 541,428 | +30% | 44% |
+| rng | 206 | 344,252 | +66% | 62% |
+| horror | 301 | 332,948 | +48% | 44% |
+| sports | 152 | 322,402 | -4% | 36% |
+| escape | 378 | 278,128 | +3% | 35% |
+| obby | 450 | 249,097 | +7% | 17% |
+| tower_defense | 106 | 244,151 | +23% | 71% |
+| fishing | 64 | 227,163 | +19% | 84% |
+| racing_driving | 171 | 156,397 | -5% | 29% |
+| tycoon | 275 | 144,179 | +11% | 14% |
+| gardening_farming | 111 | 140,500 | +13% | 46% |
+| incremental | 115 | 139,742 | -3% | 40% |
+| brainrot | 263 | 136,885 | +13% | 61% |
+| steal_a | 119 | 134,692 | +0% | 57% |
+| dress_up | 110 | 133,132 | +1% | 58% |
+| story | 134 | 119,373 | +4% | 43% |
+| disaster | 86 | 60,405 | +9% | 50% |
+| lucky_block | 83 | 43,786 | -14% | 46% |
+| hangout | 32 | 24,902 | -1% | 71% |
 

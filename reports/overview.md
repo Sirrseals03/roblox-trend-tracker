@@ -1,94 +1,94 @@
-# Market overview — through 2026-12-11
+# Market overview — through 2026-12-12
 
 ## Last 7 days
 
-7 days of data · whole market (same games) -2% · 7,842,063,941 visits · 6 new games launched, holding 0.1% of CCU
+7 days of data · whole market (same games) +7% · 8,079,500,524 visits · 8 new games launched, holding 0.1% of CCU
 
 ### Genres (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Roleplay & Avatar Sim | +19% | | Puzzle | -13% |
-| Adventure | +15% | | Entertainment | -12% |
-| RPG | +6% | | Simulation | -9% |
-| Party & Casual | +4% | | Survival | -9% |
-| Sports & Racing | +2% | | Obby & Platformer | -8% |
-| Shopping | +0% | | Strategy | -7% |
+| RPG | +98% | | Puzzle | -8% |
+| Adventure | +19% | | Simulation | -6% |
+| Roleplay & Avatar Sim | +13% | | Strategy | -3% |
+| Sports & Racing | +11% | | Obby & Platformer | -2% |
+| Party & Casual | +10% | | Entertainment | -2% |
+|  |  | | Social | -1% |
 
 ### Mechanics (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Raise / pet care | +42% | | Hit / swing / launch | -22% |
-| Trading | +17% | | Collect / index | -20% |
-| Fishing | +12% | | Break / mine / dig | -18% |
-| Paint / create | +10% | | Sell / run a shop | -16% |
-| Party / minigames | +0% | | Forge / craft | -14% |
-|  |  | | +1 stat per action | -13% |
+| Sell / run a shop | +218% | | Hit / swing / launch | -16% |
+| Fight / battle | +34% | | Forge / craft | -16% |
+| Hatch / gacha | +29% | | Break / mine / dig | -14% |
+| Trading | +23% | | Steal / raid | -9% |
+| Paint / create | +22% | | +1 stat per action | -8% |
+| Raise / pet care | +20% | | Tower defense | -7% |
 
 ### Themes (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Space | +24% | | Money / rich | -26% |
-| Seasonal / holiday | +23% | | Ancient / pyramids | -25% |
-| Fashion / beauty | +9% | | Toys / plush | -22% |
-| Animals | +9% | | Disaster / weather | -22% |
-| Sports | +6% | | Stones / rocks / ores | -20% |
-| School | +6% | | Giant / huge | -18% |
+| Superheroes / powers | +206% | | Money / rich | -19% |
+| Anime | +106% | | Ancient / pyramids | -17% |
+| Jungle / nature | +31% | | Stones / rocks / ores | -17% |
+| Space | +24% | | Disaster / weather | -14% |
+| Fashion / beauty | +16% | | Giant / huge | -14% |
+| Fantasy / medieval | +15% | | Prison / police | -11% |
 
 ### New games gaining the most (30 days old or less)
 
-- Snipe For Animals: 66,614 → 179,485 CCU
-- Road to Area 51: 0 → 32,271 CCU
-- [UPD] Build an AI: 0 → 21,965 CCU
-- 🌳 Build Outdoor Houses!: 0 → 19,719 CCU
-- Realistic Bike Crashes: 0 → 16,300 CCU
-- Ragdoll MMA Club 🥊: 0 → 11,948 CCU
+- Snipe For Animals: 94,110 → 189,374 CCU
+- Road to Area 51: 0 → 50,313 CCU
+- [UPD] Build an AI: 0 → 29,160 CCU
+- Realistic Bike Crashes: 0 → 19,381 CCU
+- Horror One Block [GUNS]: 0 → 12,594 CCU
+- Survive the Liminal Train: 0 → 11,661 CCU
 
 ## Last 30 days
 
-30 days of data · whole market (same games) -10% · 31,308,475,039 visits · 141 new games launched, holding 6.9% of CCU
+30 days of data · whole market (same games) -8% · 32,250,448,103 visits · 163 new games launched, holding 6.9% of CCU
 
 ### Genres (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Roleplay & Avatar Sim | +49% | | Simulation | -25% |
-| Social | +8% | | Sports & Racing | -21% |
-| RPG | -0% | | Obby & Platformer | -19% |
-| Shopping | -1% | | Puzzle | -18% |
-| Entertainment | -2% | | Survival | -18% |
-| Party & Casual | -4% | | Adventure | -17% |
+| Roleplay & Avatar Sim | +43% | | Simulation | -25% |
+| Strategy | +14% | | Puzzle | -21% |
+| Social | +5% | | Obby & Platformer | -19% |
+| Entertainment | +2% | | Adventure | -16% |
+| Shopping | +1% | | Sports & Racing | -15% |
+| Party & Casual | +1% | | Action | -12% |
 
 ### Mechanics (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Raise / pet care | +194% | | +1 stat per action | -55% |
-| Fishing | +13% | | Hit / swing / launch | -46% |
-| Tower defense | +8% | | Sell / run a shop | -39% |
-| Fight / battle | -5% | | Quiz / guess | -35% |
-| Trading | -7% | | Escape / run | -30% |
-| Cook / serve | -7% | | Collect / index | -30% |
+| Raise / pet care | +166% | | +1 stat per action | -54% |
+| Tower defense | +39% | | Hit / swing / launch | -47% |
+| Fishing | +18% | | Sell / run a shop | -34% |
+| RNG roll | +5% | | Quiz / guess | -32% |
+| Shooter | +0% | | Tycoon / base building | -30% |
+| Fight / battle | -2% | | Escape / run | -28% |
 
 ### Themes (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Seasonal / holiday | +84% | | Toys / plush | -69% |
-| Animals | +23% | | Space | -48% |
-| Brainrot | +13% | | Ocean / pirates | -41% |
-| Memes / noob | +6% | | Robots / mechs | -39% |
-| Ancient / pyramids | +4% | | Money / rich | -39% |
-| School | +4% | | Stones / rocks / ores | -38% |
+| Seasonal / holiday | +61% | | Space | -43% |
+| Jungle / nature | +43% | | Toys / plush | -38% |
+| Superheroes / powers | +22% | | Stones / rocks / ores | -38% |
+| Brainrot | +20% | | Money / rich | -38% |
+| Animals | +14% | | Robots / mechs | -36% |
+| Memes / noob | +9% | | Dinosaurs | -33% |
 
 ### New games gaining the most (30 days old or less)
 
-- Snipe For Animals: 0 → 179,485 CCU
-- untitled monkey game: 0 → 38,930 CCU
-- Road to Area 51: 0 → 32,271 CCU
-- Steal with Spider Arms🕷️: 0 → 31,759 CCU
-- [🌎] Crash Engine: 0 → 26,671 CCU
-- [UPD] Build an AI: 0 → 21,965 CCU
+- Snipe For Animals: 0 → 189,374 CCU
+- Road to Area 51: 0 → 50,313 CCU
+- [ASYLUM] untitled monkey game: 0 → 39,025 CCU
+- [UPD] Build an AI: 0 → 29,160 CCU
+- Steal with Spider Arms🕷️: 0 → 26,673 CCU
+- [🌎] Crash Engine: 0 → 24,168 CCU
 
