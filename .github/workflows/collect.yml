@@ -1,7 +1,6 @@
 name: collect
 
-# Runs in GitHub's cloud every hour, so data keeps flowing with your PC off.
-# Each run commits new data to this repo. Missed days are caught up on the next run.
+# Full scans twice hourly. Pulse checks actual half-hour coverage.
 on:
   schedule:
     - cron: "17,47 * * * *"   # twice an hour: GitHub often skips scheduled slots, and the tracker handles any cadence
@@ -15,17 +14,18 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: collect
-  cancel-in-progress: false
-
 jobs:
   collect:
+    if: github.ref == 'refs/heads/main'
+    concurrency:
+      group: collect
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 1
 
       - uses: actions/setup-python@v5
@@ -53,7 +53,7 @@ jobs:
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3 4 5; do
-            if out=$( { git pull --rebase --autostash -X theirs && git push; } 2>&1 ); then exit 0; fi  # -X theirs: on a clash in a regenerated file, keep this run's version
+            if out=$( { git pull --rebase --autostash origin main && git push origin HEAD:main; } 2>&1 ); then exit 0; fi
             echo "$out"
             git rebase --abort 2>/dev/null || true
             sleep $((i * 5))
@@ -67,7 +67,10 @@ jobs:
   # and data collection is unaffected.
   dashboard:
     needs: collect
-    if: always()
+    if: always() && github.ref == 'refs/heads/main'
+    concurrency:
+      group: tracker-pages
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
