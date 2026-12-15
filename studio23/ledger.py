@@ -21,7 +21,13 @@ def append(root,event):
 def issue(root,uid,model,horizon,probability,bounds,factors,coverage):
     import uuid
     now=datetime.now(timezone.utc)
-    if not coverage.get('ready') or coverage['days'][-1]['day']!=str(now.date()):
+    from studio23.observations import MIN_SLOTS
+    days=coverage.get('days', [])
+    if (not coverage.get('ready') or len(days)!=DAYS+1
+            or days[-1]['day']!=str(now.date())
+            or any(row['day']!=str(now.date()-timedelta(days=DAYS-i))
+                   or not MIN_SLOTS<=row.get('slots',0)<=48
+                   for i,row in enumerate(days[:-1]))):
         raise ValueError('Coverage gate closed or stale')
     if not str(uid).isdigit() or not model or horizon not in HORIZONS or not 0<=probability<=1:
         raise ValueError('Invalid prediction')
