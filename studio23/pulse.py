@@ -76,14 +76,14 @@ def run():
     day=str(now.date())
     today=coverage(day)
     cfg=st.settings()
-    http=Http(cfg['user_agent'],max(.5,cfg['request_interval_sec']),500,deadline_sec=420)
+    http=Http(cfg['user_agent'],max(1.0,cfg['request_interval_sec']),500,deadline_sec=720)
     try:
         result=sample(now,ids,today,lambda keys:roblox.game_details(http,keys))
         if result!='already covered':
             st.log_run('pulse',True,today[st.iso(now)],http.count,result)
         print(result)
     except Exception as exc:
-        st.log_run('pulse',False,0,http.count,type(exc).__name__)
+        st.log_run('pulse',False,0,http.count,str(exc) if isinstance(exc,ValueError) and str(exc).startswith('Partial response') else type(exc).__name__)
         raise
     finally:
         dates={day:today}
