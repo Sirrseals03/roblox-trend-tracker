@@ -5,7 +5,7 @@
 ```mermaid
 flowchart TD
  A[Full collector] --> C[Daily snapshot CSV]
- B[Backup schedule or manual dispatch] --> D{Half hour covered?}
+ B[GitHub schedule, clock or manual check] --> D{Half hour covered?}
  D -->|No| E[Query active game details]
  E -->|At least 90 percent returned| C
  D -->|Yes| F[Coverage audit]
@@ -20,8 +20,18 @@ A slot starts at minute 00 or 30 UTC. Only one poll per slot counts for coverage
 
 A game meets the studio target at 200 or more average CCU each day for seven consecutive days. Supply seven ordered calendar days to pulse.success, with missing dates represented by None. Days with fewer than 40 distinct samples are unknown. This release trains no models.
 
-Use the Pulse workflow on main for a manual check or an authenticated external dispatch. The two GitHub schedules share infrastructure and the collect concurrency group. Neither guarantees punctual execution. Compare the report timestamp with UTC to detect a stopped schedule. Review failed runs and partial response counts before retrying. A skipped slot cannot be recreated later.
+## GitHub Actions schedule
 
-Manual dispatch also builds a downloadable DuckDB and Parquet snapshot of raw readings and daily rollups. The daily_ccu view exposes numeric measures. CSV remains authoritative for the live dashboards. Compare the manifest before switching readers. Export failure does not undo saved observations.
+Full collection stays at :17 and :47 UTC. Pulse stays at :27 and :57. Both writers read the latest main branch under the same lock. Pages publishes separately so a deployment cannot block sampling.
 
-Run python -m unittest studio23.test_pulse from the repository root.
+Scheduled Pulse runs also request one clock job at a time. Each clock uses one hosted runner for up to four hours and requests up to eight checks at :07 and :37 using the temporary GitHub Actions token. It retries a failed dispatch twice. A check only samples an uncovered half-hour and cannot start another clock. A queued clock can take over after the current one ends. GitHub can replace older pending jobs, delay starts or miss schedules entirely. Check the timestamp and missing slots in the health report. Past gaps cannot be reconstructed.
+
+On main, select **Actions → Pulse → Run workflow** and choose a mode.
+
+- **clock** checks now and requests a four-hour clock. Check the separate Pulse runs for actual observations. A running clock alone does not prove coverage.
+- **tick** checks the current half-hour once.
+- **archive** checks now and exports the DuckDB and Parquet history. CSV remains authoritative for the dashboards. Export failure does not undo observations.
+
+To pause the fallback, disable Pulse and cancel any running or queued clocks. The full collector operates independently.
+
+Run `python -m unittest studio23.test_pulse studio23.test_ledger` from the repository root.
