@@ -50,6 +50,12 @@ def build(root,out,export=False):
     db.close()
     if export:parquet(path)
     html=(BASE/'dashboard.in').read_text(encoding='utf8').replace('__DATA__',json.dumps(data).replace('<',r'\u003c'))
+    from patterns import render
+    from tracker2 import IDEAS as prototypes
+    panel=render(games,confirmed,prototypes)
+    html=html.replace('Tracker 2.3','Tracker 2.4').replace('TRACKER <span>2.3','TRACKER <span>2.4')
+    html=html.replace('</nav>','<button>Mechanic trends</button></nav>',1)
+    html=html.replace('<footer id="foot">',panel+'<footer id="foot">',1)
     tmp=out/'pending.html'
     tmp.write_text(html,encoding='utf8')
     tmp.replace(out/'Tracker2.html')
