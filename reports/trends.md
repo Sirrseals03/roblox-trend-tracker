@@ -64,17 +64,17 @@ Momentum = a category's share of young-game CCU divided by its share of all CCU.
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Voxel / blocky | 1.76x | high (22 new games, spread out) | 22 | 133,995 | 55 | [🔨] Block Building Sandbox [PLOTS] (24,794) |
+| Voxel / blocky | 1.78x | high (22 new games, spread out) | 22 | 134,963 | 54 | [🔨] Block Building Sandbox [PLOTS] (24,794) |
 | Anime / cel-shaded | 1.62x | low (one game holds 94% of new-game CCU) | 25 | 1,041,914 | 168 | Anime Pixel Legends (981,709) |
-| Realistic | 1.18x | high (63 new games, spread out) | 63 | 356,633 | 177 | Build an AI (40,457) |
+| Realistic | 1.18x | high (63 new games, spread out) | 63 | 357,146 | 178 | Build an AI (40,457) |
 | Low poly | 1.23x | low (one game holds 69% of new-game CCU) | 5 | 26,582 | 16 | Cross Country 🚗 [Road Trip] (18,421) |
 
 ## Rising map styles
 
 | | Momentum | Confidence | Young games | Young CCU | All games | Biggest young game |
 |---|---|---|---|---|---|---|
-| Hub + zones / worlds | 2.11x | low (one game holds 63% of new-game CCU) | 171 | 1,548,991 | 1017 | Anime Pixel Legends (981,709) |
-| Interiors / corridors | 1.3x | high (62 new games, spread out) | 62 | 395,851 | 211 | Horror Stories [The Hob] (51,958) |
+| Hub + zones / worlds | 2.12x | low (one game holds 64% of new-game CCU) | 170 | 1,543,294 | 1015 | Anime Pixel Legends (981,709) |
+| Interiors / corridors | 1.28x | high (61 new games, spread out) | 61 | 390,075 | 211 | Horror Stories [The Hob] (51,958) |
 
 ## Untapped combinations (rising mechanic x strong theme, no tracked game)
 

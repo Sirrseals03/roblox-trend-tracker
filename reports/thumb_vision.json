@@ -1200,148 +1200,170 @@
       ]
     },
     "mechanic:trade": {
-      "art_style": "Stylized/simulator bright cartoon (about 8/12), a few realistic.",
+      "art_style": "Mixed: bright stylized cartoon renders are the most common (about 6 of 12), with some anime and darker neon art",
       "avoid": [
-        "Placeholder hourglass icons",
-        "Dark tavern-style art with no subject"
+        "Covering the icon with a countdown for long",
+        "Showing trade menus"
       ],
-      "date": "2026-12-14",
-      "direction": "Icon: one rare glowing item with sparkles on bright colour. Thumbnail: a poor-to-rich split with the traded item in the middle and an arrow.",
+      "date": "2026-12-16",
+      "direction": "The icon should show one rare, glowing collectible filling the frame on a simple saturated background. The thumbnail should show a player reacting to that item with a 2-3 word callout.",
       "do": [
-        "Show a rare glowing item centre stage",
-        "Use a NOOB -> PRO or RAGS -> RICHES arrow",
-        "Bright saturated backdrop"
+        "Put the rarest collectible large in the centre",
+        "Add a rarity label or glow so it reads as valuable",
+        "Use a saturated, simple background",
+        "Keep text to a logo or 2-3 words"
       ],
       "icon_patterns": [
         {
-          "count": "6/12",
-          "pattern": "Single item/creature or avatar close-up"
+          "count": "8/12",
+          "pattern": "One single item or character fills the frame"
         },
-        {
-          "count": "6/12",
-          "pattern": "Bright saturated colours"
-        },
-        {
-          "count": "2/12",
-          "pattern": "Placeholder hourglass NOW icon"
-        }
-      ],
-      "members_hash": "6c9be2a250",
-      "newcomer_shift": "NEW games push case-opening and rags-to-riches transformation framing.",
-      "source": "vision",
-      "summary": "Trading games use bright avatars and collectible items with rags-to-riches or noob-to-pro framing; several use plain NOW hourglass placeholders.",
-      "text_usage": "Short transformation phrases and titles in big outlined text.",
-      "thumbnail_patterns": [
         {
           "count": "3/12",
-          "pattern": "Before/after or NOOB -> PRO / RAGS -> RICHES"
+          "pattern": "Winter or Christmas dressing"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Update countdown hourglass covering the icon"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Title or short label on the icon"
+        }
+      ],
+      "members_hash": "0aed5519ae",
+      "newcomer_shift": "Three of the four NEW games currently hide their icon behind an update countdown, while most leaders show the item cleanly.",
+      "source": "vision",
+      "summary": "Trading games sell the collectible itself: one shiny item, character or name close up, with trading rarely shown.",
+      "text_usage": "Game logo or a 2-3 word callout such as GROW & SELL, Place Santa! or a rarity label; no trade wording on most images.",
+      "thumbnail_patterns": [
+        {
+          "count": "8/12",
+          "pattern": "Hero item or character shown large and close"
         },
         {
           "count": "5/12",
-          "pattern": "Big outlined title text"
+          "pattern": "Glow, sparkles or light beams around the item"
         },
         {
           "count": "3/12",
-          "pattern": "Item showcase with glow"
+          "pattern": "Winter or Christmas scene"
+        },
+        {
+          "count": "8/12",
+          "pattern": "Short bold text or logo"
         }
       ]
     },
     "mechanic:tycoon_build": {
-      "art_style": "Mixed: stylized cartoon and realistic interiors about evenly; voxel builds in two.",
+      "art_style": "Bright stylized 3D cartoon renders dominate (about 8 of 12); a few lean realistic (AI rig, war, cars)",
       "avoid": [
-        "Empty plots",
-        "Over-cluttered UI"
+        "Dark or cluttered interiors",
+        "Menus or UI as the main image"
       ],
-      "date": "2026-12-06",
-      "direction": "Icon: a glowing finished shop or base with the owner in front. Thumbnail: a BEFORE/AFTER split from a dirt plot to a lit-up business.",
+      "date": "2026-12-16",
+      "direction": "The icon should show a Roblox character placing a piece on one recognisable build in bright daylight with no text. The thumbnail should show the finished build at full size, or a tiny start on the left and the huge version on the right with one arrow.",
       "do": [
-        "Show the finished build at its most impressive",
-        "Use warm interior light or bright sky",
-        "Try a BEFORE/AFTER split",
-        "Put an owner character proud next to the build"
-      ],
-      "icon_patterns": [
-        {
-          "count": "6/12",
-          "pattern": "Building or vehicle as the hero subject"
-        },
-        {
-          "count": "6/12",
-          "pattern": "Bright sky/green or water background"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Logo or banner text on icon"
-        }
-      ],
-      "members_hash": "42f03a1a0f",
-      "newcomer_shift": "NEW games focus on a single trade (barber, sushi, AI rig, river hunting) with an expressive face or a detailed workstation.",
-      "source": "vision",
-      "summary": "Tycoon/build games sell the finished build: cozy interiors, glossy houses and before/after transformations.",
-      "text_usage": "Logos and occasional BEFORE/AFTER labels.",
-      "thumbnail_patterns": [
-        {
-          "count": "6/12",
-          "pattern": "Finished, detailed build shown large"
-        },
-        {
-          "count": "1/12",
-          "pattern": "Before/after split"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Warm interior lighting"
-        }
-      ]
-    },
-    "theme:anime": {
-      "art_style": "Anime cel-shaded illustration (about 9/12), heavy glow VFX.",
-      "avoid": [
-        "Desaturated or blurry backgrounds"
-      ],
-      "date": "2026-12-12",
-      "direction": "Icon: diagonal split of a scared noob and the awakened anime form with a +1 badge. Thumbnail: neon-lit transformation with a rarity number.",
-      "do": [
-        "Use a cel-shaded character with glowing eyes",
-        "Add neon VFX and speed lines",
-        "Show a noob-to-powerful transformation with an arrow",
-        "Include a short logo or +1 badge"
+        "Show one clear build with a character working on it",
+        "Use bright daylight with blue sky, water or grass",
+        "Keep the icon free of text",
+        "Use the thumbnail to show a small start next to a huge finished build"
       ],
       "icon_patterns": [
         {
           "count": "9/12",
-          "pattern": "Cel-shaded anime character close-up with intense eyes"
+          "pattern": "A Roblox-style character or mascot is the main subject or is visibly at work"
         },
         {
           "count": "6/12",
-          "pattern": "Logo/title text on the icon"
+          "pattern": "The built object itself (house, PC rig, raft, weapon ball) is shown"
         },
         {
-          "count": "4/12",
-          "pattern": "Diagonal split or two-character composition"
+          "count": "9/12",
+          "pattern": "No text at all on the icon"
         },
         {
-          "count": "4/12",
-          "pattern": "+1 or update badges"
+          "count": "7/12",
+          "pattern": "Bright blue sky, water or green grass background"
         }
       ],
-      "members_hash": "0d962fb565",
-      "newcomer_shift": "NEW games add +1 evolution framing: a scared noob avatar next to a powerful anime form.",
+      "members_hash": "0cf4c0e82e",
+      "newcomer_shift": "Two of the four NEW games use a noob-to-pro split thumbnail, and two NEW icons put a title word on the art, which most leaders skip.",
       "source": "vision",
-      "summary": "Anime leaders use intense cel-shaded character close-ups with diagonal splits, neon VFX and big logo text.",
-      "text_usage": "Big stylized logo on icons; thumbnails use hooks like AWAKEN YOUR POWER, rarity odds, +1.",
+      "summary": "Building games show the thing being built or the character making it in a clean, bright scene, usually with little or no text.",
+      "text_usage": "Most icons carry no text; when used it is a short title in bold outlined letters. Two thumbnails use NOOB and PRO or LV 99 labels.",
       "thumbnail_patterns": [
         {
-          "count": "8/12",
-          "pattern": "Neon purple/red/blue VFX and speed lines"
+          "count": "6/12",
+          "pattern": "The finished or half-finished build fills the scene"
+        },
+        {
+          "count": "7/12",
+          "pattern": "Roblox avatar placed beside the build or product for scale"
         },
         {
           "count": "2/12",
-          "pattern": "Odds or rarity numbers (1 in 998B, 0.00001%)"
+          "pattern": "Noob vs pro / level 99 split with an arrow"
+        },
+        {
+          "count": "8/12",
+          "pattern": "Bright daylight outdoor scene"
+        }
+      ]
+    },
+    "theme:anime": {
+      "art_style": "Anime illustration is dominant (about 8 of 12), two of them in pixel-art form",
+      "avoid": [
+        "Using recognisable characters from real series",
+        "Blurred logo-only thumbnails"
+      ],
+      "date": "2026-12-16",
+      "direction": "The icon should show one original anime-style fighter close up with a blue or purple aura. The thumbnail should split the frame between a weak and an awakened version, or show a first-person hand choosing a glowing card.",
+      "do": [
+        "Use one original character with a strong glow",
+        "Pick a two-colour clash such as red against blue",
+        "Show the action (pick, pull, hit) if the game is casual",
+        "Keep any logo short and at the bottom"
+      ],
+      "icon_patterns": [
+        {
+          "count": "8/12",
+          "pattern": "Anime-style character as the subject"
+        },
+        {
+          "count": "7/12",
+          "pattern": "Stylized game logo along the bottom"
+        },
+        {
+          "count": "8/12",
+          "pattern": "Blue or purple glow and energy effects"
         },
         {
           "count": "3/12",
-          "pattern": "Avatar-to-anime transformation arrows"
+          "pattern": "Update badge or huge odds number at the top"
+        }
+      ],
+      "members_hash": "c87c087e14",
+      "newcomer_shift": "NEW games mostly drop the logo from the icon (0 of 4 have one) and use Roblox-style renders, pixel ragdolls or first-person hands instead of illustrated heroes.",
+      "source": "vision",
+      "summary": "Anime games lead with dramatic character close-ups, glowing effects and a stylized logo; newer ones try simpler ideas.",
+      "text_usage": "Heavy: logos on most icons, plus odds such as 1 in 998,837,182 and update badges.",
+      "thumbnail_patterns": [
+        {
+          "count": "3/11",
+          "pattern": "Split screen of two characters or before/after"
+        },
+        {
+          "count": "7/11",
+          "pattern": "Energy, fire or lightning effects"
+        },
+        {
+          "count": "7/11",
+          "pattern": "Game logo or large title text"
+        },
+        {
+          "count": "3/11",
+          "pattern": "First-person hands doing the action"
         }
       ]
     },
@@ -1393,232 +1415,282 @@
       ]
     },
     "theme:giant": {
-      "art_style": "Glossy stylized/simulator renders (about 9/12).",
+      "art_style": "Bright stylized 3D cartoon renders dominate (about 8 of 12)",
       "avoid": [
-        "Multiple competing subjects"
+        "Raw gameplay screenshots with HUD",
+        "Dark scenes that hide the scale"
       ],
-      "date": "2026-12-12",
-      "direction": "Icon: the giant creature looming over a small avatar with a ??? silhouette. Thumbnail: the full-size reveal with a big value number.",
+      "date": "2026-12-16",
+      "direction": "The icon should show one small player and one enormous thing filling most of the frame on a bright sky. The thumbnail should catch the moment of contact, with water, sand or rubble flying and no text.",
       "do": [
-        "Show a tiny avatar next to a giant subject",
-        "Use bright blue water/sky",
-        "Add one value number or ??? silhouette",
-        "Keep composition simple and centered"
+        "Put a small player next to one huge thing",
+        "Use bright sky or water behind it",
+        "Add splash or debris to show weight",
+        "Leave text off"
       ],
       "icon_patterns": [
         {
-          "count": "7/12",
-          "pattern": "One oversized subject filling the frame"
-        },
-        {
-          "count": "7/12",
-          "pattern": "Bright blue sky/water backgrounds"
-        },
-        {
-          "count": "2/12",
-          "pattern": "Question marks or hidden silhouette"
+          "count": "5/12",
+          "pattern": "Huge creature, fish or object dominating the frame"
         },
         {
           "count": "3/12",
-          "pattern": "Big logo text (WATER SIM, UPDATE)"
+          "pattern": "Grey or white ragdoll body close up"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Bright blue sky or water background"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Countdown or OUT NOW style label"
         }
       ],
-      "members_hash": "e87cc8ae4b",
-      "newcomer_shift": "NEW games use plain white ragdoll avatars with laser eyes or holiday props and minimal text.",
+      "members_hash": "a99409a361",
+      "newcomer_shift": "NEW games keep the same bright look and focus on one action with a tool or power: digging a skull, reeling a fish, firing eye beams.",
       "source": "vision",
-      "summary": "Giant/huge games show oversized subjects (sea monsters, giant avatars, crashing planes) in bright glossy renders with question marks or money numbers.",
-      "text_usage": "Light: logo or a single value number.",
+      "summary": "Giant games sell size and impact: a small player against something huge, usually in bright daylight.",
+      "text_usage": "Very little: a logo or a status label on the icon, and one value tag ($850T/S) on a thumbnail.",
       "thumbnail_patterns": [
         {
-          "count": "5/12",
-          "pattern": "Scale contrast: tiny avatar vs giant creature/object"
+          "count": "4/11",
+          "pattern": "Small player facing a much larger thing"
         },
         {
-          "count": "3/12",
-          "pattern": "Money or value numbers ($850T/s, +1)"
+          "count": "6/11",
+          "pattern": "Destruction, splash or debris"
+        },
+        {
+          "count": "7/11",
+          "pattern": "Bright daylight scene"
+        },
+        {
+          "count": "9/11",
+          "pattern": "No text on the thumbnail"
         }
       ]
     },
     "theme:horror": {
-      "art_style": "Split between dark gritty horror (about 5/12) and bright stylized cartoon with a scary monster (about 6/12).",
+      "art_style": "Dark gritty art leads (about 6 of 12); bright stylized cartoon horror covers about 5",
       "avoid": [
-        "Pitch-black images where nothing reads at icon size"
+        "Hiding the monster so the icon reads as plain black",
+        "Copying known monsters or mascots"
       ],
-      "date": "2026-12-12",
-      "direction": "Icon: wide-eyed monster close-up leaning in on a terrified avatar. Thumbnail: the monster towering over a group, bright setting for contrast, with a two-word warning.",
+      "date": "2026-12-16",
+      "direction": "The icon should show one original monster staring straight out with large pale eyes. The thumbnail should show it leaning into a doorway toward a small player; go dark for a scary game, bright and silly for a casual one.",
       "do": [
-        "Make the monster face big and staring at the viewer",
-        "Put a panicked avatar in the same frame",
-        "Try bright snowy colours with a creepy monster for contrast",
-        "Use one short creepy phrase"
+        "Centre one original monster with clear eyes",
+        "Make it reach toward the viewer",
+        "Use a dark doorway or corridor for pure horror, or bright sky for casual horror",
+        "Limit text to 2-3 words"
       ],
       "icon_patterns": [
         {
-          "count": "7/12",
-          "pattern": "Creepy face/creature close-up with wide eyes"
+          "count": "10/12",
+          "pattern": "One monster as the main subject"
         },
         {
-          "count": "5/12",
-          "pattern": "Dark low-key lighting"
+          "count": "10/12",
+          "pattern": "Staring eyes or open mouth aimed at the viewer or player"
+        },
+        {
+          "count": "7/12",
+          "pattern": "Dark or black background"
         },
         {
           "count": "4/12",
-          "pattern": "Panicked Roblox avatar beside the monster"
+          "pattern": "Title text at the bottom"
         }
       ],
-      "members_hash": "bf5ca162e8",
-      "newcomer_shift": "NEW games put the monster in bright daylight/snow with Santa hats and comedic panic.",
+      "members_hash": "4faa3fb750",
+      "newcomer_shift": "Three of the four NEW games use bright blue skies and cartoon monsters being fed, fished or shot, instead of darkness.",
       "source": "vision",
-      "summary": "Horror leaders show one creepy face or creature close-up, but NEW entries mix horror monsters into bright snowy or blue-sky cartoon scenes.",
-      "text_usage": "Short serif or handwritten creepy phrases; many have none.",
+      "summary": "Horror games put one staring monster face at the centre; dark found-footage art leads, while NEW games go bright and cartoonish.",
+      "text_usage": "Short and plain: the game name, LET ME IN, DON'T SLIP. Most images work without text.",
       "thumbnail_patterns": [
         {
-          "count": "5/12",
-          "pattern": "Monster towering over scared avatars"
+          "count": "8/11",
+          "pattern": "Monster reaching for or looming over the viewer or a small player"
         },
         {
-          "count": "3/12",
-          "pattern": "Short creepy text (LET ME IN, DON'T SLIP)"
+          "count": "4/11",
+          "pattern": "Indoor corridor, office or doorway"
+        },
+        {
+          "count": "4/11",
+          "pattern": "Short white or red text"
+        },
+        {
+          "count": "4/11",
+          "pattern": "Roblox avatar shown for scale"
         }
       ]
     },
     "theme:robots": {
-      "art_style": "Mixed: realistic mech renders for battle games, flat graphic icons for board games.",
+      "art_style": "Mixed: stylized 3D renders are most common (about 7 of 12), with flat graphic chess art in 3",
       "avoid": [
-        "Small mechs lost in a busy scene"
+        "Distant gameplay shots with many small units",
+        "Dark scenes where the robot is hard to read"
       ],
-      "date": "2026-12-12",
-      "direction": "Icon: chunky mech with the pilot avatar visible in the cockpit and an explosion behind. Thumbnail: blueprint-to-finished mech side by side with a short headline.",
+      "date": "2026-12-16",
+      "direction": "The icon should show two chunky robots in opposing colours mid-hit with sparks. The thumbnail should pull back to show the ring and a small player controlling one of them, with a 2-3 word line.",
       "do": [
-        "Show the mech large with sparks or missiles",
-        "Use a blueprint overlay to sell building",
-        "Add a short action headline",
-        "Use orange/blue contrast"
+        "Show two robots at the moment of impact",
+        "Use opposing colours for the two machines",
+        "Add sparks and one visible broken part",
+        "Put a small player next to them for scale"
       ],
       "icon_patterns": [
         {
-          "count": "4/12",
-          "pattern": "Big mech or robot render with sparks/explosions"
+          "count": "5/12",
+          "pattern": "Two opponents or a threat facing the viewer"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Chess piece on a flat board"
         },
         {
           "count": "5/12",
-          "pattern": "Flat minimal single-object icon on a solid colour (chess piece, hourglass)"
+          "pattern": "Red, orange or yellow machine or creature against a cooler background"
         },
         {
           "count": "3/12",
-          "pattern": "Warm orange/red explosive backgrounds"
+          "pattern": "Title text on the icon"
         }
       ],
-      "members_hash": "0b629ca134",
-      "newcomer_shift": "NEW games use blueprint/builder framing and cartoon two-player reactions.",
+      "members_hash": "be88262da9",
+      "newcomer_shift": "NEW games add stronger story cues: boxing ring, cute versus scared faces, first-person fists, and a key-prompt label on the thumbnail.",
       "source": "vision",
-      "summary": "Robot/mech games split between detailed mech renders and very simple flat icons (chess pieces), with NEW games favouring bold builder or comic scenes.",
-      "text_usage": "Headline text on about half (BREAK APART, BUILD A MECH!, PLAY CHESS ONLINE).",
+      "summary": "This tag mixes real mech games with chess and others; the true robot games show two machines clashing with sparks.",
+      "text_usage": "Short bold lines such as FIGHT THE CHAMP! and action prompts such as SWEEP and PUNCH; icons stay mostly textless.",
       "thumbnail_patterns": [
         {
-          "count": "3/12",
-          "pattern": "Mech in action, mid-battle with debris"
+          "count": "4/12",
+          "pattern": "Machines or monsters in a fight"
         },
         {
-          "count": "4/12",
-          "pattern": "Clean UI or blueprint screenshots with headline text"
+          "count": "3/12",
+          "pattern": "Chess board or piece"
+        },
+        {
+          "count": "9/12",
+          "pattern": "Bold text or a prompt label"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Sparks, beams or impact flash"
         }
       ]
     },
     "theme:space": {
-      "art_style": "Bright stylized/simulator renders with neon cosmic glow (about 8/12).",
+      "art_style": "Bright stylized 3D cartoon leads (about 6 of 12), with pixel art and 2D ragdoll looks in about 3",
       "avoid": [
-        "Flat dark space with no focal subject"
+        "Busy scenes with many small objects",
+        "A planet alone with no action"
       ],
-      "date": "2026-12-12",
-      "direction": "Icon: avatar launching something toward a glowing black hole with ??? text. Thumbnail: Earth from orbit with a neon progression arrow to the next cosmic tier.",
+      "date": "2026-12-16",
+      "direction": "The icon should show one character mid-action with a large planet behind it and no text. The thumbnail should show the same action from further back, with a glowing target and a one-word prompt or ???.",
       "do": [
-        "Put a glowing planet or black hole behind the avatar",
-        "Add a curiosity hook like ??? or a huge number",
-        "Use purple/blue neon with high contrast",
-        "Show scale: tiny avatar vs huge cosmic object"
+        "Show one character doing the main verb",
+        "Put Earth or a planet behind it so space reads at once",
+        "Keep the icon textless",
+        "Use one bright glow against dark space"
       ],
       "icon_patterns": [
         {
-          "count": "4/12",
-          "pattern": "Glowing cosmic element (black hole, planet, galaxy) as backdrop"
-        },
-        {
-          "count": "5/12",
-          "pattern": "Single avatar performing a big action"
+          "count": "9/12",
+          "pattern": "Single character or creature as the focus"
         },
         {
           "count": "3/12",
-          "pattern": "Big numbers or score text (+1.5T, ???)"
+          "pattern": "Planet, moon or Earth visible"
+        },
+        {
+          "count": "10/12",
+          "pattern": "No text on the icon"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Body caught mid-action (throwing, tumbling, flying)"
         }
       ],
-      "members_hash": "3df0c14359",
-      "newcomer_shift": "NEW games push scale (GALAXY to UNIVERSE, whole-Earth maps) and curiosity questions.",
+      "members_hash": "7af5a61604",
+      "newcomer_shift": "NEW games use simpler scenes with one subject on a plain background (a planet, a dog on the moon, a falling body) and fewer effects than the leaders.",
       "source": "vision",
-      "summary": "Space-tagged leaders use cosmic glow (black holes, galaxies, Earth from orbit) behind a single avatar doing an absurd action.",
-      "text_usage": "Short curiosity hooks and huge-number counters; many have none.",
+      "summary": "Space-tagged games win with one odd action or creature up close; only some of them actually show space.",
+      "text_usage": "Icons are mostly textless. Thumbnails use tiny prompts: ???, SWEEP, HOW HIGH CAN YOU GO?",
       "thumbnail_patterns": [
         {
-          "count": "5/12",
-          "pattern": "Earth or space backdrop with neon purple/blue glow"
+          "count": "8/11",
+          "pattern": "Character shown doing the core action"
         },
         {
-          "count": "3/12",
-          "pattern": "Question marks or curiosity hooks (???, HOW HIGH CAN YOU GO?)"
+          "count": "2/11",
+          "pattern": "Planet or Earth in view"
         },
         {
-          "count": "3/12",
-          "pattern": "Before/after or progression arrows"
+          "count": "4/11",
+          "pattern": "Strong neon glow (purple, red or blue) on darker ground"
+        },
+        {
+          "count": "4/11",
+          "pattern": "Short text or prompt label"
         }
       ]
     },
     "theme:superheroes": {
-      "art_style": "Bright stylized ragdoll renders and anime illustration roughly split.",
+      "art_style": "Split between anime art (the 3 biggest) and bright stylized 3D Roblox renders (most of the rest)",
       "avoid": [
-        "Blurry splash art with tiny logo"
+        "Copying known hero or anime characters",
+        "Logo-only thumbnails"
       ],
-      "date": "2026-12-11",
-      "direction": "Icon: hero ragdoll mid-power with a glowing effect. Thumbnail: power hitting a shocked dummy with +1 floating numbers.",
+      "date": "2026-12-16",
+      "direction": "The icon should show an original character close up with one bright power colour wrapped around the hands. The thumbnail should show that power hitting a shocked dummy in daylight, with the result obvious at a glance.",
       "do": [
-        "Show the power visibly hitting another character",
-        "Use +1 counters if the game is incremental",
-        "Keep a white ragdoll body for readability"
+        "Show one power hitting a target",
+        "Use one strong energy colour",
+        "Give the faces a clear reaction",
+        "Leave text off the icon"
       ],
       "icon_patterns": [
         {
-          "count": "5/12",
-          "pattern": "White ragdoll character with a power effect"
+          "count": "9/11",
+          "pattern": "Glowing energy, fire or aura around the character"
         },
         {
-          "count": "3/12",
-          "pattern": "Anime character art"
+          "count": "10/11",
+          "pattern": "Single or paired fighter close up"
         },
         {
-          "count": "3/12",
-          "pattern": "Element/power orbs or symbols"
+          "count": "7/11",
+          "pattern": "Angry, shocked or grinning face"
         },
         {
-          "count": "5/12",
-          "pattern": "Logo text"
+          "count": "3/11",
+          "pattern": "Game logo on the icon (anime titles only)"
         }
       ],
-      "members_hash": "347db108cb",
-      "newcomer_shift": "NEW hero games (Roll Your Heroes, Superhero Ragdoll, Avengers Evolution) use +1 counters and dice/rarity rolls.",
+      "members_hash": "f5ad1e3d9e",
+      "newcomer_shift": "NEW games drop the logo from the icon and show one power or character on a plain green or blue background; thumbnails show the effect on a victim.",
       "source": "vision",
-      "summary": "Power games use either anime splash art or white ragdolls wielding a recognizable power (arms, symbiote, elemental orbs).",
-      "text_usage": "Short logo; NEW ones add +1 counters or rarity text.",
+      "summary": "Power games show a character mid-power with strong coloured energy, close up and aggressive.",
+      "text_usage": "The biggest anime games put a logo on the icon. Smaller ones skip text on the icon and use +1 or odds such as 1 IN 6 BILLION on the thumbnail.",
       "thumbnail_patterns": [
         {
-          "count": "4/12",
-          "pattern": "Ragdoll hit or grabbed by a power (tentacle arms, symbiote, energy)"
+          "count": "4/9",
+          "pattern": "A power being used on a victim or rival"
         },
         {
-          "count": "2/12",
-          "pattern": "Element choice shown side by side"
+          "count": "5/9",
+          "pattern": "Fire, lightning or energy effects"
         },
         {
-          "count": "1/12",
-          "pattern": "Rarity text (1 IN 6 BILLION)"
+          "count": "5/9",
+          "pattern": "Text callout or logo"
+        },
+        {
+          "count": "2/9",
+          "pattern": "White ragdoll dummy as the victim"
         }
       ]
     }
