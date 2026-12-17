@@ -249,54 +249,58 @@
       ]
     },
     "mechanic:fight_battle": {
-      "art_style": "Anime or cel-shaded leads (about 5 of 12), then glossy Roblox cartoon, with 2 hand-drawn leaders.",
+      "art_style": "Mixed: anime and pixel anime, glossy rendered Roblox characters, and realistic military",
       "avoid": [
-        "Copying known anime characters",
-        "Dark low-contrast arenas"
+        "Crowded team shots",
+        "Copying known anime characters"
       ],
-      "date": "2026-12-15",
-      "direction": "Icon: an original hero's face lit by one strong energy colour with the logo below. Thumbnail: a diagonal split with the weak form on the left and the powered form on the right.",
+      "date": "2026-12-17",
+      "direction": "Icon: one fighter close up with a bright weapon or glow. Thumbnail: two opponents split across the frame in red and blue, with the title kept short.",
       "do": [
-        "Use one hero with a single strong energy colour",
-        "Show a weak-to-powered split in the thumbnail",
-        "Use warm fire colours against dark blue",
-        "Keep the logo at the bottom, large"
+        "Put two clear opponents in the frame",
+        "Use one fire or energy colour against a cool background",
+        "Show the weapon large",
+        "Use a circle or arrow only to reveal a threat"
       ],
       "icon_patterns": [
         {
-          "count": "8/12",
-          "pattern": "Single hero, face or armoured figure"
+          "count": "9/12",
+          "pattern": "Character or fighter is the main subject"
         },
         {
           "count": "6/12",
-          "pattern": "Orange, red or blue energy glow"
+          "pattern": "Fire, orange glow or energy effects"
         },
         {
           "count": "7/12",
-          "pattern": "Game title on the icon"
+          "pattern": "Game title or update banner"
         },
         {
-          "count": "4/12",
-          "pattern": "Anime-style art"
+          "count": "2/12",
+          "pattern": "Anime or pixel-anime art"
         }
       ],
-      "members_hash": "964ff5bd89",
-      "newcomer_shift": "NEW games use realistic scenes (sniper view, plane crash) or a horror face instead of only anime glow.",
+      "members_hash": "bfe728b439",
+      "newcomer_shift": "New games use realistic battle scenes, a red circle on a hidden sniper, or a horror face",
       "source": "vision",
-      "summary": "Fight leaders use a powered-up hero or logo with fire, lightning or glow; newer ones add realistic scenes and horror faces.",
-      "text_usage": "Mostly the game logo; one thumbnail uses a call such as AWAKEN YOUR POWER!",
+      "summary": "Strong fighters or weapons with glowing energy, while new games win with realistic war and crash scenes.",
+      "text_usage": "Big outlined titles; short hooks such as AWAKEN YOUR POWER or BE OPAH?!",
       "thumbnail_patterns": [
         {
           "count": "5/12",
-          "pattern": "Glowing power effects around a character"
+          "pattern": "Two sides or opponents facing each other"
         },
         {
-          "count": "4/12",
-          "pattern": "Two sides facing off or a split image"
+          "count": "5/12",
+          "pattern": "Fire or energy effects"
         },
         {
-          "count": "6/12",
-          "pattern": "Game title or logo on the image"
+          "count": "7/12",
+          "pattern": "Large game title"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Arrow pointing at a target or change"
         }
       ]
     },
@@ -396,166 +400,174 @@
       ]
     },
     "mechanic:grow_farm": {
-      "art_style": "Glossy cartoon or bright simulator in about 8 of 12; realistic animals and cinematic survival scenes in the rest.",
+      "art_style": "Bright simulator and smooth cartoon renders lead, with painted creature art and two realistic games",
       "avoid": [
-        "Flat rows of identical crops",
-        "Long sentences"
+        "Showing only an empty plot",
+        "Several crops of equal size"
       ],
-      "date": "2026-12-15",
-      "direction": "Icon: a happy character holding up the thing you grow, filling the tile. Thumbnail: a two-panel day 1 versus day 100 with an arrow, where the second panel is absurdly bigger.",
+      "date": "2026-12-17",
+      "direction": "Icon: one oversized grown thing towering over a small smiling character. Thumbnail: a left to right jump from tiny to giant with one arrow and two short labels.",
       "do": [
-        "Show the grown thing far bigger than the player",
-        "Use a DAY 1 to DAY 100 style split",
-        "Pick one unusual subject and fill the icon with it",
-        "Use one growth arrow"
-      ],
-      "icon_patterns": [
-        {
-          "count": "8/12",
-          "pattern": "Character or creature close-up"
-        },
-        {
-          "count": "5/12",
-          "pattern": "Christmas snow, trees or hats"
-        },
-        {
-          "count": "5/12",
-          "pattern": "The grown thing shown oversized or held up"
-        },
-        {
-          "count": "5/12",
-          "pattern": "Title text on the icon"
-        }
-      ],
-      "members_hash": "f8c2cf14de",
-      "newcomer_shift": "NEW games use an odd subject in close-up (ant queen, astronaut with a plant, cheetah) and a time-jump comparison in the thumbnail.",
-      "source": "vision",
-      "summary": "Grow games show scale: a small start turning into something huge, with a happy character beside it and bright nature or snow colours.",
-      "text_usage": "Short claims that explain the hook: GROWS OFFLINE, DAY 1 / DAY 100, GIANT APPLE.",
-      "thumbnail_patterns": [
-        {
-          "count": "5/12",
-          "pattern": "Oversized crop, creature or planet dwarfing the player"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Before/after or growth arrow"
-        },
-        {
-          "count": "8/12",
-          "pattern": "Title or short claim text"
-        }
-      ]
-    },
-    "mechanic:hatch_gacha": {
-      "art_style": "Bright simulator in about 8 of 12; anime, hand-drawn and dark-blue outliers among the older leaders.",
-      "avoid": [
-        "Rows of many small eggs",
-        "Dark moody backgrounds"
-      ],
-      "date": "2026-12-15",
-      "direction": "Icon: a scared avatar running with an oversized egg while its owner reacts behind. Thumbnail: the same scene wider, with one red arrow, red exclamation marks and a plain sky.",
-      "do": [
-        "Make the prize bigger than the player",
-        "Place a sleeping or chasing owner next to it",
-        "Use one red arrow and double exclamation marks",
-        "Use a plain blue sky with white rays"
+        "Show the tiny start and the huge result together",
+        "Use one thick arrow between them",
+        "Keep a small character in frame for scale",
+        "Use two or three big words or numbers"
       ],
       "icon_patterns": [
         {
           "count": "7/12",
-          "pattern": "Giant egg or prize item"
-        },
-        {
-          "count": "8/12",
-          "pattern": "Default-style Roblox avatar with a big expression"
-        },
-        {
-          "count": "5/12",
-          "pattern": "Christmas snow or Santa hats"
-        },
-        {
-          "count": "5/12",
-          "pattern": "Creature or enemy chasing or sleeping beside the prize"
-        }
-      ],
-      "members_hash": "9f00d25bdb",
-      "newcomer_shift": "NEW games drop the money numbers and use a joke premise: a flooded house, an angry phone, a shouting basketball player.",
-      "source": "vision",
-      "summary": "Hatch games put a huge egg or prize next to a small player and a threatening creature, in bright snow or sky colours.",
-      "text_usage": "Icons mostly without text; thumbnails use a rainbow item name with a green $/s number, or a short shout.",
-      "thumbnail_patterns": [
-        {
-          "count": "6/12",
-          "pattern": "Player carrying or throwing the prize"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Red arrow pointing at the prize"
+          "pattern": "Roblox character is present"
         },
         {
           "count": "3/12",
-          "pattern": "Rainbow item name with money per second"
+          "pattern": "Small to big or before and after with an arrow"
         },
         {
           "count": "5/12",
-          "pattern": "Red exclamation or question marks"
+          "pattern": "Christmas or snow dressing"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Game title or short words on the icon"
+        }
+      ],
+      "members_hash": "3a90a935fc",
+      "newcomer_shift": "New games sell the change itself: x1 to x1000, Day 1 to Day 100, half red and half green Mars",
+      "source": "vision",
+      "summary": "Growth is shown as a jump from small to huge, with an arrow or a giant result beside a small character.",
+      "text_usage": "Short claims such as GROWS OFFLINE, DAY 1 / DAY 100, x1 / x1000",
+      "thumbnail_patterns": [
+        {
+          "count": "3/12",
+          "pattern": "Split or arrow showing growth over time"
+        },
+        {
+          "count": "4/12",
+          "pattern": "One oversized result fills the frame (egg, crop, dragon, planet)"
+        },
+        {
+          "count": "7/12",
+          "pattern": "Bright outdoor light"
+        },
+        {
+          "count": "8/12",
+          "pattern": "Title or label text"
+        }
+      ]
+    },
+    "mechanic:hatch_gacha": {
+      "art_style": "Bright simulator art is most common, with pixel anime for the biggest game",
+      "avoid": [
+        "Many small eggs in a row",
+        "Dark muted colours"
+      ],
+      "date": "2026-12-17",
+      "direction": "Icon: a small excited character holding one huge glowing egg. Thumbnail: the same egg with a short rarity label and the creature that guards it asleep nearby.",
+      "do": [
+        "Make the egg bigger than the player",
+        "Give it one strong inner glow",
+        "Show who you are taking it from or how you get it",
+        "Use one rarity word with a rainbow fill"
+      ],
+      "icon_patterns": [
+        {
+          "count": "6/12",
+          "pattern": "Egg or mystery prize shown large"
+        },
+        {
+          "count": "8/12",
+          "pattern": "Classic bacon-hair or similar Roblox character"
+        },
+        {
+          "count": "5/12",
+          "pattern": "Creature or pet next to the player"
+        },
+        {
+          "count": "5/12",
+          "pattern": "Snow or Christmas dressing"
+        }
+      ],
+      "members_hash": "3afb4f2eea",
+      "newcomer_shift": "New games add an unusual tool or prize, such as spider arms, a flamethrower or a phone with a face",
+      "source": "vision",
+      "summary": "A giant glowing egg or prize next to a small Roblox character, in very bright colours.",
+      "text_usage": "Rainbow SECRET or named egg labels with huge income numbers",
+      "thumbnail_patterns": [
+        {
+          "count": "5/12",
+          "pattern": "Oversized egg or prize with a glow"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Roblox player holding, throwing or freeing the prize"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Sleeping or angry owner that raises the stakes"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Rarity or income text above the prize"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Red arrow pointing at the prize"
         }
       ]
     },
     "mechanic:hit_swing": {
-      "art_style": "Glossy 3D Roblox cartoon in about 9 of 12; two dark anime-glow icons.",
+      "art_style": "Smooth rendered Roblox characters dominate; two throw or fish simulators use flat bright blocks and one crash game looks realistic",
       "avoid": [
-        "Update banners that cover the art",
-        "Standing poses with no action"
+        "Small characters lost in a wide scene",
+        "Long text"
       ],
-      "date": "2026-12-15",
-      "direction": "Icon: one big face or body taking the hit with a glowing impact effect on blue sky. Thumbnail: the player on the left, a thick arc to a huge mystery target on the right, and at most one short reward label.",
+      "date": "2026-12-17",
+      "direction": "Icon: one character close up at the moment of the hit, with a bright glow where it lands. Thumbnail: the same hit from further back in daylight, with the body flying and no more than a logo.",
       "do": [
-        "Freeze the exact moment of impact or release",
-        "Draw one thick yellow arc from the player to the target",
-        "Give the target a shocked or x-ray face",
-        "Keep a plain sky or single-location background"
+        "Freeze the exact moment of impact",
+        "Use one large character with a clear pained or shocked face",
+        "Keep the sky or background plain",
+        "Add one bright glow at the point of contact"
       ],
       "icon_patterns": [
         {
-          "count": "9/12",
-          "pattern": "Single character or face centred and large"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Ragdoll or dummy with a pained or blank face"
-        },
-        {
-          "count": "5/12",
-          "pattern": "Bright blue sky or outdoor backdrop"
+          "count": "10/12",
+          "pattern": "Single Roblox character or dummy fills the frame"
         },
         {
           "count": "6/12",
-          "pattern": "Glowing effect on the key subject"
+          "pattern": "A weapon, tool or thrown object sits right next to the character"
+        },
+        {
+          "count": "7/12",
+          "pattern": "Plain blue sky or bright outdoor background"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Glowing cyan head or eyes as the one standout effect"
         }
       ],
-      "members_hash": "d5f29f9b81",
-      "newcomer_shift": "NEW games lean on ragdolls in a recognisable place (restaurant, MMA ring) and fight-poster layouts instead of throw arcs with rewards.",
+      "members_hash": "6ca6946f24",
+      "newcomer_shift": "New games use busier scenes such as explosions, a kitchen brawl or a ring victory, while leaders keep one character on a plain background",
       "source": "vision",
-      "summary": "Hit and launch games sell the moment of impact or throw: one character in mid-action, with a glowing arc, beam or x-ray hit effect.",
-      "text_usage": "Mostly none on icons; thumbnails use a reward name, ??? or a short logo.",
+      "summary": "One blocky Roblox character caught at the moment of a hit, throw or crash, usually against a clean blue sky.",
+      "text_usage": "Mostly none; a game logo, a question mark or a money figure when used",
       "thumbnail_patterns": [
         {
+          "count": "6/12",
+          "pattern": "Body thrown, dragged or struck, shown mid-action"
+        },
+        {
+          "count": "7/12",
+          "pattern": "Daylight scene with blue sky"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Pained or shocked face"
+        },
+        {
           "count": "8/12",
-          "pattern": "Character caught mid-hit, mid-throw or being dragged"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Yellow throw arc or beam showing the path"
-        },
-        {
-          "count": "2/12",
-          "pattern": "Christmas snow or Santa hats"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Reward label or question marks at the target"
+          "pattern": "Little or no text on the image"
         }
       ]
     },
@@ -658,58 +670,58 @@
       ]
     },
     "mechanic:paint_create": {
-      "art_style": "Mixed: voxel builds (2), realistic vehicles and gear (4), glossy cartoon ragdolls (4).",
+      "art_style": "Mixed: voxel building games, smooth rendered characters and a few realistic scenes",
       "avoid": [
-        "Empty sandbox maps",
-        "Abstract logos with no gameplay"
+        "Showing only menus or tools",
+        "Dark scenes unless the game is survival"
       ],
-      "date": "2026-12-15",
-      "direction": "Icon: first-person hands finishing one impressive creation on a clean background. Thumbnail: a split image with a bad first attempt on the left and an amazing version on the right, labelled with one word each.",
+      "date": "2026-12-17",
+      "direction": "Icon: a character or pair of hands finishing one striking creation. Thumbnail: the same creation as a plain version on the left and an amazing version on the right, with one arrow.",
       "do": [
-        "Show the finished creation big and centred",
-        "Use a split noob/pro or before/after layout in the thumbnail",
-        "Show hands or a tool touching the creation",
-        "Add one satisfying effect such as sparks or falling pixels"
+        "Show the creation large and finished",
+        "Pair a plain start with an impressive result",
+        "Put hands or a character next to the work for scale",
+        "Use one arrow at most"
       ],
       "icon_patterns": [
         {
-          "count": "10/12",
-          "pattern": "One clear object or character dominates"
-        },
-        {
           "count": "6/12",
-          "pattern": "Game title or logo on the icon"
-        },
-        {
-          "count": "2/12",
-          "pattern": "First-person hands working on the creation"
+          "pattern": "The made or handled object is the subject (house, drawing, gun, plane)"
         },
         {
           "count": "4/12",
-          "pattern": "Damage, fire or sand-style pixels breaking off"
-        }
-      ],
-      "members_hash": "9f075f5048",
-      "newcomer_shift": "NEW games show the making itself: hands on the gun bench, a makeup before/after, falling rainbow sand.",
-      "source": "vision",
-      "summary": "Creation games show the result of making something: a finished build, a crash, or a clear before/after, usually in a clean readable scene.",
-      "text_usage": "Titles on about half; thumbnails add two-word hooks such as NOOB / PRO, DO YOUR MAKEUP!, SO SATISFYING.",
-      "thumbnail_patterns": [
-        {
-          "count": "6/12",
-          "pattern": "Finished creation or result is the main subject"
+          "pattern": "Roblox character shown with the creation or tool"
         },
         {
+          "count": "4/12",
+          "pattern": "Game title on the icon"
+        },
+        {
+          "count": "2/12",
+          "pattern": "First-person hands working on the object"
+        }
+      ],
+      "members_hash": "7e157e6de6",
+      "newcomer_shift": "New games show the act of creating directly, with an easel, makeup arrow or hands assembling a gun",
+      "source": "vision",
+      "summary": "The thing you make is the star: a build, a drawing or a made-up face, often shown before and after.",
+      "text_usage": "Short titles or labels such as NOOB / PRO",
+      "thumbnail_patterns": [
+        {
           "count": "3/12",
-          "pattern": "Split or arrow comparison (noob/pro, before/after, pointing arrow)"
+          "pattern": "Before and after, or drawing turning into the real thing"
         },
         {
           "count": "5/12",
-          "pattern": "Weapon in hand"
+          "pattern": "Finished build or object fills the frame"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Blue sky and green ground"
         },
         {
           "count": "6/12",
-          "pattern": "Title or short phrase in bold"
+          "pattern": "Game title or short label on the image"
         }
       ]
     },
@@ -1200,114 +1212,110 @@
       ]
     },
     "mechanic:trade": {
-      "art_style": "Mixed: bright stylized cartoon renders are the most common (about 6 of 12), with some anime and darker neon art",
+      "art_style": "Split between anime art, smooth renders and classic Roblox characters",
       "avoid": [
-        "Covering the icon with a countdown for long",
-        "Showing trade menus"
+        "Trade menus as art",
+        "Many small items"
       ],
-      "date": "2026-12-16",
-      "direction": "The icon should show one rare, glowing collectible filling the frame on a simple saturated background. The thumbnail should show a player reacting to that item with a 2-3 word callout.",
+      "date": "2026-12-17",
+      "direction": "Icon: the rarest item close up on one strong colour. Thumbnail: two characters holding very different items towards each other so the swap is clear without reading.",
       "do": [
-        "Put the rarest collectible large in the centre",
-        "Add a rarity label or glow so it reads as valuable",
-        "Use a saturated, simple background",
-        "Keep text to a logo or 2-3 words"
+        "Show the most wanted item close up",
+        "Use a rarity word or glow to signal value",
+        "Keep the background to one strong colour",
+        "Show two characters swapping if trading is the main loop"
       ],
       "icon_patterns": [
         {
-          "count": "8/12",
-          "pattern": "One single item or character fills the frame"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Winter or Christmas dressing"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Update countdown hourglass covering the icon"
-        },
-        {
-          "count": "6/12",
-          "pattern": "Title or short label on the icon"
-        }
-      ],
-      "members_hash": "0aed5519ae",
-      "newcomer_shift": "Three of the four NEW games currently hide their icon behind an update countdown, while most leaders show the item cleanly.",
-      "source": "vision",
-      "summary": "Trading games sell the collectible itself: one shiny item, character or name close up, with trading rarely shown.",
-      "text_usage": "Game logo or a 2-3 word callout such as GROW & SELL, Place Santa! or a rarity label; no trade wording on most images.",
-      "thumbnail_patterns": [
-        {
-          "count": "8/12",
-          "pattern": "Hero item or character shown large and close"
+          "count": "9/12",
+          "pattern": "One character or prized item fills the frame"
         },
         {
           "count": "5/12",
-          "pattern": "Glow, sparkles or light beams around the item"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Winter or Christmas scene"
+          "pattern": "Game title or logo"
         },
         {
           "count": "8/12",
-          "pattern": "Short bold text or logo"
+          "pattern": "Rich blue, red or purple background"
+        }
+      ],
+      "members_hash": "4fc0a52e49",
+      "newcomer_shift": "New games lean on a single odd hook: a bruised face, a rare username, a row of cases",
+      "source": "vision",
+      "summary": "There is no single trading look; the item or character people want fills the frame and trading itself is rarely shown.",
+      "text_usage": "Logos are common; rarity words such as MYTHIC appear when the item is the hook",
+      "thumbnail_patterns": [
+        {
+          "count": "8/12",
+          "pattern": "Game title or logo on the image"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Anime-style characters or effects"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Classic yellow or bacon Roblox characters"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Snow or Christmas dressing"
         }
       ]
     },
     "mechanic:tycoon_build": {
-      "art_style": "Bright stylized 3D cartoon renders dominate (about 8 of 12); a few lean realistic (AI rig, war, cars)",
+      "art_style": "Voxel building games and smooth cartoon renders are both common; realistic scenes appear in three",
       "avoid": [
-        "Dark or cluttered interiors",
-        "Menus or UI as the main image"
+        "Empty baseplates",
+        "Tiny far-away builds"
       ],
-      "date": "2026-12-16",
-      "direction": "The icon should show a Roblox character placing a piece on one recognisable build in bright daylight with no text. The thumbnail should show the finished build at full size, or a tiny start on the left and the huge version on the right with one arrow.",
+      "date": "2026-12-17",
+      "direction": "Icon: a character next to one impressive build in daylight. Thumbnail: a cutaway or action view of the finished build with something moving in it.",
       "do": [
-        "Show one clear build with a character working on it",
-        "Use bright daylight with blue sky, water or grass",
-        "Keep the icon free of text",
-        "Use the thumbnail to show a small start next to a huge finished build"
+        "Show the best late-game build, not the empty plot",
+        "Put a character at work on it",
+        "Add one moving element such as water, smoke or steam",
+        "Use a cutaway so the inside is visible"
       ],
       "icon_patterns": [
         {
-          "count": "9/12",
-          "pattern": "A Roblox-style character or mascot is the main subject or is visibly at work"
+          "count": "8/12",
+          "pattern": "The build or product is the subject"
         },
         {
           "count": "6/12",
-          "pattern": "The built object itself (house, PC rig, raft, weapon ball) is shown"
+          "pattern": "Character shown with the build"
         },
         {
-          "count": "9/12",
-          "pattern": "No text at all on the icon"
+          "count": "5/12",
+          "pattern": "Blue sky or bright daylight"
         },
         {
-          "count": "7/12",
-          "pattern": "Bright blue sky, water or green grass background"
+          "count": "4/12",
+          "pattern": "Title or action word"
         }
       ],
-      "members_hash": "0cf4c0e82e",
-      "newcomer_shift": "Two of the four NEW games use a noob-to-pro split thumbnail, and two NEW icons put a title word on the art, which most leaders skip.",
+      "members_hash": "74c9346df9",
+      "newcomer_shift": "New games show action in the build: water pouring, soup stirring, walls collapsing",
       "source": "vision",
-      "summary": "Building games show the thing being built or the character making it in a clean, bright scene, usually with little or no text.",
-      "text_usage": "Most icons carry no text; when used it is a short title in bold outlined letters. Two thumbnails use NOOB and PRO or LV 99 labels.",
+      "summary": "A finished build or product in bright light, with a character proudly using it.",
+      "text_usage": "Short: BUILD, NOOB / LV 99, FEED A MILLION PEOPLE",
       "thumbnail_patterns": [
         {
-          "count": "6/12",
-          "pattern": "The finished or half-finished build fills the scene"
+          "count": "7/12",
+          "pattern": "Detailed finished build or product line"
         },
         {
           "count": "7/12",
-          "pattern": "Roblox avatar placed beside the build or product for scale"
+          "pattern": "Roblox character working or standing beside it"
         },
         {
-          "count": "2/12",
-          "pattern": "Noob vs pro / level 99 split with an arrow"
+          "count": "5/12",
+          "pattern": "Daylight with greenery"
         },
         {
-          "count": "8/12",
-          "pattern": "Bright daylight outdoor scene"
+          "count": "5/12",
+          "pattern": "Title or short hook text"
         }
       ]
     },
@@ -1583,58 +1591,54 @@
       ]
     },
     "theme:space": {
-      "art_style": "Bright stylized 3D cartoon leads (about 6 of 12), with pixel art and 2D ragdoll looks in about 3",
+      "art_style": "Smooth cartoon renders are most common, with pixel, anime and simulator looks mixed in",
       "avoid": [
-        "Busy scenes with many small objects",
-        "A planet alone with no action"
+        "Empty starfields",
+        "Realistic ships without a character"
       ],
-      "date": "2026-12-16",
-      "direction": "The icon should show one character mid-action with a large planet behind it and no text. The thumbnail should show the same action from further back, with a glowing target and a one-word prompt or ???.",
+      "date": "2026-12-17",
+      "direction": "Icon: one funny character close up with Earth behind. Thumbnail: the main action as a bright trail across a dark sky, with a planet large enough to read on a phone.",
       "do": [
-        "Show one character doing the main verb",
-        "Put Earth or a planet behind it so space reads at once",
-        "Keep the icon textless",
-        "Use one bright glow against dark space"
+        "Use Earth or the Moon as an instant space cue",
+        "Keep one character large in front",
+        "Use a dark sky with one bright purple or orange light",
+        "Show the action with a clear trail"
       ],
       "icon_patterns": [
         {
           "count": "9/12",
-          "pattern": "Single character or creature as the focus"
+          "pattern": "One character or creature fills the frame"
         },
         {
           "count": "3/12",
-          "pattern": "Planet, moon or Earth visible"
+          "pattern": "Earth or planet visible"
         },
         {
-          "count": "10/12",
-          "pattern": "No text on the icon"
+          "count": "3/12",
+          "pattern": "Snow or winter dressing"
+        }
+      ],
+      "members_hash": "4beffd58ae",
+      "newcomer_shift": "New games look rougher and simpler: a dog sweeping the Moon, a plain dummy, a map of Earth",
+      "source": "vision",
+      "summary": "Space is shown with one funny or strange character against Earth, the Moon or a black hole, though many games in this group only touch on space.",
+      "text_usage": "Short and rare: ???, CATCH, SWEEP, HOW HIGH CAN YOU GO?",
+      "thumbnail_patterns": [
+        {
+          "count": "4/12",
+          "pattern": "Earth shown large"
         },
         {
           "count": "6/12",
-          "pattern": "Body caught mid-action (throwing, tumbling, flying)"
-        }
-      ],
-      "members_hash": "7af5a61604",
-      "newcomer_shift": "NEW games use simpler scenes with one subject on a plain background (a planet, a dog on the moon, a falling body) and fewer effects than the leaders.",
-      "source": "vision",
-      "summary": "Space-tagged games win with one odd action or creature up close; only some of them actually show space.",
-      "text_usage": "Icons are mostly textless. Thumbnails use tiny prompts: ???, SWEEP, HOW HIGH CAN YOU GO?",
-      "thumbnail_patterns": [
-        {
-          "count": "8/11",
-          "pattern": "Character shown doing the core action"
+          "pattern": "Dark background with one bright subject"
         },
         {
-          "count": "2/11",
-          "pattern": "Planet or Earth in view"
+          "count": "4/12",
+          "pattern": "Short label or button prompt"
         },
         {
-          "count": "4/11",
-          "pattern": "Strong neon glow (purple, red or blue) on darker ground"
-        },
-        {
-          "count": "4/11",
-          "pattern": "Short text or prompt label"
+          "count": "3/12",
+          "pattern": "Curved or straight motion trail or arrows"
         }
       ]
     },
