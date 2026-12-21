@@ -1,392 +1,393 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "ideas": [
     {
-      "title": "Sell Umbrellas in a Hailstorm ☂️",
+      "title": "Slingshot for Mangoes 🥭",
       "scope": "small",
-      "genre": "Simulator · Shop",
+      "genre": "Simulator · Physics",
       "mechanics": [
+        "Hit / swing / launch",
         "Sell / run a shop"
       ],
-      "theme": "Disaster / weather",
-      "hook": "Run a street stall while the weather keeps changing. Hail, acid rain and meteor showers roll through town, and whoever has the right umbrella in stock when the storm hits makes the most money.",
+      "theme": "Jungle / nature",
+      "hook": "Fire a giant slingshot into the jungle canopy to knock down mangoes. Golden and rainbow mangoes sit higher up, and cheeky monkeys try to grab them before they land.",
       "core_loop": [
-        "Check the forecast board for the next storm",
-        "Craft or buy umbrella stock that matches it",
-        "Sell to panicking NPCs and players as the storm hits",
-        "Upgrade your stall and unlock rarer umbrellas",
-        "Rebirth into a bigger city with worse weather"
+        "Aim and pull back the slingshot",
+        "Knock mangoes off branches and catch them in your basket",
+        "Sell the haul at your fruit stand",
+        "Buy stronger bands and bigger ammo",
+        "Unlock taller trees in deeper jungle zones"
       ],
-      "twist": "Prices jump the moment a storm starts, but your stall takes damage too. Sell fast or patch the roof, because a broken stall sells nothing.",
+      "twist": "Monkeys race you to every fallen mango. Hit a monkey mid-grab and it drops a bonus fruit, miss and it steals your best one.",
       "monetization": [
-        "2x cash pass",
-        "VIP stall spot on the main street",
-        "Speed pass to restock faster",
-        "Extra stock storage"
+        "2x mango value",
+        "VIP slingshot with a trail effect",
+        "Auto-catch basket",
+        "Extra basket storage"
       ],
       "retention": [
-        "Rare storm of the day with mythic umbrellas",
-        "Weekly top-seller leaderboard",
-        "Storm codes on update days",
-        "Offline earnings from a hired stall clerk"
+        "Daily golden mango tree",
+        "Weekly longest-shot leaderboard",
+        "Codes for new ammo types",
+        "Rebirth into a new jungle"
       ],
-      "why_now": "Sell / run a shop is the top rising mechanic at 2.64 momentum, and Sell + Disaster / weather is an open gap (score 4.55, thin). Disaster / weather sits at 1.67. [🎄] Flood a House (12,966 CCU) proves weather chaos pulls players; caution, one game holds 78% of new shop CCU.",
+      "why_now": "Hit / swing / launch is rising at 1.81 across 73 new games, and Hit + Jungle / nature is the top open gap (score 5.5, thin). Jungle / nature is at 1.66 and the \"___ for ___\" title formula is at 2.06. Throw An Egg Into Space (72,339 CCU) shows launch-for-loot works; Chop a Tree and Grow an Egg [🎄] (235,755 CCU) carries the nature theme.",
+      "inspired_by": [
+        "Throw An Egg Into Space",
+        "Chop a Tree and Grow an Egg [🎄]"
+      ],
+      "differentiator": "Launch games aim for distance; here you aim for targets in a tree, with monkeys contesting every drop.",
+      "art_style": "simulator_bright",
+      "map_style": "zone_progression"
+    },
+    {
+      "title": "Trade for Hero Suits 🦸",
+      "scope": "large",
+      "genre": "RPG · Trading",
+      "mechanics": [
+        "Trading",
+        "Fight / battle"
+      ],
+      "theme": "Superheroes / powers",
+      "hook": "Every hero suit grants a different power, and the only way to get the rare ones is to trade for them. Build a suit collection, then take your best combo into hero vs villain battles.",
+      "core_loop": [
+        "Win basic suits from street fights",
+        "Trade suits with players in the hero hub",
+        "Mix suit parts to unlock combo powers",
+        "Battle bosses and other players to prove your build",
+        "Earn rare suits from boss drops to trade up"
+      ],
+      "twist": "Suits wear down in battle. A suit that wins a lot gains a 'veteran' tag that makes it worth more in trades, so fighters and traders need each other.",
+      "monetization": [
+        "VIP trade lounge",
+        "Extra suit storage",
+        "2x battle rewards",
+        "Trade slot expansion"
+      ],
+      "retention": [
+        "Weekly limited suit drop",
+        "Boss of the day with a rare suit",
+        "Trade value leaderboard",
+        "Seasonal villain events"
+      ],
+      "why_now": "Superheroes / powers is the strongest rising theme at 2.35 and Trading + Superheroes is the second-biggest gap (score 4.85, thin). Trading sits at 1.33 and Fight + Hatch pairs pull 898,042 CCU across 7 new games. Anime Pixel Legends (894,342 CCU) dominates the hero space, so caution: one game holds 99% of new hero CCU.",
+      "inspired_by": [
+        "Anime Pixel Legends",
+        "Destroy Planets for Powers!"
+      ],
+      "differentiator": "Hero games hand you powers by grinding; here the economy between players decides who gets which powers.",
+      "art_style": "anime",
+      "map_style": "zone_progression"
+    },
+    {
+      "title": "Farm for Lava Fruit 🌋",
+      "scope": "medium",
+      "genre": "Simulator · Farming",
+      "mechanics": [
+        "Grow / farm",
+        "Hatch / gacha"
+      ],
+      "theme": "Disaster / weather",
+      "hook": "Plant your farm on the slope of an active volcano. Eruptions burn weak crops but turn the survivors into rare lava fruit worth a fortune, and some ripe fruit hatch into fire pets.",
+      "core_loop": [
+        "Plant seeds on your volcano plot",
+        "Build heat shields and cooling pools",
+        "Survive the eruption timer",
+        "Harvest lava-mutated fruit or hatch fire pets from it",
+        "Sell, upgrade the plot, and move higher up the volcano"
+      ],
+      "twist": "Planting closer to the crater gives better mutations but a bigger chance of losing everything when it blows.",
+      "monetization": [
+        "2x harvest value",
+        "Luck boost for rare mutations",
+        "Extra plot rows",
+        "Auto-cooling sprinklers"
+      ],
+      "retention": [
+        "Scheduled mega eruptions",
+        "Daily rare seed shop",
+        "Mutation index to complete",
+        "Offline growth"
+      ],
+      "why_now": "Grow / farm is rising at 1.60 (up 0.15 this week) and Grow + Disaster / weather is an open gap (score 2.87, thin). Disaster / weather is at 1.71. [🎄] Flood a House (8,437 CCU) shows disaster chaos pulling new players, and Chop a Tree and Grow an Egg [🎄] (235,755 CCU) proves grow-then-hatch.",
       "inspired_by": [
         "[🎄] Flood a House",
-        "💰 Sneaky Thief"
+        "Chop a Tree and Grow an Egg [🎄]"
       ],
-      "differentiator": "Shop games sell into calm demand; here demand comes in waves you have to read and survive.",
-      "art_style": "stylized",
+      "differentiator": "Farm games protect your crops from players; here the disaster is the mutation engine you have to gamble on.",
+      "art_style": "simulator_bright",
       "map_style": "plot_base"
     },
     {
-      "title": "Trade Star Maps for Planets 🗺️",
+      "title": "Trade for Whales 🐋",
       "scope": "medium",
       "genre": "Simulator · Trading",
       "mechanics": [
         "Trading",
-        "Break / mine / dig"
+        "Grow / farm"
+      ],
+      "theme": "Giant / huge",
+      "hook": "Start with a shrimp and trade your way up to a blue whale. Every sea creature you own keeps growing in your aquarium, and bigger ones are worth more in trades.",
+      "core_loop": [
+        "Catch or hatch a small sea creature",
+        "Feed it in your aquarium so it grows",
+        "Trade it with players for something bigger",
+        "Expand your tank to fit giant creatures",
+        "Show off the biggest whale on the server"
+      ],
+      "twist": "Creatures grow while you are offline, so a patient trader can turn yesterday's fish into today's shark. Sharp players buy small and sell big.",
+      "monetization": [
+        "Bigger tank pass",
+        "Growth speed boost",
+        "VIP trade lounge",
+        "Extra trade slots"
+      ],
+      "retention": [
+        "Daily giant creature sighting",
+        "Size leaderboard",
+        "Weekend trade festival",
+        "Offline growth"
+      ],
+      "why_now": "Trading is rising at 1.33 and Trading + Giant / huge is an open gap (score 2.43, thin). Giant / huge is at 1.49. คนใต้เนทีฟ - Native Southerner (50,358 CCU) mixes trading with fishing and farming, and [UPD] Fish for Secret Animals! (12,692 CCU) shows sea-creature collecting is live.",
+      "inspired_by": [
+        "คนใต้เนทีฟ - Native Southerner",
+        "[UPD] Fish for Secret Animals!"
+      ],
+      "differentiator": "Trade games value rarity; here size grows over time, so timing a trade matters as much as what you trade.",
+      "art_style": "stylized",
+      "map_style": "open_world"
+    },
+    {
+      "title": "Build a Space Pit Stop 🛸",
+      "scope": "medium",
+      "genre": "Tycoon · Shop",
+      "mechanics": [
+        "Sell / run a shop",
+        "Tycoon / base building"
       ],
       "theme": "Space",
-      "hook": "Every planet is locked behind a star map torn into pieces. Mine asteroids for map scraps, then trade with other players to finish a map and fly to a new blocky world.",
+      "hook": "Run the last fuel stop before deep space. Aliens, rockets and lost astronauts pull in for fuel, snacks and repairs, and the better your station, the stranger the customers.",
       "core_loop": [
-        "Mine asteroids near your station for map scraps",
-        "Check which pieces each planet's map needs",
-        "Trade scraps with other players at the space market",
-        "Complete a map to unlock and claim a new planet",
-        "Mine the new planet for rarer scraps"
+        "Build pumps, a snack bar and a repair bay on your asteroid",
+        "Serve docking ships before they get impatient",
+        "Collect cash and upgrade every station",
+        "Unlock new docking pads for bigger ships",
+        "Rebirth to a station closer to a black hole"
       ],
-      "twist": "The first player in a server to finish a map names the planet for everyone, and their name stays on the server's star chart until someone completes a rarer one.",
+      "twist": "Meteor showers hit the station between rushes. Fix damage fast or ships fly past to a rival player's station.",
       "monetization": [
-        "VIP trade booth",
-        "2x scrap multiplier",
-        "Extra scrap storage"
+        "2x cash",
+        "VIP docking lane",
+        "Auto-serve robot crew",
+        "Extra build space"
       ],
       "retention": [
-        "New planet map each week",
-        "Planets discovered leaderboard",
-        "Trade codes on update days",
-        "Limited comet event with mythic scraps"
+        "Rare alien customer of the day",
+        "Weekly busiest-station leaderboard",
+        "Offline earnings",
+        "Update codes"
       ],
-      "why_now": "Trading + Space is the third-best open gap (score 4.71, thin). Space is at 2.37 momentum with 18 new games spread out, and Voxel / blocky art leads art styles at 2.37. Throw An Egg Into Space (106,702 CCU at 40 days) shows space draws players; OpenCraft [NEW SMP 🌎] (7,693 CCU) shows trading in a blocky world.",
+      "why_now": "Sell / run a shop is the top rising mechanic at 2.58 and Space is the top rising setting at 2.18 across 19 new games. The \"Build a ___\" formula is up 0.49 this week to 1.33. Build an AI (46,169 CCU) shows build-a tycoons are hot and 🎁Road to Area 51 (83,332 CCU) leads space.",
       "inspired_by": [
-        "Throw An Egg Into Space",
-        "OpenCraft [NEW SMP 🌎]"
+        "Build an AI",
+        "🎁Road to Area 51"
       ],
-      "differentiator": "Space games are about launching; here exploration is gated by trades, so the market is the rocket.",
-      "art_style": "voxel_blocky",
-      "map_style": "zone_progression"
-    },
-    {
-      "title": "Slash Vines for Relics 🌿",
-      "scope": "medium",
-      "genre": "Simulator · Adventure",
-      "mechanics": [
-        "Hit / swing / launch",
-        "Hatch / gacha"
-      ],
-      "theme": "Jungle / nature",
-      "hook": "Hack your way down a jungle track with a machete that gets bigger every upgrade. Every vine wall you cut hides relics, and relics hatch into jungle pets that swing faster for you.",
-      "core_loop": [
-        "Swing at vine walls along the jungle trail",
-        "Collect relics that drop from cut vines",
-        "Hatch relics into jungle pets",
-        "Equip pets to boost swing power",
-        "Push deeper to rarer temple zones"
-      ],
-      "twist": "Vines grow back while you work, so a slow cutter gets trapped. Fast teams can race down the same trail and cut a path for each other.",
-      "monetization": [
-        "2x swing power",
-        "Speed pass",
-        "Lucky relic pass",
-        "Pet storage"
-      ],
-      "retention": [
-        "Daily golden temple run",
-        "Weekly furthest-trail leaderboard",
-        "Limited relic event",
-        "Codes on update days"
-      ],
-      "why_now": "Hit / swing / launch is at 1.88 momentum (70 new games) and Hit + Jungle / nature is an open gap (score 4.2, thin). Hatch + Hit is a live pair (7 new games, 113,153 CCU). Linear course maps are rising at 1.42, led by Snipe For Animals (216,200 CCU at 36 days), which also uses the rising \"___ for ___\" title (2.15).",
-      "inspired_by": [
-        "Snipe For Animals",
-        "Throw An Egg Into Space"
-      ],
-      "differentiator": "Swing games hit one target for distance; here each hit opens the road forward and the road closes behind you.",
+      "differentiator": "Space games are about launching away; this one is about who stops at your station on the way.",
       "art_style": "simulator_bright",
-      "map_style": "linear_course"
-    },
-    {
-      "title": "Paint Totems for Spirits 🗿",
-      "scope": "small",
-      "genre": "Creative · Collect",
-      "mechanics": [
-        "Paint / create",
-        "Hatch / gacha"
-      ],
-      "theme": "Jungle / nature",
-      "hook": "Carve a totem pole on your jungle plot and paint each face. The colours and patterns you choose decide which animal spirit comes to live on it.",
-      "core_loop": [
-        "Stack totem blocks on your plot",
-        "Paint each face with unlocked colours and patterns",
-        "Light the totem at dusk to call a spirit",
-        "Spirits give boosts and new paint colours",
-        "Build taller totems for rarer spirits"
-      ],
-      "twist": "Spirits read the whole pole, not one face, so a matching pattern from top to bottom calls legendary spirits. Players visit plots to copy designs that work.",
-      "monetization": [
-        "Paint palette packs",
-        "2x spirit luck",
-        "VIP plot with extra height"
-      ],
-      "retention": [
-        "Daily spirit of the day with a secret pattern",
-        "Weekly best-totem vote",
-        "Seasonal paint colours"
-      ],
-      "why_now": "Paint / create is at 1.59 momentum with 32 new games spread out (high confidence), and Paint + Jungle / nature is an open gap (score 3.86, thin). [🔨] Block Building Sandbox [PLOTS] (28,235 CCU at 37 days) shows players will create on plots; Grow Wings! (25,832 CCU) shows creature collecting on a nature theme.",
-      "inspired_by": [
-        "[🔨] Block Building Sandbox [PLOTS]",
-        "Grow Wings!"
-      ],
-      "differentiator": "Paint games end with a picture; here the picture is the summoning recipe, so creating is how you collect.",
-      "art_style": "stylized",
       "map_style": "plot_base"
     },
     {
-      "title": "Be a Sidekick 🦸",
-      "scope": "medium",
-      "genre": "Action · Hero",
+      "title": "Dig for Meteor Gold ☄️",
+      "scope": "small",
+      "genre": "Simulator · Mining",
       "mechanics": [
-        "Fight / battle",
-        "Hatch / gacha"
+        "Break / mine / dig",
+        "Sell / run a shop"
       ],
-      "theme": "Superheroes / powers",
-      "hook": "You are not the hero. Roll for a famous hero to follow, carry their gear, stop the small villains they miss, and earn your own powers one mission at a time.",
+      "theme": "Space",
+      "hook": "Meteors crash into the map every few minutes. Race to the crater, dig through the rock and grab the space gold inside before other players get there.",
       "core_loop": [
-        "Roll for a hero mentor (common to mythic)",
-        "Follow them into a city zone mission",
-        "Fight minions and save civilians they skip",
-        "Earn power shards from each mission",
-        "Unlock your own powers and a better mentor"
+        "Watch the sky for the next meteor",
+        "Sprint to the crater",
+        "Dig through rock layers to the core",
+        "Sell space gold for upgrades",
+        "Get faster drills and a jetpack to reach craters first"
       ],
-      "twist": "If your hero goes down in a boss fight, you take over the fight. A good save makes you the hero for that zone until another sidekick beats your time.",
+      "twist": "Bigger meteors land farther away and hold more gold, but every player on the server sees them fall too.",
       "monetization": [
-        "Lucky mentor roll pass",
-        "2x power shards",
-        "Speed pass",
-        "VIP hideout"
+        "Faster drill pass",
+        "2x gold",
+        "Meteor tracker radar",
+        "VIP jetpack"
       ],
       "retention": [
-        "Daily boss mission",
-        "Weekly best-save leaderboard",
-        "New mentor banner each update",
+        "Hourly giant meteor event",
+        "Daily gold leaderboard",
+        "Rare meteor types to index",
         "Codes on update days"
       ],
-      "why_now": "\"Be a ___\" titles are rising at 1.5 (up 0.3 this week), led by Be a teacher! (31,042 CCU at 14 days). Superheroes / powers is at 2.4 and Fight + Hatch is the second-biggest pair (8 new games, 883,454 CCU). Caution: Anime Pixel Legends holds 98% of new superhero CCU.",
+      "why_now": "Break / mine / dig is rising at 1.37 (up 0.22 this week) and Space is at 2.18. Money / rich is up 0.44 this week to 1.72, and voxel art is the top rising art style at 2.22. Crash Down a Hill ⛰️ (11,481 CCU) proves break-for-cash, and Throw An Egg Into Space (72,339 CCU) carries space.",
       "inspired_by": [
-        "Be a teacher!",
-        "Destroy Planets for Powers!"
+        "Crash Down a Hill ⛰️",
+        "Throw An Egg Into Space"
       ],
-      "differentiator": "Hero games make you the star; this one starts you in the background and makes earning the spotlight the goal.",
-      "art_style": "anime",
-      "map_style": "zone_progression"
+      "differentiator": "Mining games give you a private quarry; here every ore drop is a server-wide race.",
+      "art_style": "voxel_blocky",
+      "map_style": "open_world"
     },
     {
-      "title": "Sell Haunted Antiques 🏺",
+      "title": "Build a Canopy Town 🌳",
       "scope": "medium",
-      "genre": "Simulator · Horror shop",
+      "genre": "Sandbox · Building",
       "mechanics": [
-        "Sell / run a shop",
-        "Survive"
+        "Paint / create",
+        "Tycoon / base building"
       ],
-      "theme": "Horror",
-      "hook": "Run a creepy antique shop. You buy old items cheap at estate sales and sell them to collectors, but some of them are haunted and wake up after closing time.",
+      "theme": "Jungle / nature",
+      "hook": "Build a town in the tree tops. Link trees with rope bridges, build huts and zip lines, and attract jungle animals that move in and pay rent.",
       "core_loop": [
-        "Buy mystery items at an estate sale",
-        "Clean and price them in your shop",
-        "Sell to collectors by day",
-        "Survive the night when cursed items wake up",
-        "Trap the ghosts and sell them as rare stock"
+        "Claim a group of giant trees",
+        "Build platforms, huts and bridges between them",
+        "Decorate to attract animal tenants",
+        "Collect rent and unlock bigger trees",
+        "Connect your town to friends' towns with zip lines"
       ],
-      "twist": "Haunted items sell for ten times the price, but you only learn which ones are haunted at night. Players gamble on keeping a risky item for one more night.",
+      "twist": "Every few minutes a jungle storm shakes the canopy. Weak bridges snap and tenants leave, so good building matters.",
       "monetization": [
-        "2x sale price pass",
-        "Flashlight and trap upgrades",
-        "VIP back room storage",
-        "Speed pass for cleaning"
+        "Extra build slots",
+        "Premium decor pack",
+        "2x rent",
+        "VIP golden tree"
       ],
       "retention": [
-        "New estate sale every day",
-        "Weekly rarest-ghost leaderboard",
-        "Night events on weekends",
-        "Codes on update days"
+        "Rare animal tenant of the day",
+        "Weekly best town vote",
+        "Seasonal decor",
+        "Offline rent"
       ],
-      "why_now": "Sell / run a shop leads rising mechanics at 2.64. Horror is at 1.34 with 43 new games spread out, and Interiors / corridors maps are at 1.35 (57 new games). Horror Stories [The Hob] (55,577 CCU) and Thrift Off! (41,863 CCU at 21 days) show players want both horror interiors and second-hand shops.",
+      "why_now": "Paint + Jungle / nature is an open gap (score 3.97, thin), Paint / create is at 1.42 and Jungle / nature is up 0.73 this week to 1.66. Voxel art is rising at 2.22. [🔨] Block Building Sandbox [PLOTS] (15,799 CCU) proves plot building and 🌳 Build Outdoor Houses! (4,758 CCU) shows nature builds are live.",
       "inspired_by": [
-        "Horror Stories [The Hob]",
-        "Thrift Off!"
+        "[🔨] Block Building Sandbox [PLOTS]",
+        "🌳 Build Outdoor Houses!"
       ],
-      "differentiator": "Horror games have nothing to sell and shop games have nothing to fear; here the scary stock is the best stock.",
-      "art_style": "stylized",
+      "differentiator": "Build games sit on flat plots; here you build up and across trees, and the weather tests your work.",
+      "art_style": "voxel_blocky",
+      "map_style": "plot_base"
+    },
+    {
+      "title": "Be a Night Painter 🖌️",
+      "scope": "small",
+      "genre": "Horror · Story",
+      "mechanics": [
+        "Paint / create"
+      ],
+      "theme": "Horror",
+      "hook": "You repaint an old hotel at night. Every room should look the same as the photo on your clipboard, and anything that changed is an anomaly you must paint over before it moves.",
+      "core_loop": [
+        "Get the room photo for your shift",
+        "Walk each corridor and compare",
+        "Paint over anything that changed",
+        "Report and survive until dawn",
+        "Unlock new floors and harder nights"
+      ],
+      "twist": "Paint over a real object by mistake and it comes alive. Paint over an anomaly in time and it disappears.",
+      "monetization": [
+        "Night vision goggles",
+        "Extra lives",
+        "Cosmetic brushes and paint colours",
+        "Private server for friends"
+      ],
+      "retention": [
+        "New anomaly each week",
+        "Nights survived leaderboard",
+        "Secret ending hunt",
+        "Co-op night mode"
+      ],
+      "why_now": "Horror is rising at 1.30 across 51 new games, interiors are at 1.31 and \"Be a ___\" titles are at 1.16. [👽] The Last Train [Anomaly] (23,045 CCU) proves the anomaly format and Horror Stories [The Hob] (41,458 CCU) shows horror interiors pull.",
+      "inspired_by": [
+        "[👽] The Last Train [Anomaly]",
+        "Horror Stories [The Hob]"
+      ],
+      "differentiator": "Anomaly games ask you to spot changes; here you fix them with a brush, and a wrong stroke creates a new threat.",
+      "art_style": "dark_gritty",
       "map_style": "interior"
     },
     {
-      "title": "Sell Scrolls to Ninjas 📜",
-      "scope": "large",
-      "genre": "RPG · Shop",
+      "title": "Be a Street Vendor 🌭",
+      "scope": "small",
+      "genre": "Roleplay · Shop",
       "mechanics": [
-        "Sell / run a shop",
-        "Fight / battle",
-        "Hatch / gacha"
+        "Sell / run a shop"
       ],
-      "theme": "Anime",
-      "hook": "Open a scroll shop in a ninja village. Write jutsu scrolls, sell them to ninja clans, and test the best ones yourself in clan battles.",
+      "theme": "Money / rich",
+      "hook": "Push a food cart around a busy city. Find where the crowds are, cook fast, and turn a hot dog cart into a food empire.",
       "core_loop": [
-        "Gather ink and paper in the forest zones",
-        "Write jutsu scrolls with random rarity",
-        "Sell scrolls to ninja NPCs and players",
-        "Use your best scrolls in clan battles",
-        "Unlock new villages and rarer jutsu"
+        "Pick a spot in the city",
+        "Cook and serve customers before they leave",
+        "Drive to the next crowd when it moves",
+        "Upgrade your cart into a truck",
+        "Hire players and open a second cart"
       ],
-      "twist": "Clans that buy your scrolls fight each other, so the clan you supply most wins more and pays you more. Players pick a side to back each week.",
+      "twist": "Crowds move around the city during the day: school rush, office lunch, stadium night. Read the map and drive to the money.",
       "monetization": [
-        "Lucky ink pass",
-        "2x shop income",
-        "VIP shop counter",
-        "Extra scroll storage"
+        "2x tips",
+        "VIP spot by the stadium",
+        "Faster cooking",
+        "Custom cart skins"
       ],
       "retention": [
-        "Weekly clan war with a winner",
-        "Daily rare jutsu recipe",
-        "New village each update",
-        "Codes on update days"
+        "Daily celebrity customer",
+        "Weekly richest vendor board",
+        "Seasonal menu items",
+        "Roleplay jobs for friends"
       ],
-      "why_now": "Anime is at 2.13 momentum and Sell / run a shop at 2.64. Fight + Sell is a live pair (878,330 CCU), and Hatch + Sell is the biggest pair (4 new games, 1,056,133 CCU). Shinobi Origins [UPDATE 1] (21,360 CCU) shows ninja demand; caution, Anime Pixel Legends holds 89% of new anime CCU.",
+      "why_now": "Sell / run a shop leads at 2.58 and Money / rich is up 0.44 this week to 1.72. Race + Roleplay is a hot pair (13 new games, 122,166 CCU). Thrift Off! (47,547 CCU) shows city roleplay selling works and Flip for Profit [X-MAS 🎄] (15,534 CCU) proves buy-sell loops.",
       "inspired_by": [
-        "Anime Pixel Legends",
-        "Shinobi Origins [UPDATE 1]"
+        "Thrift Off!",
+        "Flip for Profit [X-MAS 🎄]"
       ],
-      "differentiator": "Ninja games are pure fighting; here you are the supplier who decides which clan wins.",
-      "art_style": "anime",
-      "map_style": "zone_progression"
+      "differentiator": "Shop games keep you in one store; here you chase crowds across the city in your cart.",
+      "art_style": "stylized",
+      "map_style": "town_roleplay"
     },
     {
-      "title": "Build a Robot Zoo 🤖",
+      "title": "Build a Robot Butler 🤖",
       "scope": "large",
-      "genre": "Tycoon · Creative",
+      "genre": "Tycoon · Creation",
       "mechanics": [
-        "Tycoon / base building",
-        "Paint / create"
+        "Paint / create",
+        "Tycoon / base building"
       ],
       "theme": "Robots / mechs",
-      "hook": "Build a zoo where every animal is a robot you put together. Snap parts into robot lions and metal whales, paint them, and open your gates to paying visitors.",
+      "hook": "Design and build your own robot butler, part by part. Paint it, program its chores, and rent it out to rich houses across the city.",
       "core_loop": [
-        "Collect robot parts from deliveries",
-        "Assemble and paint robot animals",
-        "Place enclosures on your zoo plot",
-        "Earn ticket money from visitors",
-        "Unlock rarer parts and bigger exhibits"
+        "Pick a body, arms and head from your workshop",
+        "Paint and decorate your robot",
+        "Program simple chore routines",
+        "Rent it out to houses for cash",
+        "Unlock rarer parts and build a robot fleet"
       ],
-      "twist": "Visitors rate each robot animal for style, and high-rated designs can be shared so other players build copies. Every copy pays the creator a small fee.",
+      "twist": "Houses rate your robot after each job. A five-star robot gets famous and earns more, but a messy one breaks something and costs you.",
       "monetization": [
-        "VIP gate with 2x tickets",
-        "Rare part crates",
-        "Speed build pass",
-        "Extra zoo land"
+        "2x rent",
+        "Rare part crate",
+        "Extra workshop space",
+        "VIP paint colours"
       ],
       "retention": [
-        "Daily part delivery",
-        "Weekly most-visited zoo leaderboard",
-        "Themed exhibit events",
-        "Codes on update days"
+        "Daily rich client request",
+        "Weekly best robot vote",
+        "Seasonal parts",
+        "Offline rent"
       ],
-      "why_now": "\"Build a ___\" titles are at 1.42 momentum and up 0.67 this week, led by Build an AI (71,539 CCU at 36 days). Paint + Robots / mechs is an open gap (score 3.41), Robots / mechs is at 1.44 with 10 new games spread out, and Tycoon / base building is at 1.22 (90 new games).",
+      "why_now": "Paint + Robots / mechs is an open gap (score 2.75), Robots / mechs is at 1.41 across 10 new games and \"Build a ___\" is up 0.49 this week to 1.33. Build an AI (46,169 CCU) proves build-a tech tycoons and [UPD 2] Break Apart: Mech Battles (6,291 CCU) shows robot building pulls.",
       "inspired_by": [
         "Build an AI",
-        "Build Your WaterPark [🎁]"
+        "[UPD 2] Break Apart: Mech Battles"
       ],
-      "differentiator": "Zoo tycoons place animals from a menu; here you design each animal, and good designs earn from other players.",
-      "art_style": "stylized",
-      "map_style": "plot_base"
-    },
-    {
-      "title": "Build a Storm Machine ⛈️",
-      "scope": "medium",
-      "genre": "Simulator · Farming",
-      "mechanics": [
-        "Tycoon / base building",
-        "Grow / farm"
-      ],
-      "theme": "Disaster / weather",
-      "hook": "Build a weather machine next to your farm. Rain makes crops grow, lightning gives them mutations, and tornadoes pull rare seeds in from other plots.",
-      "core_loop": [
-        "Plant seeds on your farm plot",
-        "Build and upgrade your storm machine",
-        "Brew storms to grow and mutate crops",
-        "Sell mutated crops for cash",
-        "Unlock stronger storms and rarer seeds"
-      ],
-      "twist": "Storms spill over the fence, so your tornado can steal from a neighbour's field or wreck it. Players build lightning rods and walls to protect their crops.",
-      "monetization": [
-        "2x mutation chance",
-        "Auto-harvest pass",
-        "VIP storm with extra size",
-        "Seed storage"
-      ],
-      "retention": [
-        "Daily storm forecast with a bonus seed",
-        "Weekly biggest-crop leaderboard",
-        "Limited storm events",
-        "Codes on update days"
-      ],
-      "why_now": "Grow + Disaster / weather is an open gap (score 2.99, thin). Disaster / weather is at 1.67, Grow / farm at 1.51 and \"Build a ___\" titles at 1.42 (up 0.67). Chop a Tree and Grow an Egg [🎄] (171,713 CCU at 46 days) and [🎄] Grow a Garden 🌶️ show farming still pulls; caution, Grow / farm momentum is down 0.17 this week.",
-      "inspired_by": [
-        "Chop a Tree and Grow an Egg [🎄]",
-        "[🎄] Grow a Garden 🌶️"
-      ],
-      "differentiator": "Farm games wait for weather; here you make the weather, and it can hit your neighbours.",
+      "differentiator": "Robot games are about fighting; here your design has to do a job, and customers judge it.",
       "art_style": "simulator_bright",
       "map_style": "plot_base"
-    },
-    {
-      "title": "Shatter Icicles for Eggs 🧊",
-      "scope": "small",
-      "genre": "Simulator · Clicker",
-      "mechanics": [
-        "Hit / swing / launch",
-        "Hatch / gacha"
-      ],
-      "theme": "Seasonal / holiday",
-      "hook": "Giant icicles hang across a frozen valley, each with an egg frozen inside. Swing your hammer to shatter them and catch the egg before it hits the ground.",
-      "core_loop": [
-        "Swing at icicles to crack them",
-        "Catch the falling egg",
-        "Hatch eggs into ice pets",
-        "Pets boost hammer power and luck",
-        "Unlock colder zones with bigger icicles"
-      ],
-      "twist": "Hit an icicle too hard and the egg cracks on the way down. Players learn the right power for each size to get the rare eggs out whole.",
-      "monetization": [
-        "2x hammer power",
-        "Lucky egg pass",
-        "Speed pass",
-        "Pet storage"
-      ],
-      "retention": [
-        "Daily giant icicle boss",
-        "Weekly rarest-pet leaderboard",
-        "Limited winter egg",
-        "Codes on update days"
-      ],
-      "why_now": "Hit / swing / launch is at 1.88 momentum and Hatch / gacha at 1.4 (up 0.28 this week). Hatch + Hit is a live pair (7 new games, 113,153 CCU). The \"___ for ___\" title is rising at 2.15. Throw An Egg Into Space (106,702 CCU at 40 days) shows egg launches work; caution, Hit / swing momentum is down 0.30 this week.",
-      "inspired_by": [
-        "Throw An Egg Into Space",
-        "[2x WEEKEND] Fish for Secret Animals!"
-      ],
-      "differentiator": "Most hit games reward the hardest swing; here a careful swing wins the rare egg.",
-      "art_style": "simulator_bright",
-      "map_style": "zone_progression"
     }
   ]
 }
