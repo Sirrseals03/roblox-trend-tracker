@@ -87,7 +87,7 @@
 
 - Ragdoll Prison (MULTIPLAYER): 0 → 31,496 CCU
 - Thrift Off!: 0 → 29,705 CCU
-- [🎄] Real Plane Damage [CRASH PHYSICS]: 0 → 28,476 CCU
+- Real Plane Damage [CRASH PHYSICS]: 0 → 28,476 CCU
 - Horror One Block [GUNS]: 0 → 27,404 CCU
 - [RELEASE] Reverse Tower Defense: 0 → 26,773 CCU
 - [REPORT CARDS] Be a teacher!: 0 → 26,650 CCU
