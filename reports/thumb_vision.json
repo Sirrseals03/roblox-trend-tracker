@@ -1,50 +1,54 @@
 {
   "niches": {
     "mechanic:break_mine": {
-      "art_style": "Stylized cartoon with heavy VFX (~7/12); voxel blocky (3/12).",
+      "art_style": "Bright stylized renders and voxel blocky art split most of the niche; one or two dark/gritty.",
       "avoid": [
-        "Plain static characters with no impact",
-        "Muted colours that hide the sparks"
+        "Dark low-contrast scenes",
+        "Crowded multi-character shots"
       ],
-      "date": "2026-12-19",
-      "direction": "Icon: a giant drill or fist striking glowing rock, sparks flying toward the viewer. Thumbnail: the avatar driving the machine into a huge target with debris filling the frame.",
+      "date": "2026-12-22",
+      "direction": "Icon: a gloved hand or avatar smashing into a block with chunks flying on a clear background. Thumbnail: a cutaway showing the dig going down to a glowing chest or fossil.",
       "do": [
-        "Show a huge drill or tool biting into the material with orange sparks",
-        "Fill the frame with debris and glow",
-        "Make the target big (planet, wall, core)",
-        "Logo small in a corner"
+        "Show the tool hitting the material with flying chunks",
+        "Use a clear sky or white backdrop for contrast",
+        "Hint at a hidden reward under the ground",
+        "Keep one subject per icon"
       ],
       "icon_patterns": [
         {
           "count": "5/12",
-          "pattern": "Big drilling/destroying machine or weapon with glowing orange sparks"
+          "pattern": "destruction debris, sparks or explosion"
         },
         {
           "count": "3/12",
-          "pattern": "Voxel/blocky Minecraft-like avatar"
+          "pattern": "voxel/Minecraft-like blocky art"
+        },
+        {
+          "count": "6/12",
+          "pattern": "bright blue sky background"
         },
         {
           "count": "4/12",
-          "pattern": "Single character head/face close-up"
+          "pattern": "holiday Santa hats or snow"
         }
       ],
-      "members_hash": "311217ebf9",
-      "newcomer_shift": "New games go bigger in scale (punching a whole planet, mech battles) and add realistic first-person shooting.",
+      "members_hash": "ce887db394",
+      "newcomer_shift": "NEW games use plain white backgrounds with one bold prop (gun, fossil, item grid) and simpler compositions.",
       "source": "vision",
-      "summary": "Break/mine games lead with a powerful tool or machine mid-destruction, glowing sparks and debris everywhere.",
-      "text_usage": "Mainly logos; little headline text.",
+      "summary": "Break and dig games mix explosive destruction shots with blocky voxel scenes; bright skies and debris dominate.",
+      "text_usage": "Logo-style titles on about half; few numbers.",
       "thumbnail_patterns": [
         {
-          "count": "6/12",
-          "pattern": "Explosions, fire or debris flying from the break point"
+          "count": "5/12",
+          "pattern": "tool or vehicle actively smashing or drilling"
+        },
+        {
+          "count": "2/12",
+          "pattern": "mystery box or ??? reward"
         },
         {
           "count": "5/12",
-          "pattern": "Mechanical drill/mech/vehicle as the hero object"
-        },
-        {
-          "count": "5/12",
-          "pattern": "Game logo in a corner"
+          "pattern": "big title logo text"
         }
       ]
     },
@@ -341,56 +345,48 @@
       ]
     },
     "mechanic:forge_craft": {
-      "art_style": "Mixed: dark/realistic ~6/12, bright/stylized ~6/12.",
+      "art_style": "Mixed: stylized renders and dark/gritty scenes roughly even; one realistic survival game.",
       "avoid": [
-        "Murky unreadable dark scenes"
+        "Muddy dark scenes with no focal point"
       ],
-      "date": "2026-12-21",
-      "direction": "Icon: a character holding a freshly forged glowing item. Thumbnail: the item formula (A + B = C) next to the character with dramatic lighting.",
+      "date": "2026-12-22",
+      "direction": "Icon: a close-up avatar with a glowing crafted item and two element tiles. Thumbnail: the crafting moment with the result bursting out.",
       "do": [
-        "Show the crafted result glowing",
-        "Use a '+' formula if combining",
-        "Keep one strong character"
+        "Show the craft result glowing in the character's hands",
+        "Use a fire-plus-water recipe style combo cue",
+        "Keep lighting dramatic but readable"
       ],
       "icon_patterns": [
         {
-          "count": "8/12",
-          "pattern": "Single character portrait"
-        },
-        {
-          "count": "6/12",
-          "pattern": "Dark backgrounds"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Christmas touches"
-        },
-        {
-          "count": "2/12",
-          "pattern": "Glowing elemental effects"
-        }
-      ],
-      "members_hash": "d97fc97abd",
-      "newcomer_shift": "NEW games try fantasy open-world MMO screenshots and first-person building against disasters.",
-      "source": "vision",
-      "summary": "Forge/craft games are visually split: anime power-combining and bright gadgets vs dark realistic hideout/horror art.",
-      "text_usage": "Logos on most; little other text.",
-      "thumbnail_patterns": [
-        {
-          "count": "1/12",
-          "pattern": "Combining two powers/items with a '+'"
+          "count": "5/12",
+          "pattern": "Santa hat or Christmas decoration"
         },
         {
           "count": "5/12",
-          "pattern": "Dark cinematic realistic scenes"
+          "pattern": "dark or night-time setting"
+        },
+        {
+          "count": "6/12",
+          "pattern": "single character close-up"
+        }
+      ],
+      "members_hash": "9d940494a2",
+      "newcomer_shift": "NEW crafting games are survival-style (wave defence, open world, zombie sniping) with realistic lighting.",
+      "source": "vision",
+      "summary": "Craft games are visually mixed: some bright element-combo icons, many dark atmospheric scenes and holiday versions.",
+      "text_usage": "Mostly logo text; few numbers.",
+      "thumbnail_patterns": [
+        {
+          "count": "5/12",
+          "pattern": "atmospheric lit scene (cabin, forest, city)"
         },
         {
           "count": "1/12",
-          "pattern": "Mystery box '?'"
+          "pattern": "element/recipe icons combined with +"
         },
         {
-          "count": "2/12",
-          "pattern": "First-person tool hands"
+          "count": "1/12",
+          "pattern": "mystery box or hidden reward"
         }
       ]
     },
@@ -450,114 +446,106 @@
       ]
     },
     "mechanic:hatch_gacha": {
-      "art_style": "Bright simulator style dominates (~9/12); anime in 1, dark in 1.",
+      "art_style": "Bright simulator/stylized renders dominate (about 10/12), with anime and dark Sol's RNG outliers.",
       "avoid": [
         "Muted colours",
-        "Several eggs of equal size competing"
+        "More than one focal egg"
       ],
-      "date": "2026-12-21",
-      "direction": "Icon: a glowing rare egg next to a startled noob on a bright sky. Thumbnail: a giant creature, the glowing egg, a red arrow and a big '$/s' number.",
+      "date": "2026-12-22",
+      "direction": "Icon: a glowing rainbow egg held by a shocked avatar on a bright background. Thumbnail: the avatar carrying a huge egg with a red arrow and a giant $/s value.",
       "do": [
-        "Make the egg glow and fill a third of the frame",
-        "Show a huge income-per-second number",
-        "Point a red arrow at the player or egg",
-        "Put a giant creature behind a small noob"
+        "Put the rarest glowing egg in the centre",
+        "Add a giant per-second value",
+        "Use a red arrow from player to reward",
+        "Hyper-saturated background"
       ],
       "icon_patterns": [
         {
-          "count": "7/12",
-          "pattern": "Egg or rare creature as main subject"
-        },
-        {
-          "count": "7/12",
-          "pattern": "Classic noob/bacon character beside it"
-        },
-        {
           "count": "8/12",
-          "pattern": "Bright saturated colours with glow"
+          "pattern": "egg or creature as hero object"
         },
         {
           "count": "5/12",
-          "pattern": "Christmas hats / snow"
+          "pattern": "avatar with shocked face beside the egg"
+        },
+        {
+          "count": "5/12",
+          "pattern": "rainbow, glowing or galaxy egg effects"
+        },
+        {
+          "count": "2/12",
+          "pattern": "UPDATE / hourglass banner"
         }
       ],
-      "members_hash": "5edf5dddf3",
-      "newcomer_shift": "NEW games use 'steal with gadget' gimmicks (spider arms, phone) and water/flood scenes with arrows.",
+      "members_hash": "846b9130ae",
+      "newcomer_shift": "NEW games add dinosaurs, mounts and silly physics (rubber arms, water buckets) to the egg pitch.",
       "source": "vision",
-      "summary": "Hatch/gacha leaders show a glowing egg or rare creature next to a Roblox noob, with big rarity/income numbers on bright backgrounds.",
-      "text_usage": "Income numbers ($89,121Sp/s) and short callouts (YOU!, SECRET) used heavily.",
+      "summary": "Hatch games lead with a glowing egg or creature and huge per-second values on hyper-saturated backgrounds.",
+      "text_usage": "Huge numbers ($98,212B/s), creature names, YOU! callouts and UPDATE banners.",
       "thumbnail_patterns": [
         {
-          "count": "4/12",
-          "pattern": "Glowing egg with income number ($/s)"
-        },
-        {
           "count": "3/12",
-          "pattern": "Red arrow or 'YOU!' callout"
+          "pattern": "big $ per-second value text"
         },
         {
           "count": "4/12",
-          "pattern": "Big creature (T-rex, dragon) dwarfing the player"
+          "pattern": "red arrow pointing at the egg/creature"
         },
         {
-          "count": "3/12",
-          "pattern": "Mystery '?'"
+          "count": "2/12",
+          "pattern": "YOU! label on the player"
         }
       ]
     },
     "mechanic:hit_swing": {
-      "art_style": "Stylized bright cartoon renders dominate (~10/12); a few realistic vehicle/physics shots.",
+      "art_style": "Bright stylized cartoon renders dominate (about 10/12); a couple of moody anime or dark looks.",
       "avoid": [
-        "Static poses with no action",
+        "Static standing poses",
         "Dark backgrounds that hide the motion"
       ],
-      "date": "2026-12-21",
-      "direction": "Icon: a shocked character face at the instant of impact on a bright sky. Thumbnail: a full-body launch or hit with a visible trajectory arc and debris.",
+      "date": "2026-12-22",
+      "direction": "Icon: tight crop of the avatar mid-swing with an object flying off-frame and a shocked face. Thumbnail: a long glowing arc from the player to a far-off target with a big distance or reward number.",
       "do": [
-        "Freeze the moment of impact",
-        "Show the victim's shocked face large",
-        "Use an arc or trail to show the launch",
-        "Keep the sky bright blue"
+        "Freeze the exact moment of impact or release",
+        "Draw a bright arc or trail to show distance",
+        "Give the target a funny, exaggerated reaction",
+        "Keep text to one mystery or value cue"
       ],
       "icon_patterns": [
         {
-          "count": "9/12",
-          "pattern": "Single character or face close-up"
+          "count": "7/12",
+          "pattern": "character mid-swing, throw or punch"
         },
         {
           "count": "6/12",
-          "pattern": "Clear blue sky / outdoor bright background"
+          "pattern": "exaggerated shocked or pained face"
         },
         {
-          "count": "5/12",
-          "pattern": "Shocked or pained facial expression"
+          "count": "6/12",
+          "pattern": "bright blue sky or flat colour background"
         },
         {
-          "count": "3/12",
-          "pattern": "Santa hats / snow"
+          "count": "4/12",
+          "pattern": "Christmas costume elements"
         }
       ],
-      "members_hash": "51a083b41b",
-      "newcomer_shift": "NEW games add licensed-feeling fight-club styling, cute anime cat character, and realistic car-crash renders.",
+      "members_hash": "2122def0c4",
+      "newcomer_shift": "NEW games go for niche characters and settings (cat-maid, jazz band, MMA belt, restaurant) instead of generic noobs.",
       "source": "vision",
-      "summary": "Hit/launch games show a character being hit or launching something mid-impact, usually bright outdoor skies, with ragdoll bodies front and centre.",
-      "text_usage": "Light: a title logo on some, '???' or giant $ numbers on 3.",
+      "summary": "Hit and launch games show a character mid-action with a strong motion arc or impact, mostly bright stylized renders with comic expressions.",
+      "text_usage": "Mostly little text; when present it is a mystery cue (???) or a huge value like $1,000,000,000,000.",
       "thumbnail_patterns": [
         {
-          "count": "9/12",
-          "pattern": "Mid-impact action: punch, throw, fling, crash"
+          "count": "6/12",
+          "pattern": "motion arc, trail or impact burst showing the launch"
         },
         {
           "count": "4/12",
-          "pattern": "Motion arcs or speed lines showing trajectory"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Ragdoll/plain mannequin bodies"
+          "pattern": "ragdoll body flying or crumpling"
         },
         {
           "count": "3/12",
-          "pattern": "Mystery '?' or huge number hook"
+          "pattern": "big value text or ??? mystery cue"
         }
       ]
     },
@@ -660,57 +648,50 @@
       ]
     },
     "mechanic:paint_create": {
-      "art_style": "Mixed: ~5/12 voxel/bright, ~5/12 realistic or dark, rest stylized.",
+      "art_style": "Stylized bright renders lead (about 8/12); a few realistic or dark scenes (desert car, hideout).",
       "avoid": [
-        "Empty plots with nothing built",
-        "Tiny unreadable objects"
+        "Generic avatar standing with no creation",
+        "Too many small props"
       ],
-      "date": "2026-12-21",
-      "direction": "Icon: the signature build or tool held in first-person hands on a bright background. Thumbnail: a satisfying finished creation (or its destruction) filling the frame with a short label.",
+      "date": "2026-12-22",
+      "direction": "Icon: the finished creation or a ragdoll dummy reacting to it on a flat bright background. Thumbnail: a noob/pro split or a satisfying physics moment.",
       "do": [
-        "Show the finished creation or the destruction result",
-        "Use first-person hands to show the tool",
-        "Keep text to a 1-3 word label"
+        "Show the creation itself large and clear",
+        "Use a before/after split when building",
+        "Add a physics moment if objects can break",
+        "Keep the background simple"
       ],
       "icon_patterns": [
         {
-          "count": "6/12",
-          "pattern": "Build or object as subject, not just a character"
-        },
-        {
-          "count": "2/12",
-          "pattern": "Hourglass 'NOW' release placeholder"
+          "count": "4/12",
+          "pattern": "white or plain ragdoll dummy figure"
         },
         {
           "count": "3/12",
-          "pattern": "Santa hats / snow"
+          "pattern": "building or house showcase"
         },
         {
           "count": "5/12",
-          "pattern": "Bright blue sky backdrop"
+          "pattern": "bright green or blue background"
         }
       ],
-      "members_hash": "3939e17786",
-      "newcomer_shift": "NEW games use first-person hands with weapons/tools and realistic ragdoll physics; one pixel-sand game.",
+      "members_hash": "0712c92ac1",
+      "newcomer_shift": "NEW games push physics sandboxes and pixel-sand satisfaction instead of house building.",
       "source": "vision",
-      "summary": "Create/sandbox games show the build or destruction result itself, mixing bright voxel builds with realistic ragdoll/crash renders.",
-      "text_usage": "Short logo words (HIDEOUT, NOOB/PRO, MY GUN STORE, SO SATISFYING).",
+      "summary": "Create and sandbox games lean on ragdoll avatars and build showcases; bright greens and blues with clean compositions.",
+      "text_usage": "Short logos and labels (NOOB/PRO, SO SATISFYING); little else.",
       "thumbnail_patterns": [
         {
+          "count": "2/12",
+          "pattern": "noob vs pro or before/after build split"
+        },
+        {
           "count": "5/12",
-          "pattern": "Finished build or scene shown large"
+          "pattern": "physics chaos: crashes, flying bodies, glass breaking"
         },
         {
           "count": "4/12",
-          "pattern": "Weapons or tools pointed at a ragdoll target"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Realistic lighting/physics shots"
-        },
-        {
-          "count": "1/12",
-          "pattern": "Before/after or comparison split"
+          "pattern": "title logo text in corner"
         }
       ]
     },
@@ -955,58 +936,58 @@
       ]
     },
     "mechanic:sell_shop": {
-      "art_style": "Stylized bright simulator cartoon in ~8/12; 3/12 dark/realistic horror-style.",
+      "art_style": "Mostly polished stylized 3D renders of Roblox avatars (about 8/12); a few dark/gritty or anime outliers.",
       "avoid": [
-        "Busy collages with many tiny items",
-        "Long titles on the icon"
+        "Busy collages with no clear subject",
+        "Small unreadable text"
       ],
-      "date": "2026-12-21",
-      "direction": "Icon: a close-up character holding the signature product with a big expression on a bright solid colour. Thumbnail: the character working inside a cozy, well-lit shop interior with a money or star-rating cue.",
+      "date": "2026-12-22",
+      "direction": "Icon: one stylized avatar close-up with a shocked or proud face holding the product, on a flat bright background. Thumbnail: the avatar inside the shop with a before/after or star-rating cue and one short bold word.",
       "do": [
-        "Put one character close up holding the product or tool",
-        "Use a strong face (grin or angry) readable at icon size",
-        "Show the shop interior or the product shelf behind them",
-        "Add one small money or rating cue"
+        "Show one avatar holding or presenting the item being sold",
+        "Use a bright solid background behind the character",
+        "Add a visible result cue: stars, cash bag or EQUIP button",
+        "Include a seasonal hat while the holiday event runs"
       ],
       "icon_patterns": [
         {
           "count": "8/12",
-          "pattern": "Single Roblox character close-up as hero subject"
+          "pattern": "single Roblox character close-up or half-body as the main subject"
         },
         {
           "count": "6/12",
-          "pattern": "Bright saturated background (green, purple, pink)"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Christmas/Santa hat or snow touch"
+          "pattern": "bright saturated solid or gradient background (blue, green, purple)"
         },
         {
           "count": "3/12",
-          "pattern": "Money/cash props (bills, money bag)"
+          "pattern": "Christmas elements (Santa hat, snow, lights) added"
+        },
+        {
+          "count": "4/12",
+          "pattern": "game title text baked into the icon"
         }
       ],
-      "members_hash": "2a4027c4b7",
-      "newcomer_shift": "NEW games lean cozy pastel interiors (dorm, K-pop shop) and dark horror cryptid art instead of flat green backgrounds.",
+      "members_hash": "681e65cc6c",
+      "newcomer_shift": "New games lean on cozy before/after interiors (dorm room makeover) and atmospheric dark scenes rather than loud simulator colour.",
       "source": "vision",
-      "summary": "Shop games lead with one expressive character holding or doing the core job, on bright flat backgrounds, with seasonal dark-horror outliers.",
-      "text_usage": "Mostly minimal: a short game name or one word (EQUIP, SNEAKY THIEF); big text only on a few.",
+      "summary": "Shop and sell games lead with one expressive Roblox character next to the product or reward, on bright saturated backgrounds, with seasonal Santa hats layered on.",
+      "text_usage": "Title text on about a third of icons; thumbnails use short words like EQUIP, Egg SECRET or the game name, plus star ratings.",
       "thumbnail_patterns": [
         {
           "count": "6/12",
-          "pattern": "Character mid-action with the shop tool or product in hand"
+          "pattern": "character shown interacting with the item or space being sold/decorated"
         },
         {
-          "count": "5/12",
-          "pattern": "Strong exaggerated facial expression (grin, anger, shock)"
+          "count": "8/12",
+          "pattern": "glossy stylized 3D render rather than in-game capture"
         },
         {
-          "count": "5/12",
-          "pattern": "Interior room scene as backdrop"
+          "count": "4/12",
+          "pattern": "large title text in bold outlined font"
         },
         {
-          "count": "2/12",
-          "pattern": "Star rating or UI element as a hook"
+          "count": "3/12",
+          "pattern": "cozy interior scene (room, shop, house)"
         }
       ]
     },
@@ -1205,107 +1186,100 @@
       ]
     },
     "mechanic:trade": {
-      "art_style": "Stylized bright cartoon on ~8/12 with a few dark/gritty.",
+      "art_style": "Stylized bright renders lead (about 9/12); some anime and dark looks.",
       "avoid": [
-        "Generic scenes with no item"
+        "Hiding the item behind the character"
       ],
-      "date": "2026-12-20",
-      "direction": "Icon: one glowing mythic collectible with a rarity tag. Thumbnail: a full collection binder or display with the rare item highlighted.",
+      "date": "2026-12-22",
+      "direction": "Icon: one glowing rare collectible with a sparkle frame. Thumbnail: a shocked avatar beside a glowing limited item with ONLY X LEFT text.",
       "do": [
-        "Show the rarest collectible large with sparkles",
-        "Add a rarity label",
-        "Use a binder or display to show collection depth"
+        "Make the collectible huge and glowing",
+        "Add one scarcity or rarity word",
+        "Show a full binder to sell collecting"
       ],
       "icon_patterns": [
         {
-          "count": "6/12",
-          "pattern": "The collectible item as hero"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Character holding or showing the item"
-        },
-        {
           "count": "7/12",
-          "pattern": "Bright saturated backgrounds"
+          "pattern": "collectible item as hero (card, gem, weapon skin, tag)"
+        },
+        {
+          "count": "6/12",
+          "pattern": "glowing or sparkle effects"
+        },
+        {
+          "count": "5/12",
+          "pattern": "avatar holding or showing the item"
+        }
+      ],
+      "members_hash": "75d02c3d8e",
+      "newcomer_shift": "NEW trading games sell scarcity: limited-count cards, rare usernames, binder collections.",
+      "source": "vision",
+      "summary": "Trading games feature the collectible itself (cards, gems, skins, usernames) with glow and rarity cues.",
+      "text_usage": "Rarity and scarcity words: MYTHIC, ONLY 35 OF EACH, secret odds.",
+      "thumbnail_patterns": [
+        {
+          "count": "2/12",
+          "pattern": "collection grid or binder of items"
         },
         {
           "count": "3/12",
-          "pattern": "Rarity sparkle or tag"
-        }
-      ],
-      "members_hash": "2df7824019",
-      "newcomer_shift": "NEW games show binders of cards, usernames as loot and football upgrades.",
-      "source": "vision",
-      "summary": "Trading games show the collectible itself (card, gun, username, item) with rarity glow.",
-      "text_usage": "Short names, rarity labels (MYTHIC) and per-second values.",
-      "thumbnail_patterns": [
-        {
-          "count": "5/12",
-          "pattern": "Item close-up with rarity effects"
+          "pattern": "scarcity text (ONLY 35 OF EACH, MYTHIC)"
         },
         {
-          "count": "2/12",
-          "pattern": "Noob vs Pro or upgrade arrow"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Logo corner"
+          "count": "1/12",
+          "pattern": "noob vs pro split"
         }
       ]
     },
     "mechanic:tycoon_build": {
-      "art_style": "Bright/stylized ~7/12, voxel ~4/12, realistic 1-2.",
+      "art_style": "Bright stylized and voxel blocky styles split the niche; realistic for driving.",
       "avoid": [
-        "Interior-only shots that hide the base",
-        "Dark lighting"
+        "Dark interiors",
+        "Tiny buildings lost in a wide shot"
       ],
-      "date": "2026-12-21",
-      "direction": "Icon: a striking finished base with a character placing the last piece. Thumbnail: a wide shot of the base growing on its plot under a bright sky.",
+      "date": "2026-12-22",
+      "direction": "Icon: a cute mascot or first-person hand with the business or building front and centre. Thumbnail: the finished base shown large with a short goal phrase.",
       "do": [
-        "Show the base big and detailed",
-        "Use a cursor/hand to show you build it",
-        "Bright blue sky"
+        "Make the built object the hero",
+        "Show progress: half-built vs finished",
+        "Use a first-person hand to invite play",
+        "Bright daylight sky"
       ],
       "icon_patterns": [
         {
-          "count": "8/12",
-          "pattern": "Building/base/vehicle as subject"
+          "count": "7/12",
+          "pattern": "the built product or business as the subject"
         },
         {
-          "count": "6/12",
-          "pattern": "Bright blue sky"
+          "count": "8/12",
+          "pattern": "bright clean background"
+        },
+        {
+          "count": "3/12",
+          "pattern": "first-person hand or cursor interacting"
         },
         {
           "count": "4/12",
-          "pattern": "Voxel/Minecraft-like blocks"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Santa hat"
+          "pattern": "voxel/Minecraft-like build look"
         }
       ],
-      "members_hash": "e33d979e10",
-      "newcomer_shift": "NEW games favour voxel battle/bed-wars and waterpark builds, plus realistic destruction.",
+      "members_hash": "dc11c31507",
+      "newcomer_shift": "NEW tycoon-likes are voxel house building and demolition, with first-person views.",
       "source": "vision",
-      "summary": "Tycoon/build games show the base or the thing being built, often voxel or bright, with a character working on it.",
-      "text_usage": "Big bold titles on a few (BED WARS, BUILD AN ARMY!).",
+      "summary": "Tycoon games show the thing you build or earn (bakery, cars, house, army) in bright, clean renders, often with a first-person hand.",
+      "text_usage": "Logo titles on about a third; short calls to action.",
       "thumbnail_patterns": [
         {
-          "count": "7/12",
-          "pattern": "The build shown in progress or finished"
+          "count": "6/12",
+          "pattern": "large showcase of the finished build"
         },
         {
-          "count": "3/12",
-          "pattern": "Hand/cursor pointing at placing piece"
+          "count": "4/12",
+          "pattern": "title logo or BUILD AN ARMY style text"
         },
         {
           "count": "2/12",
-          "pattern": "Army or crowd of units"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Big title text"
+          "pattern": "crowd or mass of units"
         }
       ]
     },
