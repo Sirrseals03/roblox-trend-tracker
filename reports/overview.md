@@ -1,94 +1,94 @@
-# Market overview — through 2026-12-20
+# Market overview — through 2026-12-21
 
 ## Last 7 days
 
-7 days of data · whole market (same games) -6% · 8,963,584,742 visits · 3 new games launched, holding 0.1% of CCU
+7 days of data · whole market (same games) +2% · 9,869,221,862 visits · 6 new games launched, holding 0.2% of CCU
 
 ### Genres (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| RPG | +28% | | Party & Casual | -23% |
-| Entertainment | +5% | | Roleplay & Avatar Sim | -17% |
-| Adventure | +2% | | Sports & Racing | -16% |
-| Obby & Platformer | +1% | | Strategy | -11% |
-| Shooter | -2% | | Action | -10% |
-|  |  | | Puzzle | -9% |
+| RPG | +24% | | Party & Casual | -9% |
+| Entertainment | +23% | | Strategy | -8% |
+| Shopping | +13% | | Simulation | -4% |
+| Adventure | +11% | | Roleplay & Avatar Sim | -1% |
+| Puzzle | +9% | | Sports & Racing | -1% |
+| Shooter | +7% | |  |  |
 
 ### Mechanics (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Sell / run a shop | +57% | | Raise / pet care | -35% |
-| Hatch / gacha | +15% | | Tower defense | -21% |
-| Grow / farm | +11% | | Roleplay / life sim | -18% |
-| Fight / battle | +11% | | Paint / create | -18% |
-| Shooter | +8% | | Break / mine / dig | -17% |
-| Dice / cards | -1% | | +1 stat per action | -16% |
+| Sell / run a shop | +46% | | Tower defense | -19% |
+| Shooter | +22% | | Break / mine / dig | -14% |
+| Grow / farm | +22% | | Raise / pet care | -14% |
+| Fight / battle | +14% | | Merge / fuse | -12% |
+| Quiz / guess | +13% | | Paint / create | -12% |
+| Hatch / gacha | +11% | | Forge / craft | -12% |
 
 ### Themes (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Superheroes / powers | +54% | | Fantasy / medieval | -20% |
-| Anime | +39% | | Stones / rocks / ores | -18% |
-| Brainrot | +25% | | Toys / plush | -17% |
-| Space | +16% | | Jungle / nature | -17% |
-| Ice / fire / elements | +11% | | Animals | -15% |
-| Music / dance | +6% | | Sports | -15% |
+| Superheroes / powers | +40% | | Toys / plush | -22% |
+| Ancient / pyramids | +31% | | Fantasy / medieval | -13% |
+| Anime | +31% | | Ocean / pirates | -9% |
+| Prison / police | +27% | | Robots / mechs | -9% |
+| Music / dance | +24% | | Stones / rocks / ores | -8% |
+| Brainrot | +23% | | Jungle / nature | -8% |
 
 ### New games gaining the most (30 days old or less)
 
-- Ragdoll Prison (MULTIPLAYER): 0 → 27,213 CCU
-- [🎄] Real Plane Damage [CRASH PHYSICS]: 6,732 → 25,703 CCU
-- [RELEASE] Reverse Tower Defense: 0 → 18,102 CCU
-- Thrift Off!: 0 → 17,169 CCU
-- [UPD] Be a teacher!: 0 → 16,919 CCU
-- Siren: INVASION: 0 → 16,827 CCU
+- Thrift Off!: 0 → 28,237 CCU
+- Ragdoll Prison (MULTIPLAYER): 6,375 → 30,309 CCU
+- [RELEASE] Reverse Tower Defense: 0 → 23,328 CCU
+- Siren: INVASION: 0 → 22,064 CCU
+- [REPORT CARDS] Be a teacher!: 0 → 21,663 CCU
+- Build Your Dreams! 🔨: 0 → 17,551 CCU
 
 ## Last 30 days
 
-30 days of data · whole market (same games) -19% · 35,229,876,571 visits · 147 new games launched, holding 5.0% of CCU
+30 days of data · whole market (same games) -16% · 35,279,869,463 visits · 145 new games launched, holding 5.0% of CCU
 
 ### Genres (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Roleplay & Avatar Sim | -1% | | Puzzle | -34% |
-| Shooter | -1% | | Simulation | -29% |
-| Social | -6% | | Sports & Racing | -24% |
-| Shopping | -9% | | Party & Casual | -24% |
-| Action | -14% | | Entertainment | -21% |
-| Adventure | -15% | |  |  |
+| Roleplay & Avatar Sim | +2% | | Simulation | -29% |
+| Shooter | +1% | | Puzzle | -25% |
+| Shopping | -1% | | Party & Casual | -20% |
+| Social | -1% | | Strategy | -18% |
+| Survival | -7% | |  |  |
+| Action | -9% | |  |  |
 
 ### Mechanics (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Raise / pet care | +7% | | Hit / swing / launch | -53% |
-| Shooter | +4% | | Sell / run a shop | -46% |
-| Fishing | +1% | | Paint / create | -38% |
-| Cook / serve | -4% | | Break / mine / dig | -38% |
-| Clicker / tap | -6% | | +1 stat per action | -36% |
-| Steal / raid | -9% | | Collect / index | -33% |
+| Shooter | +11% | | Hit / swing / launch | -51% |
+| Raise / pet care | +1% | | Sell / run a shop | -44% |
+| Fishing | -1% | | Break / mine / dig | -38% |
+| Cook / serve | -4% | | Paint / create | -37% |
+| Dress / style | -4% | | +1 stat per action | -34% |
+| Clicker / tap | -5% | | Tower defense | -32% |
 
 ### Themes (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Brainrot | +19% | | Ancient / pyramids | -52% |
-| Ice / fire / elements | +13% | | Money / rich | -52% |
-| Memes / noob | -2% | | Stones / rocks / ores | -38% |
-| Space | -4% | | Giant / huge | -36% |
-| Zombies | -4% | | Food / candy | -35% |
-| School | -5% | | Dinosaurs | -35% |
+| Brainrot | +21% | | Ancient / pyramids | -57% |
+| Ice / fire / elements | +20% | | Money / rich | -52% |
+| Memes / noob | +3% | | Stones / rocks / ores | -34% |
+| School | +0% | | Giant / huge | -33% |
+| Zombies | -1% | | Food / candy | -32% |
+| Robots / mechs | -6% | | Ocean / pirates | -32% |
 
 ### New games gaining the most (30 days old or less)
 
-- Ragdoll Prison (MULTIPLAYER): 0 → 28,400 CCU
-- [🎄] Real Plane Damage [CRASH PHYSICS]: 0 → 27,325 CCU
-- Horror One Block [GUNS]: 0 → 26,975 CCU
-- [UPD] Be a teacher!: 0 → 21,906 CCU
-- [RELEASE] Reverse Tower Defense: 0 → 21,547 CCU
-- Siren: INVASION: 0 → 21,353 CCU
+- Ragdoll Prison (MULTIPLAYER): 0 → 31,496 CCU
+- Thrift Off!: 0 → 29,705 CCU
+- [🎄] Real Plane Damage [CRASH PHYSICS]: 0 → 28,476 CCU
+- Horror One Block [GUNS]: 0 → 27,404 CCU
+- [RELEASE] Reverse Tower Defense: 0 → 26,773 CCU
+- [REPORT CARDS] Be a teacher!: 0 → 26,650 CCU
 
