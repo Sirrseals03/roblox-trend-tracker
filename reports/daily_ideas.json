@@ -1,403 +1,400 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "ideas": [
     {
-      "title": "Smelt Comets for Starships ☄️",
+      "title": "Trade Comics for Powers 📚",
+      "scope": "medium",
+      "genre": "Trading · Fighting",
+      "mechanics": [
+        "Trading",
+        "Fight / battle"
+      ],
+      "theme": "Superheroes / powers",
+      "hook": "Every comic issue you own gives your avatar that hero's power. Trade issues with other players to build a power loadout, then test it in the rooftop brawl.",
+      "core_loop": [
+        "Open daily comic drops at the newsstand",
+        "Read an issue to unlock its power, or keep it mint",
+        "Trade issues with players at the comic market",
+        "Equip three powers and brawl on the rooftops",
+        "Win brawl tokens to buy rarer issues"
+      ],
+      "twist": "Reading a comic uses it up. Mint copies keep their trade value but give no power, so every player has to choose between collecting and fighting.",
+      "monetization": [
+        "VIP trade lounge with extra trade slots",
+        "Bigger comic binder storage",
+        "2x comic drop multiplier",
+        "Gold mint-sleeve cosmetic"
+      ],
+      "retention": [
+        "New comic series every week",
+        "Ranked rooftop brawl ladder",
+        "Live trade board with price history",
+        "Codes for rare first editions"
+      ],
+      "why_now": "Trading + Superheroes / powers is the top open gap (score 5.59). Superheroes / powers is rising at 2.42, though Anime Pixel Legends (1,158,319 CCU) carries most of that, and Trading is rising at 1.3 across 17 new games. Destroy Planets for Powers! (18,049 CCU) shows the power pull and Five Nights TD Legacy [TRADING] (7,125 CCU, 9 days old) shows trading works as a hook.",
+      "inspired_by": [
+        "Destroy Planets for Powers!",
+        "Five Nights TD Legacy [TRADING]",
+        "Superhero Arena"
+      ],
+      "differentiator": "Hero games hand you powers by grinding; here powers are tradeable items, so the economy is the game.",
+      "art_style": "stylized",
+      "map_style": "zone_progression"
+    },
+    {
+      "title": "Swing for Toucans 🦜",
+      "scope": "small",
+      "genre": "Simulator · Collecting",
+      "mechanics": [
+        "Hit / swing / launch",
+        "Hatch / gacha"
+      ],
+      "theme": "Jungle / nature",
+      "hook": "Swing a giant vine bat to launch fruit up into the jungle canopy. Land it in a nest and the bird living there joins your flock. Higher nests hold rarer birds.",
+      "core_loop": [
+        "Pick a fruit from your basket",
+        "Aim and swing at the canopy",
+        "Land the fruit in a nest to lure its bird",
+        "Birds perch on your bat and add power",
+        "Reach the next canopy layer"
+      ],
+      "twist": "This is about aim, not distance. Nests sway in the wind and a miss knocks fruit to the floor where monkeys steal it.",
+      "monetization": [
+        "2x swing power",
+        "VIP golden vine bat",
+        "Faster swing speed",
+        "Extra fruit basket slots"
+      ],
+      "retention": [
+        "Bird index with rare colour variants",
+        "Daily golden fruit drop",
+        "Weekly highest-nest leaderboard",
+        "Codes for rare fruit"
+      ],
+      "why_now": "Hit / swing / launch + Jungle / nature is an open gap (score 4.64). Hit / swing / launch is rising at 1.76 across 77 new games (high confidence), and the Hatch + Hit pair already has 7 new games at 80,742 CCU. \"___ for ___\" titles are rising at 2.01, led by Snipe For Animals (153,495 CCU), and Throw An Egg Into Space (74,895 CCU) proves launch-to-hatch works.",
+      "inspired_by": [
+        "Snipe For Animals",
+        "Throw An Egg Into Space",
+        "Knife For Animals"
+      ],
+      "differentiator": "Launch games reward raw distance; this one rewards aim at moving targets in a layered canopy.",
+      "art_style": "simulator_bright",
+      "map_style": "zone_progression"
+    },
+    {
+      "title": "Stock Capsules for Collectors 🎌",
+      "scope": "medium",
+      "genre": "Tycoon · Shop",
+      "mechanics": [
+        "Sell / run a shop",
+        "Hatch / gacha"
+      ],
+      "theme": "Anime",
+      "hook": "Run a capsule-toy arcade. Choose which anime figure capsules to stock, set prices and watch collectors line up. Open spare capsules yourself to chase the rare figures for your display wall.",
+      "core_loop": [
+        "Order capsule crates from the supplier",
+        "Load your machines and set prices",
+        "Collectors buy and cash comes in",
+        "Open spare capsules for rare figures",
+        "Expand the arcade with new machines and shelves"
+      ],
+      "twist": "Collectors ask for specific series. Fill a display wall with one full series and a superfan rush buys everything in the shop at double price.",
+      "monetization": [
+        "2x sale price",
+        "Faster restock speed",
+        "VIP rare-series capsule machine",
+        "Extra display wall storage"
+      ],
+      "retention": [
+        "New figure series every week",
+        "Decorate and grow your arcade plot",
+        "Codes for free capsules",
+        "Rare figure index"
+      ],
+      "why_now": "Hatch / gacha + Sell / run a shop is the strongest pair in the data (4 new games, 1,350,683 CCU). Sell / run a shop leads mechanics at 2.57, Hatch / gacha is at 1.6 and Anime is rising at 2.17 across 41 new games. All three lean on Anime Pixel Legends (1,158,319 CCU), so confidence is low, but Chop a Tree and Grow an Egg [🎄] (189,080 CCU) and [⏳] Steal an Anime Pack (52,548 CCU) back the same mix.",
+      "inspired_by": [
+        "Anime Pixel Legends",
+        "Chop a Tree and Grow an Egg [🎄]",
+        "[⏳] Steal an Anime Pack"
+      ],
+      "differentiator": "Gacha games put you on the opening side; here you run the machines and profit from other people's pulls.",
+      "art_style": "anime",
+      "map_style": "plot_base"
+    },
+    {
+      "title": "Forge Armor for Giants ⚒️",
       "scope": "medium",
       "genre": "Simulator · Crafting",
       "mechanics": [
         "Forge / craft",
         "Sell / run a shop"
       ],
-      "theme": "Space",
-      "hook": "Grab passing comets with a tow beam, drag them to your orbital forge and smelt them into ship parts. Better metals build faster starships that reach richer comet belts.",
+      "theme": "Giant / huge",
+      "hook": "Giants stomp up to your mountain forge needing armor. Mine ore, hammer plates the size of houses and fit them on while the giant waits.",
       "core_loop": [
-        "Tow a comet back to your orbital forge",
-        "Smelt it into ingots by type (ice, iron, plasma)",
-        "Craft hull, engine and wing parts",
-        "Sell spare parts at your docking shop",
-        "Upgrade your starship to reach outer comet belts"
+        "Mine ore on your mountain",
+        "Smelt and hammer armor plates",
+        "Measure the waiting giant",
+        "Fit the plates and get paid",
+        "Upgrade the forge to serve bigger giants"
       ],
-      "twist": "Comets melt as you tow them. Long hauls from far belts pay the most but you lose metal every second, so engine upgrades decide what you can bring home.",
+      "twist": "Every giant is a different size and shape. Measure wrong and the plate won't fit, so misfits get sold cheap to smaller giants.",
       "monetization": [
-        "VIP forge with a faster smelt bar",
-        "2x ingot multiplier",
-        "Extra cargo hold storage",
-        "Gold tow beam cosmetic"
+        "VIP forge with a faster hammer",
+        "2x ore multiplier",
+        "Auto-bellows",
+        "Extra plate storage rack"
       ],
       "retention": [
-        "Monthly crafting leaderboard for rarest ship",
-        "Daily meteor shower with plasma comets",
-        "Unlock a new comet belt every few levels",
-        "Codes for rare alloys"
+        "Monthly biggest-giant leaderboard",
+        "Daily legendary giant visitor",
+        "New ore tiers every update",
+        "Codes for rare ingots"
       ],
-      "why_now": "Forge + Space is an open gap (score 4.47). Space is rising at 2.22 across 20 new games and Sell / run a shop leads mechanics at 2.6. Throw An Egg Into Space (71,924 CCU) and 🎁Road to Area 51 (84,407 CCU) prove the space pull; [🎄ENDLESS] Hideout (24,586 CCU) carries forge/craft at 1.12.",
+      "why_now": "Forge / craft is rising at 1.12 across 19 new games (high confidence) and Giant / huge is at 1.43 across 38 new games. Sell / run a shop leads at 2.57. Dead Road: RV Escape 🚐 (10,637 CCU) appears in both the forge and giant lists, and [🎄ENDLESS] Hideout (26,622 CCU) and Hyper Realistic Ragdoll (66,141 CCU) carry the two trends.",
       "inspired_by": [
-        "Throw An Egg Into Space",
-        "🎁Road to Area 51",
-        "[🎄ENDLESS] Hideout"
+        "Dead Road: RV Escape 🚐",
+        "[🎄ENDLESS] Hideout",
+        "Hyper Realistic Ragdoll"
       ],
-      "differentiator": "Space games launch things outward; here the loop is hauling resources back home against a melting clock.",
+      "differentiator": "Forge games make gear for yourself; here the customer is a giant and the fit is the puzzle.",
       "art_style": "simulator_bright",
-      "map_style": "zone_progression"
-    },
-    {
-      "title": "Barter Up to a Planet 🪐",
-      "scope": "medium",
-      "genre": "Trading · Social",
-      "mechanics": [
-        "Trading",
-        "Sell / run a shop"
-      ],
-      "theme": "Space",
-      "hook": "Start the server holding one space pebble. Trade with players and alien merchants, step by step, until you own a whole planet.",
-      "core_loop": [
-        "Check the alien merchants' wants board",
-        "Trade your item up with NPCs or players",
-        "Park bigger items in your hangar",
-        "Sell duplicates at your station stall",
-        "Cash in for moons, then a planet"
-      ],
-      "twist": "Alien merchants change what they want every 10 minutes, so a junk item can suddenly be the most valuable thing in the server.",
-      "monetization": [
-        "VIP trade lounge with extra trade slots",
-        "Hangar storage expansion",
-        "2x stall sale price",
-        "Private server for trade events"
-      ],
-      "retention": [
-        "Daily merchant wish list with bonus rewards",
-        "Live trade-up race leaderboard",
-        "Planet decorating to show off",
-        "Limited-time meteor items"
-      ],
-      "why_now": "Trading + Space is a thin open gap (score 4.24). Space is at 2.22 and Trading at 1.33. คนใต้เนทีฟ - Native Southerner (50,078 CCU) and Five Nights TD Legacy [TRADING] (6,780 CCU) show trading pulls players; 🎁Road to Area 51 (84,407 CCU) carries the space theme.",
-      "inspired_by": [
-        "คนใต้เนทีฟ - Native Southerner",
-        "Five Nights TD Legacy [TRADING]",
-        "🎁Road to Area 51"
-      ],
-      "differentiator": "A trade-up ladder with a clear end goal (own a planet) instead of open-ended item flipping.",
-      "art_style": "stylized",
       "map_style": "plot_base"
     },
     {
-      "title": "Patch Roofs for Cash 🌪️",
-      "scope": "small",
-      "genre": "Simulator · Job",
-      "mechanics": [
-        "Sell / run a shop",
-        "Tycoon / base building"
-      ],
-      "theme": "Disaster / weather",
-      "hook": "Storms tear through town every few minutes. Race other repair crews to patch roofs, charge homeowners, and grow your repair shop.",
-      "core_loop": [
-        "Watch the storm wreck roofs",
-        "Climb up and patch holes before rain floods in",
-        "Get paid by the homeowner",
-        "Buy better ladders, nail guns and trucks",
-        "Hire crew to cover more streets"
-      ],
-      "twist": "Fixed roofs keep the cash flowing in rent, but the next storm may hit the same street, so you choose to rebuild cheap and fast or strong and slow.",
-      "monetization": [
-        "2x repair pay",
-        "Speed nail gun",
-        "VIP truck with extra tool storage",
-        "Auto-crew pass"
-      ],
-      "retention": [
-        "Offline earnings from your repair shop",
-        "Daily mega-storm event",
-        "Leaderboard for most roofs saved",
-        "Unlock tornado and hail zones"
-      ],
-      "why_now": "Sell / run a shop + Disaster / weather is a thin open gap (score 4.18). Sell / run a shop is rising at 2.6 and Disaster / weather at 1.56. [🎄] Flood a House (8,871 CCU) and Hyper Realistic Ragdoll (59,354 CCU) carry the disaster theme; 💰 Sneaky Thief (16,749 CCU) shows a small sell loop working.",
-      "inspired_by": [
-        "[🎄] Flood a House",
-        "Hyper Realistic Ragdoll",
-        "💰 Sneaky Thief"
-      ],
-      "differentiator": "Disaster games ask you to survive the storm; here the storm is your customer generator.",
-      "art_style": "stylized",
-      "map_style": "town_roleplay"
-    },
-    {
-      "title": "Paint Butterflies for Cash 🦋",
-      "scope": "small",
-      "genre": "Simulator · Creative",
-      "mechanics": [
-        "Paint / create",
-        "Sell / run a shop"
-      ],
-      "theme": "Jungle / nature",
-      "hook": "Paint wing patterns on blank butterflies and release them into the jungle. The prettiest ones attract rare visitors and sell for big money at your butterfly house.",
-      "core_loop": [
-        "Paint a pattern on a blank butterfly",
-        "Release it into a jungle zone",
-        "Players and NPC collectors rate and catch them",
-        "Sell caught butterflies at your butterfly house",
-        "Unlock new paints, glitter and deeper jungle zones"
-      ],
-      "twist": "Each jungle zone has a colour it loves this hour. Match it and your butterflies breed copies of your design that spread across the server.",
-      "monetization": [
-        "Premium paint pack (neon, glitter)",
-        "2x sale price",
-        "VIP greenhouse plot",
-        "Extra butterfly storage"
-      ],
-      "retention": [
-        "Daily colour-of-the-day challenge",
-        "Weekly most-caught design leaderboard",
-        "Collect every jungle visitor in an index",
-        "Codes for rare paints"
-      ],
-      "why_now": "Paint / create + Jungle / nature is a thin open gap (score 3.69). Paint / create is rising at 1.47 across 35 new games and Sell / run a shop at 2.6. [🔨] Block Building Sandbox [PLOTS] (15,328 CCU) shows creation sells; Chop a Tree and Grow an Egg [🎄] (148,840 CCU) carries the nature setting.",
-      "inspired_by": [
-        "[🔨] Block Building Sandbox [PLOTS]",
-        "Chop a Tree and Grow an Egg [🎄]"
-      ],
-      "differentiator": "Your art leaves your plot and lives in a shared world where other players find it.",
-      "art_style": "stylized",
-      "map_style": "zone_progression"
-    },
-    {
-      "title": "Rivet Bots for Boxing 🤖",
+      "title": "Shatter Seals for Spirits 🔮",
       "scope": "medium",
-      "genre": "Fighting · Crafting",
+      "genre": "Simulator · Action",
       "mechanics": [
-        "Forge / craft",
-        "Fight / battle"
-      ],
-      "theme": "Robots / mechs",
-      "hook": "Rivet scrap together into a boxing robot, then step in the ring and fight other players' bots. Every win earns parts for a tougher build.",
-      "core_loop": [
-        "Collect scrap from the junkyard",
-        "Rivet arms, torso and legs onto your frame",
-        "Box another player's bot in a ragdoll ring",
-        "Win parts and cash",
-        "Upgrade or rebuild for the next weight class"
-      ],
-      "twist": "Parts snap off mid-fight. A bot that loses an arm keeps fighting one-handed, so how well you riveted matters as much as how well you punch.",
-      "monetization": [
-        "VIP workshop with a faster rivet gun",
-        "2x scrap from the junkyard",
-        "Extra part storage",
-        "Paint jobs and ring entrance cosmetics"
-      ],
-      "retention": [
-        "Weekly championship ladder",
-        "Daily rare part drop in the junkyard",
-        "Unlock heavier weight classes",
-        "Codes for limited parts"
-      ],
-      "why_now": "Forge / craft + Robots / mechs is an open gap (score 2.31). Robots / mechs is rising at 1.38 across 11 new games and Fight / battle at 1.38. Hyper Realistic Ragdoll (59,354 CCU) and Ragdoll Prison (MULTIPLAYER) (25,518 CCU) show ragdoll fights pull; Voxel Wars (28,581 CCU) mixes building and fighting.",
-      "inspired_by": [
-        "Hyper Realistic Ragdoll",
-        "Ragdoll Prison (MULTIPLAYER)",
-        "Voxel Wars"
-      ],
-      "differentiator": "You build the fighter yourself, and damage is physical: parts fall off, they do not just lose HP.",
-      "art_style": "stylized",
-      "map_style": "arena"
-    },
-    {
-      "title": "Hatch Spirits for Duels 👻",
-      "scope": "large",
-      "genre": "RPG · Gacha",
-      "mechanics": [
-        "Hatch / gacha",
+        "Break / mine / dig",
         "Fight / battle"
       ],
       "theme": "Anime",
-      "hook": "Crack open spirit orbs to summon anime guardian spirits, then duel other players with a team of three. Rare spirits awaken into new forms after enough wins.",
+      "hook": "Glowing seal stones are scattered through shrine worlds. Smash them to free spirit beasts that fight beside you, then use their power to break the bigger seals in the next world.",
       "core_loop": [
-        "Earn orbs by clearing zone fights",
-        "Hatch orbs for random spirits",
-        "Pick a team of three",
-        "Duel NPC bosses or players",
-        "Awaken spirits and unlock the next zone"
+        "Smash seal stones in the current shrine",
+        "Free a spirit and add it to your team",
+        "Fight the guardian that wakes up",
+        "Spend spirit power to break bigger seals",
+        "Unlock the next shrine world"
       ],
-      "twist": "Spirits gain a bond level with you as you fight. Trading one away resets it, so your favourite low-rarity spirit can outfight a freshly pulled legendary.",
+      "twist": "Each seal wakes its guardian when the crack meter passes 50%. Keep smashing for full loot or run with half.",
       "monetization": [
-        "Luck boost pass",
-        "2x orb drop",
-        "Fast hatch",
-        "VIP team slot",
-        "Spirit storage expansion"
+        "VIP with 2x shatter damage",
+        "Extra spirit team slots",
+        "Auto-smash",
+        "Lucky seal boost"
       ],
       "retention": [
-        "Daily free orb",
-        "Limited-time banner spirits",
-        "Codes on update days",
-        "Weekly duel rank rewards",
-        "Offline bond growth"
+        "Daily cursed seal boss",
+        "Spirit index with rare forms",
+        "PVP spirit duels",
+        "New shrine world each update"
       ],
-      "why_now": "Fight + Hatch is the second-biggest pair: 7 new games with 926,864 young CCU. Anime is rising at 2.11 and Hatch / gacha at 1.54. Anime Pixel Legends (922,786 CCU) leads it; Shinobi Origins [UPDATE 1] (19,646 CCU) shows anime fighters landing too.",
+      "why_now": "Break / mine / dig is rising at 1.35 across 43 new games (high confidence), and hub-and-zone maps are at 1.96. Anime is at 2.17 and anime art at 1.58. Destroy Planets for Powers! (18,049 CCU) is already winning with break-for-power zones and Shinobi Origins [UPDATE 1] (19,700 CCU) shows anime fights are pulling new players.",
       "inspired_by": [
-        "Anime Pixel Legends",
+        "Destroy Planets for Powers!",
         "Shinobi Origins [UPDATE 1]"
       ],
-      "differentiator": "Bond levels make your first spirits matter all game instead of being fodder for the next pull.",
+      "differentiator": "Break games drop cash; here every break frees a fighter, and greed is risky because guardians wake up.",
       "art_style": "anime",
       "map_style": "zone_progression"
     },
     {
-      "title": "Bulldoze to the Finish 🚜",
-      "scope": "medium",
-      "genre": "Racing · Destruction",
+      "title": "Slingshot for Rescues 🦸",
+      "scope": "small",
+      "genre": "Physics · Simulator",
       "mechanics": [
-        "Break / mine / dig",
-        "Race / drive"
+        "Hit / swing / launch"
       ],
-      "theme": "Money / rich",
-      "hook": "Race bulldozers straight through a blocky city. Every building you flatten drops cash, but the shortest path is through the toughest walls.",
+      "theme": "Superheroes / powers",
+      "hook": "The city is on fire and people are falling from windows. Pull back a giant slingshot and fling your ragdoll hero across the skyline to catch them mid-air.",
       "core_loop": [
-        "Pick a lane at the start line",
-        "Smash through houses and towers on the way",
-        "Grab cash from the rubble",
-        "Upgrade blade, engine and armour",
-        "Unlock bigger cities with richer buildings"
+        "Spot a falling civilian",
+        "Aim the slingshot and fling your hero",
+        "Catch them mid-air",
+        "Land on the hospital roof to cash in",
+        "Upgrade your slingshot and suit"
       ],
-      "twist": "The track rebuilds between rounds from what players smashed last time, so the server shapes its own route.",
+      "twist": "Caught civilians cling to your hero and make the next shot heavier. Cash in now or risk one more catch.",
       "monetization": [
-        "2x rubble cash",
-        "Speed engine pass",
-        "VIP golden blade",
-        "Auto-collect magnet"
+        "2x rescue cash",
+        "VIP super-stretch band",
+        "Faster reload speed"
       ],
       "retention": [
-        "Daily vault building worth 10x",
-        "Weekly fastest-finish leaderboard",
-        "Collect every vehicle",
-        "Rebirth into a new city"
+        "Daily disaster district",
+        "Hero suit unlocks",
+        "Daily most-rescues leaderboard"
       ],
-      "why_now": "Break + Race is a rising pair: 7 new games with 77,105 young CCU. Break / mine / dig is at 1.31 and Money / rich at 1.58 (up 0.34 this week). Crash Down a Hill ⛰️ (14,589 CCU) shows drive-and-wreck works; voxel art is rising at 2.19 with Snipe For Animals (156,615 CCU).",
+      "why_now": "Hit / swing / launch is rising at 1.76 across 77 new games and Physics Sim at 1.8 across 46 new games, both high confidence. Superheroes / powers is at 2.42. Hyper Realistic Ragdoll (66,141 CCU) and Ragdoll Prison (MULTIPLAYER) (28,103 CCU) prove ragdoll flinging, and Throw An Egg Into Space (74,895 CCU) proves the launch loop.",
       "inspired_by": [
-        "Crash Down a Hill ⛰️",
-        "Snipe For Animals"
+        "Hyper Realistic Ragdoll",
+        "Ragdoll Prison (MULTIPLAYER)",
+        "Throw An Egg Into Space"
       ],
-      "differentiator": "Most destruction games are sandboxes; this one is a race where destruction is the shortcut.",
-      "art_style": "voxel_blocky",
-      "map_style": "linear_course"
+      "differentiator": "Ragdoll games are about crashing; this one gives every fling a target and a reason to land well.",
+      "art_style": "stylized",
+      "map_style": "open_world"
     },
     {
-      "title": "Be a Night Ferryman ⛴️",
-      "scope": "medium",
-      "genre": "Horror · Roleplay",
+      "title": "Build a Space Elevator 🛗",
+      "scope": "large",
+      "genre": "Tycoon",
       "mechanics": [
-        "Roleplay / life sim",
-        "Survive"
+        "Tycoon / base building",
+        "Sell / run a shop"
+      ],
+      "theme": "Space",
+      "hook": "Start with a cable anchored on your plot. Add floors, cargo pods and solar panels, and run passengers and cargo up toward orbit. The higher you build, the more each trip pays.",
+      "core_loop": [
+        "Build the next section of the tower",
+        "Load passengers and cargo pods",
+        "Send trips up and collect fares",
+        "Sell cargo at orbital stations",
+        "Unlock higher stations and new parts"
+      ],
+      "twist": "Wind sways the cable. Higher floors need stabilizers or the whole stack wobbles and drops cargo.",
+      "monetization": [
+        "VIP with 2x fares",
+        "Auto-collect",
+        "Extra cargo pod",
+        "Gold cable cosmetic"
+      ],
+      "retention": [
+        "Offline earnings",
+        "Weekly tallest-elevator leaderboard",
+        "New orbital station each update",
+        "Codes for rare parts"
+      ],
+      "why_now": "\"Build a ___\" titles are rising at 1.28 across 11 new games (high confidence): Build an AI (37,901 CCU), [❄️] Build an Army! (14,698) and Build Your WaterPark [🎁] (13,922). Space is rising at 2.1 across 20 new games (high confidence), led by 🎁Road to Area 51 (76,793 CCU). Tycoon / base building is at 1.2 across 91 new games.",
+      "inspired_by": [
+        "Build an AI",
+        "Build Your WaterPark [🎁]",
+        "🎁Road to Area 51"
+      ],
+      "differentiator": "Space games launch you out; here you build the road up, and height is both the goal and the risk.",
+      "art_style": "simulator_bright",
+      "map_style": "plot_base"
+    },
+    {
+      "title": "Be a Museum Guard [Anomaly] 🏛️",
+      "scope": "small",
+      "genre": "Horror · Story",
+      "mechanics": [
+        "Survive",
+        "Job / shift"
       ],
       "theme": "Horror",
-      "hook": "Run the last ferry across a foggy lake each night. Passengers pay well, but some of them are not human, and the lake doesn't let everyone reach the other side.",
+      "hook": "Night shift at a museum. Walk your patrol route, check every exhibit against the photo board and report anything that moved. Miss one and the exhibits come for you.",
       "core_loop": [
-        "Pick up passengers at the dock",
-        "Steer the ferry through the fog",
-        "Spot which passengers are wrong",
-        "Keep the engine and lights running",
-        "Earn fares to upgrade the ferry and survive longer routes"
+        "Clock in and take the photo board",
+        "Patrol each wing",
+        "Spot the exhibit that changed",
+        "Report it at the guard desk",
+        "Survive until dawn to get paid"
       ],
-      "twist": "You can refuse a passenger, but refusing a real one costs fares and reputation. Up to 4 players crew the boat and must agree on who to throw off.",
+      "twist": "Changes are small: a statue turned its head, a painting has one extra figure. False reports cost pay, so you can't just report everything.",
       "monetization": [
-        "VIP spotlight",
-        "2x fares",
-        "Extra fuel tank",
-        "Ferry skins"
+        "VIP brighter flashlight",
+        "2x shift pay",
+        "Extra report token",
+        "Guard uniform cosmetics"
       ],
       "retention": [
-        "New night routes each week",
-        "Leaderboard for nights survived",
-        "Collect every creature in a logbook",
-        "Story chapters on update days"
+        "New wing each night",
+        "Shift streak bonuses",
+        "Multiple endings to unlock",
+        "Codes for uniforms"
       ],
-      "why_now": "Roleplay + Survive is a rising pair: 9 new games with 86,489 young CCU. Horror is at 1.31 across 50 new games, \"Be a ___\" titles at 1.16 and interiors/linear maps keep growing. Horror Stories [The Hob] (43,223 CCU) and DON'T TRUST YOUR FRIENDS [SKINWALKER] (31,718 CCU) show spot-the-fake horror landing.",
+      "why_now": "Interior maps are rising at 1.39 across 62 new games and Horror at 1.24 across 49 new games, both high confidence. Horror Stories [The Hob] (40,975 CCU), THE BLEAK (31,387) and [👽] The Last Train [Anomaly] (30,043) are all new and growing. \"Be a ___\" titles are rising at 1.14.",
       "inspired_by": [
+        "[👽] The Last Train [Anomaly]",
         "Horror Stories [The Hob]",
-        "DON'T TRUST YOUR FRIENDS [SKINWALKER]",
-        "Dead Road: RV Escape 🚐"
+        "THE BLEAK"
       ],
-      "differentiator": "A horror job you drive, with a crew vote on every passenger, instead of a walk-through story.",
+      "differentiator": "Anomaly games mostly use corridors and trains; a museum gives hundreds of exhibits to change and a job to lose.",
       "art_style": "dark_gritty",
-      "map_style": "linear_course"
+      "map_style": "interior"
     },
     {
-      "title": "Build a Star Armada 🚀",
+      "title": "Build a Siege Tower 🏰",
       "scope": "large",
-      "genre": "Tycoon · Strategy",
+      "genre": "Strategy · PVP",
       "mechanics": [
         "Tycoon / base building",
         "Fight / battle"
       ],
-      "theme": "Space",
-      "hook": "Grow a space dock that churns out warships, then send your armada to raid other players' docks for credits.",
+      "theme": "Fantasy / medieval",
+      "hook": "Build a siege tower block by block on your plot, put archers and catapults on each floor, then roll it across the field to storm a rival player's castle.",
       "core_loop": [
-        "Build shipyards on your asteroid plot",
-        "Produce fighters and cruisers over time",
-        "Send fleets to raid NPC outposts or players",
-        "Spend loot on shield and dock upgrades",
-        "Unlock new hull classes"
+        "Collect lumber and stone on your plot",
+        "Build tower floors and arm them",
+        "Roll the tower at a rival castle",
+        "Breach the wall and loot the keep",
+        "Spend loot on stronger blocks and troops"
       ],
-      "twist": "Fleets travel in real time across a shared star map, so you can see a raid coming and pull ships home to defend.",
+      "twist": "Height and weight trade off. A tall tower reaches the wall top but tips over if defenders break its wheels.",
       "monetization": [
-        "2x shipyard output",
-        "VIP admiral ship",
-        "Extra dock slots",
-        "Speed travel pass"
+        "VIP with 2x lumber",
+        "Faster build speed",
+        "Extra troop slot",
+        "Banner and paint cosmetics"
       ],
       "retention": [
-        "Offline ship production",
-        "Weekly armada war leaderboard",
-        "Daily supply crate",
-        "Seasonal new hull classes"
+        "Weekly siege league",
+        "Daily raid targets",
+        "New block types each update",
+        "Codes for rare troops"
       ],
-      "why_now": "Fight + Tycoon is the biggest pair by game count: 16 new games with 76,832 young CCU. Space is rising at 2.22, Tycoon / base building at 1.2 (up 0.16 this week) and \"Build a ___\" titles at 1.3. [❄️] Build an Army! (12,551 CCU) and Build an AI (41,293 CCU) show the build-a formula working.",
+      "why_now": "Fight / battle + Tycoon / base building has 17 new games at 91,152 CCU. Voxel art is the fastest rising art style at 2.13 across 22 new games: Voxel Wars (31,976 CCU), [UPD] Bed Battles 🛏️ (14,776) and OpenCraft [NEW SMP 🌎] (14,247) are all new. Fantasy / medieval is at 1.17 and Military / war at 1.31, both high confidence.",
       "inspired_by": [
-        "[❄️] Build an Army!",
-        "Build an AI",
-        "Throw An Egg Into Space"
+        "Voxel Wars",
+        "[UPD] Bed Battles 🛏️",
+        "[❄️] Build an Army!"
       ],
-      "differentiator": "A space tycoon where the base is also a war machine, with visible raids on a shared map.",
-      "art_style": "stylized",
+      "differentiator": "Block PVP games defend a base; here your build is the weapon and it has to move.",
+      "art_style": "voxel_blocky",
       "map_style": "plot_base"
     },
     {
-      "title": "Swing for the Bell 🔔",
-      "scope": "small",
-      "genre": "Simulator · Physics",
+      "title": "Be a Moon Bus Driver 🚌",
+      "scope": "medium",
+      "genre": "Driving · Roleplay",
       "mechanics": [
-        "Hit / swing / launch",
-        "Sell / run a shop"
+        "Race / drive",
+        "Roleplay / life sim"
       ],
-      "theme": "Giant / huge",
-      "hook": "Slam a giant mallet on a carnival strength tester and send the puck flying. Ring bells higher and higher, all the way past the clouds.",
+      "theme": "Space",
+      "hook": "Drive the only bus in a moon colony. Pick up colonists, hop craters in low gravity and keep the schedule while the town grows around your route.",
       "core_loop": [
-        "Charge and swing the mallet",
-        "Launch the puck up the tower",
-        "Earn tickets based on height",
-        "Trade tickets at the prize booth for bigger mallets",
-        "Unlock taller towers"
+        "Pick up colonists at each stop",
+        "Drive the route across craters",
+        "Drop them off on time for fares",
+        "Spend fares on bus upgrades",
+        "New stops open as the colony grows"
       ],
-      "twist": "Each tower gets taller as the server rings it. Whoever lands the hit that rings the final bell wins the server jackpot.",
+      "twist": "Low gravity turns every bump into a jump. Passengers rate you on smoothness, and too many bounces send them floating out the door.",
       "monetization": [
-        "2x tickets",
-        "VIP golden mallet",
-        "Auto-swing",
-        "Extra prize storage"
+        "VIP bus skin",
+        "2x fares",
+        "Faster engine",
+        "Bigger bus with more seats"
       ],
       "retention": [
-        "Daily giant mallet event",
-        "Weekly highest-ring leaderboard",
-        "Collect every prize",
-        "Rebirth for more swing power"
+        "Daily route events",
+        "Colony grows with new stops",
+        "Driver rank badges",
+        "Codes for bus parts"
       ],
-      "why_now": "Hit / swing / launch is rising at 1.78 across 76 new games, Giant / huge at 1.45 and Money / rich at 1.58. Throw An Egg Into Space (71,924 CCU) and Hyper Realistic Ragdoll (59,354 CCU) prove the swing-for-height loop; the \"___ for ___\" formula is at 2.08.",
+      "why_now": "Race / drive + Roleplay / life sim is the widest pair in the data (16 new games, 150,834 CCU). Space is rising at 2.1 across 20 new games (high confidence), led by 🎁Road to Area 51 (76,793 CCU) and Throw An Egg Into Space (74,895). Cross Country 🚗 [Road Trip] (19,443 CCU) shows players will drive a route for its own sake.",
       "inspired_by": [
-        "Throw An Egg Into Space",
-        "Hyper Realistic Ragdoll"
+        "Cross Country 🚗 [Road Trip]",
+        "🎁Road to Area 51"
       ],
-      "differentiator": "Height goes up a fixed tower the whole server shares, so every player's hit pushes toward one jackpot.",
-      "art_style": "simulator_bright",
-      "map_style": "zone_progression"
+      "differentiator": "Driving roleplay is usually set in Earth cities; on the moon, gravity is the challenge and the town is built from your route.",
+      "art_style": "low_poly",
+      "map_style": "town_roleplay"
     }
   ]
 }
