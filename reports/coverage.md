@@ -1,6 +1,6 @@
 # Tracker 2.4.0 | Collection health
 
-Updated 2026-12-23T18:31:07Z · 6,530 active games
+Updated 2026-12-23T18:39:52Z · 6,530 active games
 
 **0/7 qualifying UTC days** · Training gate closed
 
