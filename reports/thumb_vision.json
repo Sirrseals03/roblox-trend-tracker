@@ -1,54 +1,48 @@
 {
   "niches": {
     "mechanic:break_mine": {
-      "art_style": "Mostly bright stylized renders (~8/12), a few voxel and dark.",
+      "art_style": "mostly stylized cartoon; a voxel cluster (bed battles, block PVP) and one dark hooded entry",
       "avoid": [
-        "Cluttered UI",
-        "Dark low-contrast scenes"
+        "calm scenes with nothing breaking"
       ],
-      "date": "2026-12-23",
-      "direction": "Icon: oversized drill or hammer smashing through blocks with sparks. Thumbnail: the tool carving through a huge structure, debris in the air, bright sky.",
+      "date": "2026-12-24",
+      "direction": "Icon: a character's fist or tool cracking a giant object with sparks. Thumbnail: the object exploding into chunks with fire and debris against a bright sky.",
       "do": [
-        "Make the tool the hero",
-        "Show debris flying",
-        "Use a clean bright backdrop",
-        "2-word bold title"
+        "Show the moment of impact with debris flying",
+        "Make the thing being broken huge in frame",
+        "Use orange fire against blue sky for contrast"
       ],
       "icon_patterns": [
         {
-          "count": "7/12",
-          "pattern": "weapon, drill or vehicle as the hero subject"
-        },
-        {
-          "count": "5/12",
-          "pattern": "explosion, debris or sparks"
+          "count": "6/12",
+          "pattern": "single character close-up, face forward"
         },
         {
           "count": "4/12",
-          "pattern": "Christmas hats/decor"
+          "pattern": "destruction or explosion effects (fire, debris)"
         },
         {
           "count": "3/12",
-          "pattern": "blocky/voxel characters"
+          "pattern": "voxel/Minecraft-like blocky art"
         }
       ],
-      "members_hash": "dbe7e2b5be",
-      "newcomer_shift": "NEW games go minimal: white baseplate, single object (tank, gun) and huge item grids.",
+      "members_hash": "66113ebaf3",
+      "newcomer_shift": "NEW games use plain white-sky tank shots, voxel squads and anime power orbs rather than explosions",
       "source": "vision",
-      "summary": "Break/mine games show a destructive tool or vehicle at the moment of destruction, with explosions, debris and bright sky.",
-      "text_usage": "Bold 2-word logos (CRASH DOWN A HILL, SILENT KILLER, BED WARS); few numbers.",
+      "summary": "Break and destroy games show a big destruction moment: explosions, debris and a hero smashing something huge.",
+      "text_usage": "game logos on half the thumbnails; few numbers",
       "thumbnail_patterns": [
         {
           "count": "5/12",
-          "pattern": "destruction mid-moment (crash, planet smash, block break)"
+          "pattern": "explosions, fire or flying debris"
         },
         {
-          "count": "6/12",
-          "pattern": "bright sky or white baseplate background"
+          "count": "4/12",
+          "pattern": "huge object being smashed (planet, train, car)"
         },
         {
-          "count": "2/12",
-          "pattern": "mystery box or ??? reward"
+          "count": "4/12",
+          "pattern": "logo text over the scene"
         }
       ]
     },
@@ -488,54 +482,54 @@
       ]
     },
     "mechanic:hit_swing": {
-      "art_style": "Bright stylized cartoon renders (~10/12), simulator saturation.",
+      "art_style": "stylized cartoon renders with glossy plastic Roblox bodies (about 10/12)",
       "avoid": [
-        "Dark backgrounds",
-        "Static standing poses"
+        "static poses",
+        "busy backgrounds that hide the action"
       ],
-      "date": "2026-12-23",
-      "direction": "Icon: avatar mid-swing launching a glowing object, shocked face. Thumbnail: the object arcing across the sky toward a ??? target with a big $/s number.",
+      "date": "2026-12-24",
+      "direction": "Icon: a Roblox character mid-swing with a curved trail toward a glowing target. Thumbnail: the launched object flying across a bright sky with a giant value or ??? tag on it.",
       "do": [
-        "Freeze the exact impact frame",
-        "Use a rainbow or glowing projectile",
-        "Add a ??? mystery reward",
-        "Use a bright sky backdrop"
+        "Freeze the exact impact frame with a curved motion trail",
+        "Give the hit character a shocked face",
+        "Show the target value as a big number or ???",
+        "Keep background bright and simple"
       ],
       "icon_patterns": [
         {
-          "count": "8/12",
-          "pattern": "avatar mid-throw or mid-hit with motion lines"
+          "count": "6/12",
+          "pattern": "character mid-hit or mid-throw with motion lines"
+        },
+        {
+          "count": "5/12",
+          "pattern": "shocked or pained exaggerated face"
+        },
+        {
+          "count": "2/12",
+          "pattern": "hourglass + 'X HOURS' countdown overlay"
         },
         {
           "count": "3/12",
-          "pattern": "question mark mystery item"
+          "pattern": "Christmas hat on the subject"
+        }
+      ],
+      "members_hash": "0c9d483f0d",
+      "newcomer_shift": "NEW games show the player lifting or hitting something absurd (bus, train, giant mouth) and fighter-style hero poses",
+      "source": "vision",
+      "summary": "Hit and launch games show a mid-action impact: a ragdolled or launched character, motion trails and a shocked face.",
+      "text_usage": "little text; when used it is a mystery value ('SECRET $1,000,000,000,000', '???') or a countdown",
+      "thumbnail_patterns": [
+        {
+          "count": "7/12",
+          "pattern": "impact moment with flying body or object and speed trails"
+        },
+        {
+          "count": "6/12",
+          "pattern": "bright blue sky or green baseplate background"
         },
         {
           "count": "4/12",
-          "pattern": "glowing or rainbow weapon/projectile"
-        },
-        {
-          "count": "5/12",
-          "pattern": "shocked or pained face"
-        }
-      ],
-      "members_hash": "424fba7d09",
-      "newcomer_shift": "NEW games add animals/food targets and a 'SECRET $1,000,000,000,000' payoff number.",
-      "source": "vision",
-      "summary": "Hit/launch games show a single Roblox avatar mid-swing or mid-impact with a huge glowing effect and often a ??? mystery reward.",
-      "text_usage": "Little text; when used it's SECRET labels or giant $/s numbers.",
-      "thumbnail_patterns": [
-        {
-          "count": "5/12",
-          "pattern": "ragdoll or knocked-back body frozen at impact"
-        },
-        {
-          "count": "7/12",
-          "pattern": "bright blue sky / green baseplate background"
-        },
-        {
-          "count": "3/12",
-          "pattern": "big money-per-second or SECRET number"
+          "pattern": "huge value text or ??? mystery on the target"
         }
       ]
     },
@@ -926,54 +920,54 @@
       ]
     },
     "mechanic:sell_shop": {
-      "art_style": "Stylized cartoon Roblox renders dominate (~7/12); 3-4 go dark/gritty horror.",
+      "art_style": "stylized cartoon renders dominate (about 8/12); a few dark/gritty horror entries",
       "avoid": [
-        "Busy anime collage",
-        "Tiny unreadable text"
+        "dark horror palettes for a shop game",
+        "empty scenes with no character"
       ],
-      "date": "2026-12-23",
-      "direction": "Icon: one angry or delighted customer face in close-up with a 1-5 star bar above. Thumbnail: before/after split of the shop, warm lighting, the player behind the counter.",
+      "date": "2026-12-24",
+      "direction": "Icon: close-up of a cheerful worker holding the shop's signature tool on a bright background. Thumbnail: the shop floor stuffed with products, a conveyor or till, and a giant money-per-second counter at top.",
       "do": [
-        "Show the shop job mid-action with one expressive character",
-        "Add a rating-stars or customer-reaction cue",
-        "Use warm bright interior lighting",
-        "Keep title to 2 words max"
+        "Show one grinning Roblox worker behind a counter piled with goods",
+        "Put a big yellow $/s counter across the top",
+        "Use a bright, saturated shop interior",
+        "Add a customer reaction or star rating for stakes"
       ],
       "icon_patterns": [
         {
           "count": "8/12",
-          "pattern": "one character or creature close-up filling the tile"
+          "pattern": "Roblox character as the main subject, face visible"
         },
-        {
-          "count": "4/12",
-          "pattern": "Christmas hat or festive lights added"
-        },
-        {
-          "count": "5/12",
-          "pattern": "big title text on the icon"
-        },
-        {
-          "count": "4/12",
-          "pattern": "UI cue in the icon (stars, EQUIP button, hourglass)"
-        }
-      ],
-      "members_hash": "2eb087dd90",
-      "newcomer_shift": "NEW games use before/after room transforms and dark horror scenes instead of anime splash art.",
-      "source": "vision",
-      "summary": "Shop/sell games lean on a single bold Roblox character or creature close-up with a clear money or rating cue, and newcomers split between cozy before/after rooms and dark horror scenes.",
-      "text_usage": "Short logo titles (2 words) or a single UI element like a 5-star rating or EQUIP button; few numbers.",
-      "thumbnail_patterns": [
         {
           "count": "6/12",
-          "pattern": "bright saturated cartoon render"
+          "pattern": "bright saturated background (green, blue, purple)"
         },
         {
           "count": "5/12",
-          "pattern": "in-world scene showing the job or space (bedroom, ballpit, barber chair)"
+          "pattern": "shop/work prop in hand or beside the character (axe, clippers, checkout)"
         },
         {
+          "count": "3/12",
+          "pattern": "dark horror portrait with Christmas hat"
+        }
+      ],
+      "members_hash": "f3e492dd25",
+      "newcomer_shift": "NEW games lean on cozy or realistic scene shots (dorm room, desert, forest camp) and fewer faces",
+      "source": "vision",
+      "summary": "Shop and empire games sell the job itself: a smiling Roblox character at work with a big money-per-second counter or star rating.",
+      "text_usage": "short game name or a huge $X,XXX,XXX/s counter at top; star ratings used as text-free scoring",
+      "thumbnail_patterns": [
+        {
           "count": "4/12",
-          "pattern": "dark moody horror lighting"
+          "pattern": "in-store or workplace scene with products piled up"
+        },
+        {
+          "count": "3/12",
+          "pattern": "large money or rating overlay ($/s counter, star bar)"
+        },
+        {
+          "count": "3/12",
+          "pattern": "before/after or arrow showing an upgrade"
         }
       ]
     },
@@ -1172,48 +1166,48 @@
       ]
     },
     "mechanic:trade": {
-      "art_style": "Stylized bright renders lead (about 9/12); some anime and dark looks.",
+      "art_style": "stylized cartoon, very mixed niche (sports, voxel, anime)",
       "avoid": [
-        "Hiding the item behind the character"
+        "generic character-only shots that hide the item"
       ],
-      "date": "2026-12-22",
-      "direction": "Icon: one glowing rare collectible with a sparkle frame. Thumbnail: a shocked avatar beside a glowing limited item with ONLY X LEFT text.",
+      "date": "2026-12-24",
+      "direction": "Icon: one shining rare item with a rarity tag. Thumbnail: a character proudly showing an open binder of glowing items.",
       "do": [
-        "Make the collectible huge and glowing",
-        "Add one scarcity or rarity word",
-        "Show a full binder to sell collecting"
+        "Put the rarest item in the middle with a glow",
+        "Add a rarity label (MYTHIC, 1 in X)",
+        "Show a full binder or shelf to signal collecting"
       ],
       "icon_patterns": [
         {
-          "count": "7/12",
-          "pattern": "collectible item as hero (card, gem, weapon skin, tag)"
-        },
-        {
           "count": "6/12",
-          "pattern": "glowing or sparkle effects"
+          "pattern": "one hero item or creature filling the frame (gem, slime, gun, card)"
         },
         {
           "count": "5/12",
-          "pattern": "avatar holding or showing the item"
-        }
-      ],
-      "members_hash": "75d02c3d8e",
-      "newcomer_shift": "NEW trading games sell scarcity: limited-count cards, rare usernames, binder collections.",
-      "source": "vision",
-      "summary": "Trading games feature the collectible itself (cards, gems, skins, usernames) with glow and rarity cues.",
-      "text_usage": "Rarity and scarcity words: MYTHIC, ONLY 35 OF EACH, secret odds.",
-      "thumbnail_patterns": [
-        {
-          "count": "2/12",
-          "pattern": "collection grid or binder of items"
+          "pattern": "Roblox noob or bacon character holding or reacting to it"
         },
         {
           "count": "3/12",
-          "pattern": "scarcity text (ONLY 35 OF EACH, MYTHIC)"
+          "pattern": "sports branding (football jerseys, balls)"
+        }
+      ],
+      "members_hash": "b58d0b390e",
+      "newcomer_shift": "NEW games show the collection itself (card binder, username tag, noob-to-pro) instead of a single item",
+      "source": "vision",
+      "summary": "Trading games show the prized item close up, a cute or iconic collectible held toward the viewer.",
+      "text_usage": "mostly logos; rarity labels like MYTHIC and big per-second values on a few",
+      "thumbnail_patterns": [
+        {
+          "count": "5/12",
+          "pattern": "item close-up with glossy lighting"
         },
         {
-          "count": "1/12",
-          "pattern": "noob vs pro split"
+          "count": "5/12",
+          "pattern": "character reacting or showing off"
+        },
+        {
+          "count": "2/12",
+          "pattern": "noob-to-pro or binder/collection framing"
         }
       ]
     },
@@ -1270,58 +1264,48 @@
       ]
     },
     "theme:anime": {
-      "art_style": "Anime illustration is dominant (about 8 of 12), two of them in pixel-art form",
+      "art_style": "anime illustration dominates (about 8/12)",
       "avoid": [
-        "Using recognisable characters from real series",
-        "Blurred logo-only thumbnails"
+        "blurry logo-only thumbnails"
       ],
-      "date": "2026-12-16",
-      "direction": "The icon should show one original anime-style fighter close up with a blue or purple aura. The thumbnail should split the frame between a weak and an awakened version, or show a first-person hand choosing a glowing card.",
+      "date": "2026-12-24",
+      "direction": "Icon: an anime hero portrait with fire or lightning behind and the logo below. Thumbnail: two rivals split diagonally with VFX between them.",
       "do": [
-        "Use one original character with a strong glow",
-        "Pick a two-colour clash such as red against blue",
-        "Show the action (pick, pull, hit) if the game is casual",
-        "Keep any logo short and at the bottom"
+        "Use a drawn anime hero with intense eyes",
+        "Split the frame between two rivals",
+        "Add a bright UPDATE badge"
       ],
       "icon_patterns": [
         {
-          "count": "8/12",
-          "pattern": "Anime-style character as the subject"
-        },
-        {
           "count": "7/12",
-          "pattern": "Stylized game logo along the bottom"
+          "pattern": "drawn anime character portrait"
         },
         {
-          "count": "8/12",
-          "pattern": "Blue or purple glow and energy effects"
+          "count": "6/12",
+          "pattern": "logo text on the icon"
         },
         {
           "count": "3/12",
-          "pattern": "Update badge or huge odds number at the top"
+          "pattern": "plain Roblox noob instead of anime art"
         }
       ],
-      "members_hash": "c87c087e14",
-      "newcomer_shift": "NEW games mostly drop the logo from the icon (0 of 4 have one) and use Roblox-style renders, pixel ragdolls or first-person hands instead of illustrated heroes.",
+      "members_hash": "6c84dd5e63",
+      "newcomer_shift": "NEW games mix Roblox avatars with anime cards and team-building framing",
       "source": "vision",
-      "summary": "Anime games lead with dramatic character close-ups, glowing effects and a stylized logo; newer ones try simpler ideas.",
-      "text_usage": "Heavy: logos on most icons, plus odds such as 1 in 998,837,182 and update badges.",
+      "summary": "Anime games use hand-drawn anime character art with fire or lightning backdrops and bold logos.",
+      "text_usage": "logos plus UPDATE badges; odds text and short calls (BEAT THE BOSSES)",
       "thumbnail_patterns": [
         {
-          "count": "3/11",
-          "pattern": "Split screen of two characters or before/after"
+          "count": "4/12",
+          "pattern": "two-character split or versus layout"
         },
         {
-          "count": "7/11",
-          "pattern": "Energy, fire or lightning effects"
+          "count": "6/12",
+          "pattern": "glowing VFX (fire, lightning, aura)"
         },
         {
-          "count": "7/11",
-          "pattern": "Game logo or large title text"
-        },
-        {
-          "count": "3/11",
-          "pattern": "First-person hands doing the action"
+          "count": "1/12",
+          "pattern": "rarity odds text (1 in 834,821,999)"
         }
       ]
     },
@@ -1484,6 +1468,53 @@
         }
       ]
     },
+    "theme:money": {
+      "art_style": "stylized cartoon renders (about 11/12)",
+      "avoid": [
+        "small numbers",
+        "cluttered UI screenshots"
+      ],
+      "date": "2026-12-24",
+      "direction": "Icon: a character diving into a pile of the farmed item. Thumbnail: the full field of items with a huge yellow money counter on top.",
+      "do": [
+        "Show a sea of the farmed item",
+        "Put a gold $/s or TRILLION number at top",
+        "Include an E-key prompt to signal one-button play"
+      ],
+      "icon_patterns": [
+        {
+          "count": "7/12",
+          "pattern": "character plus the farmed object (cookies, nails, cars)"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Christmas hats or snow"
+        },
+        {
+          "count": "2/12",
+          "pattern": "big money counter or price text"
+        }
+      ],
+      "members_hash": "294580bcfe",
+      "newcomer_shift": "NEW games use 'press E' prompts and mass object fields (a million nails, a pile of cookies)",
+      "source": "vision",
+      "summary": "Money games advertise numbers: huge cash-per-second counters, trillion totals and stacks of the thing you farm.",
+      "text_usage": "money counters in yellow at top; E-prompt buttons (ROLL, POUR) on a few",
+      "thumbnail_patterns": [
+        {
+          "count": "3/12",
+          "pattern": "giant number overlay ($67 TRILLION, $/s)"
+        },
+        {
+          "count": "4/12",
+          "pattern": "mass of repeated objects (army, cookies, nails)"
+        },
+        {
+          "count": "3/12",
+          "pattern": "crash or destruction moments"
+        }
+      ]
+    },
     "theme:robots": {
       "art_style": "Mixed: stylized 3D renders are most common (about 7 of 12), with flat graphic chess art in 3",
       "avoid": [
@@ -1541,113 +1572,94 @@
       ]
     },
     "theme:space": {
-      "art_style": "Bright stylized cartoon on dark space backgrounds ~8/12.",
+      "art_style": "stylized cartoon renders (about 9/12) with vivid cosmic purples and blues",
       "avoid": [
-        "Flat empty space with no focal object"
+        "dim realistic space with no character"
       ],
-      "date": "2026-12-21",
-      "direction": "Icon: a planet cracking with a fist or object hitting it. Thumbnail: a hero character launching toward a glowing exploding planet in deep space.",
+      "date": "2026-12-24",
+      "direction": "Icon: a character with a glowing object against a starfield and Earth. Thumbnail: the object streaking toward a black hole or planet with a comet trail.",
       "do": [
-        "Put Earth or a planet large in frame",
-        "Show it cracking or exploding",
-        "Character in a heroic action pose",
-        "Starry dark backdrop with bright glow"
+        "Put Earth or a planet in frame for scale",
+        "Use a glowing purple black hole or comet trail",
+        "Keep a reacting character in the foreground"
       ],
       "icon_patterns": [
         {
           "count": "4/12",
-          "pattern": "Earth/planet as subject"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Dark starry background"
-        },
-        {
-          "count": "6/12",
-          "pattern": "Character with exaggerated action"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Santa hats"
-        }
-      ],
-      "members_hash": "9c78c73100",
-      "newcomer_shift": "NEW games show planets being destroyed and dogs sweeping the moon; more cosmic destruction.",
-      "source": "vision",
-      "summary": "Space-themed games centre a planet/Earth or alien, with a character punching, throwing or flying toward it on starry backgrounds.",
-      "text_usage": "Minimal; 'HOW HIGH CAN YOU GO?', '???', NEW!",
-      "thumbnail_patterns": [
-        {
-          "count": "4/12",
-          "pattern": "Earth/planet being hit or exploded"
-        },
-        {
-          "count": "5/12",
-          "pattern": "Glow/explosion effects"
-        },
-        {
-          "count": "7/12",
-          "pattern": "Character in dynamic pose"
+          "pattern": "planet or cosmic glow in frame"
         },
         {
           "count": "2/12",
-          "pattern": "'NEW!' badge or callout"
+          "pattern": "hourglass countdown overlay"
+        },
+        {
+          "count": "4/12",
+          "pattern": "cartoon creature with big eyes (alien, monkey, gingerbread)"
+        }
+      ],
+      "members_hash": "91ffc6d509",
+      "newcomer_shift": "NEW games show Earth exploding or dragons in cosmic rifts: destruction over exploration",
+      "source": "vision",
+      "summary": "Space-themed games lean on planet-scale stakes: Earth in frame, black holes and things hurled at or through space.",
+      "text_usage": "minimal; '???' mysteries and logos",
+      "thumbnail_patterns": [
+        {
+          "count": "4/12",
+          "pattern": "Earth seen from space being hit or launched past"
+        },
+        {
+          "count": "3/12",
+          "pattern": "swirling black hole or purple cosmic effects"
+        },
+        {
+          "count": "6/12",
+          "pattern": "cartoon character reacting in foreground"
         }
       ]
     },
     "theme:superheroes": {
-      "art_style": "Split between anime art (the 3 biggest) and bright stylized 3D Roblox renders (most of the rest)",
+      "art_style": "split between anime (5/12) and stylized Roblox hero renders",
       "avoid": [
-        "Copying known hero or anime characters",
-        "Logo-only thumbnails"
+        "heroes standing still with no effect"
       ],
-      "date": "2026-12-16",
-      "direction": "The icon should show an original character close up with one bright power colour wrapped around the hands. The thumbnail should show that power hitting a shocked dummy in daylight, with the result obvious at a glance.",
+      "date": "2026-12-24",
+      "direction": "Icon: a hero with glowing fists or aura close up. Thumbnail: the hero blasting or lifting a huge object with power trails and a one-word verb.",
       "do": [
-        "Show one power hitting a target",
-        "Use one strong energy colour",
-        "Give the faces a clear reaction",
-        "Leave text off the icon"
+        "Wrap the hero in a bright glowing aura",
+        "Show the power hitting something",
+        "Add a one-word verb in bold caps"
       ],
       "icon_patterns": [
         {
-          "count": "9/11",
-          "pattern": "Glowing energy, fire or aura around the character"
+          "count": "7/12",
+          "pattern": "glowing aura or energy effects around the character"
         },
         {
-          "count": "10/11",
-          "pattern": "Single or paired fighter close up"
+          "count": "4/12",
+          "pattern": "anime hero portraits"
         },
         {
-          "count": "7/11",
-          "pattern": "Angry, shocked or grinning face"
-        },
-        {
-          "count": "3/11",
-          "pattern": "Game logo on the icon (anime titles only)"
+          "count": "3/12",
+          "pattern": "lifting or punching something huge"
         }
       ],
-      "members_hash": "f5ad1e3d9e",
-      "newcomer_shift": "NEW games drop the logo from the icon and show one power or character on a plain green or blue background; thumbnails show the effect on a victim.",
+      "members_hash": "6912bf43dc",
+      "newcomer_shift": "NEW games use villain faces (green-glow masks) and +1 power counters",
       "source": "vision",
-      "summary": "Power games show a character mid-power with strong coloured energy, close up and aggressive.",
-      "text_usage": "The biggest anime games put a logo on the icon. Smaller ones skip text on the icon and use +1 or odds such as 1 IN 6 BILLION on the thumbnail.",
+      "summary": "Power games show a hero mid-power: glowing energy, cape or aura, and a feat of strength.",
+      "text_usage": "logos and one-word calls (SURVIVE, SUMMON, AWAKEN YOUR POWER!)",
       "thumbnail_patterns": [
         {
-          "count": "4/9",
-          "pattern": "A power being used on a victim or rival"
+          "count": "7/12",
+          "pattern": "power effects (green, purple, fire) mid-use"
         },
         {
-          "count": "5/9",
-          "pattern": "Fire, lightning or energy effects"
+          "count": "3/12",
+          "pattern": "versus or transformation framing"
         },
         {
-          "count": "5/9",
-          "pattern": "Text callout or logo"
-        },
-        {
-          "count": "2/9",
-          "pattern": "White ragdoll dummy as the victim"
+          "count": "3/12",
+          "pattern": "logo-heavy title cards"
         }
       ]
     }
