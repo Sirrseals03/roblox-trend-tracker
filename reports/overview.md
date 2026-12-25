@@ -1,94 +1,94 @@
-# Market overview — through 2026-12-23
+# Market overview — through 2026-12-24
 
 ## Last 7 days
 
-7 days of data · whole market (same games) +8% · 9,913,511,085 visits · 7 new games launched, holding 0.2% of CCU
+7 days of data · whole market (same games) +12% · 10,304,227,303 visits · 6 new games launched, holding 0.2% of CCU
 
 ### Genres (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Entertainment | +39% | | Roleplay & Avatar Sim | +2% |
-| Shopping | +26% | | Party & Casual | +2% |
-| Puzzle | +22% | | Simulation | +3% |
+| Entertainment | +43% | | Roleplay & Avatar Sim | +3% |
+| Shopping | +32% | | Simulation | +9% |
+| Puzzle | +30% | | Strategy | +9% |
 | RPG | +19% | |  |  |
-| Shooter | +16% | |  |  |
-| Obby & Platformer | +15% | |  |  |
+| Obby & Platformer | +18% | |  |  |
+| Sports & Racing | +17% | |  |  |
 
 ### Mechanics (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Grow / farm | +36% | | Raise / pet care | -19% |
-| Quiz / guess | +34% | | Break / mine / dig | -14% |
-| Shooter | +31% | | Merge / fuse | -7% |
-| Sell / run a shop | +30% | | Collect / index | -6% |
-| Job / shift | +19% | | Steal / raid | -5% |
-| Paint / create | +18% | | Forge / craft | -4% |
+| Grow / farm | +51% | | Raise / pet care | -25% |
+| Quiz / guess | +49% | | Break / mine / dig | -5% |
+| Shooter | +34% | | Dice / cards | -4% |
+| Sell / run a shop | +25% | | Forge / craft | -3% |
+| Paint / create | +22% | | Merge / fuse | -2% |
+| Job / shift | +22% | | Collect / index | -1% |
 
 ### Themes (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Music / dance | +36% | | Robots / mechs | -11% |
-| Prison / police | +27% | | Fantasy / medieval | -7% |
-| Ice / fire / elements | +27% | | Giant / huge | -4% |
-| Food / candy | +25% | | Disaster / weather | -2% |
-| Money / rich | +24% | | Animals | -1% |
-| Superheroes / powers | +21% | | Jungle / nature | +2% |
+| Food / candy | +52% | | Fantasy / medieval | -5% |
+| Money / rich | +40% | | Robots / mechs | -5% |
+| Music / dance | +36% | | Ancient / pyramids | +0% |
+| Ice / fire / elements | +28% | | Giant / huge | +3% |
+| Prison / police | +27% | | Zombies | +5% |
+| Seasonal / holiday | +27% | | Stones / rocks / ores | +6% |
 
 ### New games gaining the most (30 days old or less)
 
-- Thrift Off!: 0 → 48,536 CCU
-- Siren: INVASION: 0 → 31,867 CCU
-- [👻] Reverse Tower Defense: 3,160 → 33,792 CCU
-- [REPORT CARDS] Be a teacher!: 0 → 28,788 CCU
-- Ragdoll Prison (MULTIPLAYER): 12,240 → 35,518 CCU
-- GOOF [HORROR]: 0 → 23,072 CCU
+- Thrift Off!: 0 → 60,733 CCU
+- Siren: INVASION: 0 → 33,441 CCU
+- [REPORT CARDS] Be a teacher!: 0 → 30,376 CCU
+- [👻] Reverse Tower Defense: 7,276 → 37,286 CCU
+- THE BLEAK: 0 → 27,674 CCU
+- GOOF [HORROR]: 0 → 27,636 CCU
 
 ## Last 30 days
 
-30 days of data · whole market (same games) -6% · 36,122,225,928 visits · 121 new games launched, holding 4.6% of CCU
+30 days of data · whole market (same games) -3% · 36,963,540,968 visits · 129 new games launched, holding 5.0% of CCU
 
 ### Genres (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Shopping | +14% | | Simulation | -19% |
-| Social | +9% | | Strategy | -19% |
-| Shooter | +9% | | Entertainment | -12% |
-| Survival | +7% | | Party & Casual | -9% |
-| Roleplay & Avatar Sim | +5% | | Puzzle | -9% |
-| Action | +2% | |  |  |
+| Shopping | +17% | | Strategy | -18% |
+| Shooter | +12% | | Simulation | -16% |
+| Social | +12% | | Entertainment | -7% |
+| Survival | +10% | | Party & Casual | -7% |
+| RPG | +8% | |  |  |
+| Roleplay & Avatar Sim | +6% | |  |  |
 
 ### Mechanics (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Paint / create | +35% | | Hit / swing / launch | -46% |
-| Shooter | +21% | | Sell / run a shop | -36% |
-| Dice / cards | +12% | | Tower defense | -35% |
-| Quiz / guess | +9% | | Break / mine / dig | -34% |
-| Dress / style | +7% | | Forge / craft | -29% |
-| Fishing | +5% | | +1 stat per action | -28% |
+| Paint / create | +41% | | Hit / swing / launch | -46% |
+| Shooter | +24% | | Sell / run a shop | -35% |
+| Quiz / guess | +16% | | Break / mine / dig | -33% |
+| Dice / cards | +14% | | Tower defense | -32% |
+| Fishing | +13% | | Forge / craft | -29% |
+| Dress / style | +9% | | +1 stat per action | -27% |
 
 ### Themes (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Ice / fire / elements | +36% | | Ancient / pyramids | -46% |
-| Brainrot | +28% | | Money / rich | -45% |
-| Memes / noob | +15% | | Stones / rocks / ores | -26% |
-| Zombies | +14% | | Superheroes / powers | -25% |
-| School | +13% | | Ocean / pirates | -25% |
-| Sports | +2% | | Giant / huge | -24% |
+| Ice / fire / elements | +42% | | Ancient / pyramids | -45% |
+| Brainrot | +40% | | Money / rich | -44% |
+| Memes / noob | +20% | | Stones / rocks / ores | -25% |
+| Zombies | +17% | | Superheroes / powers | -24% |
+| School | +15% | | Ocean / pirates | -23% |
+| Sports | +6% | | Giant / huge | -20% |
 
 ### New games gaining the most (30 days old or less)
 
-- Thrift Off!: 0 → 46,363 CCU
-- Ragdoll Prison (MULTIPLAYER): 0 → 34,940 CCU
-- [👻] Reverse Tower Defense: 0 → 33,406 CCU
-- Siren: INVASION: 0 → 30,875 CCU
-- [REPORT CARDS] Be a teacher!: 0 → 28,759 CCU
-- ❄️ Horror One Block [GUNS]: 0 → 27,397 CCU
+- Thrift Off!: 0 → 55,075 CCU
+- Ragdoll Prison (MULTIPLAYER): 0 → 36,490 CCU
+- [👻] Reverse Tower Defense: 0 → 35,902 CCU
+- Siren: INVASION: 0 → 31,999 CCU
+- [REPORT CARDS] Be a teacher!: 0 → 29,893 CCU
+- ❄️ Horror One Block [GUNS]: 0 → 27,609 CCU
 
