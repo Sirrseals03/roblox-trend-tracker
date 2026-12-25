@@ -1,5 +1,5 @@
 {
-  "active": 6480,
+  "active": 6483,
   "days": [
     {
       "day": "2026-12-18",
@@ -45,14 +45,19 @@
         "19:30",
         "20:00",
         "20:30",
-        "21:00"
+        "21:00",
+        "21:30",
+        "22:00",
+        "22:30",
+        "23:00",
+        "23:30"
       ],
       "readings": 44,
-      "slots": 7
+      "slots": 2
     },
     {
       "day": "2026-12-19",
-      "eligible_games": 5698,
+      "eligible_games": 5697,
       "missing_utc": [
         "08:30",
         "09:00",
@@ -65,7 +70,7 @@
     },
     {
       "day": "2026-12-20",
-      "eligible_games": 5942,
+      "eligible_games": 5939,
       "missing_utc": [
         "11:30",
         "12:00",
@@ -163,9 +168,16 @@
     {
       "day": "2026-12-25",
       "eligible_games": 0,
-      "missing_utc": [],
-      "readings": 15,
-      "slots": 14
+      "missing_utc": [
+        "07:00",
+        "07:30",
+        "08:30",
+        "09:00",
+        "09:30",
+        "10:00"
+      ],
+      "readings": 17,
+      "slots": 16
     }
   ],
   "eligible_games_7d": 0,
@@ -173,5 +185,5 @@
   "qualified_days": 0,
   "ready": false,
   "success_ccu": 200,
-  "updated": "2026-12-25T06:37:23Z"
+  "updated": "2026-12-25T10:55:17Z"
 }
