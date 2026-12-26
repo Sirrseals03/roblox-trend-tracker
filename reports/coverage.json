@@ -1,5 +1,5 @@
 {
-  "active": 6485,
+  "active": 6475,
   "days": [
     {
       "day": "2026-12-19",
@@ -35,7 +35,7 @@
     },
     {
       "day": "2026-12-20",
-      "eligible_games": 5911,
+      "eligible_games": 5905,
       "missing_utc": [
         "11:30",
         "12:00",
@@ -152,9 +152,14 @@
     {
       "day": "2026-12-26",
       "eligible_games": 0,
-      "missing_utc": [],
-      "readings": 14,
-      "slots": 13
+      "missing_utc": [
+        "06:30",
+        "07:30",
+        "08:00",
+        "08:30"
+      ],
+      "readings": 16,
+      "slots": 15
     }
   ],
   "eligible_games_7d": 0,
@@ -162,5 +167,5 @@
   "qualified_days": 0,
   "ready": false,
   "success_ccu": 200,
-  "updated": "2026-12-26T06:07:35Z"
+  "updated": "2026-12-26T09:18:26Z"
 }
