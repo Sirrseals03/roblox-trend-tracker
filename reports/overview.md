@@ -86,9 +86,9 @@
 ### New games gaining the most (30 days old or less)
 
 - Thrift Off!: 0 → 61,064 CCU
-- Ragdoll Prison (MULTIPLAYER): 0 → 36,198 CCU
+- [BIG UPD] Ragdoll Prison: 0 → 36,198 CCU
 - [👻] Reverse Tower Defense: 0 → 35,512 CCU
 - Siren: INVASION: 0 → 32,321 CCU
-- [REPORT CARDS] Be a teacher!: 0 → 28,794 CCU
+- [📸PICTURE DAY] Be a teacher!: 0 → 28,794 CCU
 - THE BLEAK: 0 → 28,573 CCU
 
