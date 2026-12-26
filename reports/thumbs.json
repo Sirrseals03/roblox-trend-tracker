@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-26T07:26:47Z",
+  "as_of": "2026-12-26T12:57:36Z",
   "baseline": {
     "icon": {
       "hues": [
@@ -1490,6 +1490,7 @@
     "genre:Obby & Platformer": {
       "art_styles": {
         "classic_studs": 3,
+        "dark_gritty": 1,
         "simulator_bright": 4,
         "stylized": 1
       },
@@ -1544,18 +1545,18 @@
         },
         {
           "age": 19,
-          "art_style": "",
+          "art_style": "dark_gritty",
           "ccu": 13421,
           "icon": "10782099613_i.jpg",
           "id": "10782099613",
-          "map_style": "zone_progression",
+          "map_style": "interior",
           "media": [
             "10782099613_m0.jpg",
             "10782099613_m1.jpg",
             "10782099613_m2.jpg"
           ],
           "name": "HANG OR FALL",
-          "style_source": "inferred",
+          "style_source": "vision",
           "young": false
         },
         {
@@ -1784,8 +1785,8 @@
       "key": "Obby & Platformer",
       "label": "Obby & Platformer",
       "map_styles": {
-        "linear_course": 11,
-        "zone_progression": 1
+        "interior": 1,
+        "linear_course": 11
       },
       "media": {
         "hues": [
@@ -1893,7 +1894,7 @@
         "anime": 1,
         "classic_studs": 1,
         "dark_gritty": 1,
-        "simulator_bright": 4,
+        "simulator_bright": 5,
         "stylized": 3,
         "voxel_blocky": 1
       },
@@ -1932,18 +1933,18 @@
         },
         {
           "age": 27,
-          "art_style": "",
+          "art_style": "simulator_bright",
           "ccu": 12779,
           "icon": "10779831424_i.jpg",
           "id": "10779831424",
-          "map_style": "lobby_rounds",
+          "map_style": "arena",
           "media": [
             "10779831424_m0.jpg",
             "10779831424_m1.jpg",
             "10779831424_m2.jpg"
           ],
           "name": "\ud83d\udca7Water Minigames!",
-          "style_source": "inferred",
+          "style_source": "vision",
           "young": false
         },
         {
@@ -2188,8 +2189,8 @@
       "key": "Party & Casual",
       "label": "Party & Casual",
       "map_styles": {
-        "arena": 1,
-        "lobby_rounds": 10,
+        "arena": 2,
+        "lobby_rounds": 9,
         "plot_base": 1
       },
       "media": {
@@ -3098,8 +3099,8 @@
     },
     "genre:Roleplay & Avatar Sim": {
       "art_styles": {
-        "realistic": 1,
-        "stylized": 9
+        "realistic": 2,
+        "stylized": 8
       },
       "games": [
         {
@@ -3168,11 +3169,11 @@
         },
         {
           "age": 1165,
-          "art_style": "stylized",
+          "art_style": "realistic",
           "ccu": 38306,
           "icon": "5203828273_i.jpg",
           "id": "5203828273",
-          "map_style": "town_roleplay",
+          "map_style": "interior",
           "media": [
             "5203828273_m0.jpg",
             "5203828273_m1.jpg",
@@ -3392,11 +3393,11 @@
       "key": "Roleplay & Avatar Sim",
       "label": "Roleplay & Avatar Sim",
       "map_styles": {
-        "interior": 2,
+        "interior": 3,
         "lobby_rounds": 1,
         "open_world": 1,
         "plot_base": 1,
-        "town_roleplay": 7
+        "town_roleplay": 6
       },
       "media": {
         "hues": [
@@ -4382,7 +4383,7 @@
           "ccu": 129954,
           "icon": "10776692342_i.jpg",
           "id": "10776692342",
-          "map_style": "zone_progression",
+          "map_style": "linear_course",
           "media": [
             "10776692342_m0.jpg",
             "10776692342_m1.jpg",
@@ -4606,10 +4607,11 @@
       "map_styles": {
         "arena": 1,
         "interior": 2,
+        "linear_course": 1,
         "open_world": 2,
         "plot_base": 2,
         "town_roleplay": 1,
-        "zone_progression": 4
+        "zone_progression": 3
       },
       "media": {
         "hues": [
@@ -5060,14 +5062,14 @@
     },
     "genre:Sports & Racing": {
       "art_styles": {
-        "anime": 3,
+        "anime": 2,
         "realistic": 1,
-        "stylized": 7
+        "stylized": 8
       },
       "games": [
         {
           "age": 739,
-          "art_style": "anime",
+          "art_style": "stylized",
           "ccu": 71258,
           "icon": "6931042565_i.jpg",
           "id": "6931042565",
@@ -5464,8 +5466,7 @@
     "genre:Strategy": {
       "art_styles": {
         "anime": 5,
-        "dark_gritty": 1,
-        "stylized": 6
+        "stylized": 7
       },
       "games": [
         {
@@ -5516,7 +5517,7 @@
         },
         {
           "age": 2761,
-          "art_style": "dark_gritty",
+          "art_style": "stylized",
           "ccu": 28789,
           "icon": "1176784616_i.jpg",
           "id": "1176784616",
@@ -5938,7 +5939,7 @@
           "ccu": 68223,
           "icon": "6331902150_i.jpg",
           "id": "6331902150",
-          "map_style": "lobby_rounds",
+          "map_style": "interior",
           "media": [
             "6331902150_m0.jpg",
             "6331902150_m1.jpg",
@@ -6160,9 +6161,9 @@
       "key": "Survival",
       "label": "Survival",
       "map_styles": {
-        "interior": 5,
+        "interior": 6,
         "linear_course": 1,
-        "lobby_rounds": 4,
+        "lobby_rounds": 3,
         "open_world": 2
       },
       "media": {
@@ -6446,7 +6447,7 @@
         "low_poly": 1,
         "realistic": 1,
         "simulator_bright": 2,
-        "stylized": 3,
+        "stylized": 4,
         "voxel_blocky": 2
       },
       "games": [
@@ -6516,18 +6517,18 @@
         },
         {
           "age": 22,
-          "art_style": "",
+          "art_style": "stylized",
           "ccu": 21879,
           "icon": "10781131971_i.jpg",
           "id": "10781131971",
-          "map_style": "zone_progression",
+          "map_style": "open_world",
           "media": [
             "10781131971_m0.jpg",
             "10781131971_m1.jpg",
             "10781131971_m2.jpg"
           ],
           "name": "+1 Animal Rampage",
-          "style_source": "inferred",
+          "style_source": "vision",
           "young": false
         },
         {
@@ -6741,10 +6742,10 @@
       "map_styles": {
         "arena": 4,
         "linear_course": 1,
-        "open_world": 2,
+        "open_world": 3,
         "tower_defense_lanes": 1,
         "town_roleplay": 1,
-        "zone_progression": 3
+        "zone_progression": 2
       },
       "media": {
         "hues": [
@@ -6844,62 +6845,61 @@
       "members_hash": "04dc5e3c9c",
       "type": "mechanic",
       "vision": {
-        "art_style": "Mostly bright simulator/stylized with some voxel, ~9/12",
+        "art_style": "Mostly stylized bright cartoon renders (about 8/12), with a couple of voxel/blocky entries.",
         "avoid": [
-          "Dim interiors",
-          "Tiny subjects"
+          "Plain white or empty backgrounds",
+          "Text-only icons"
         ],
-        "date": "2026-12-25",
-        "direction": "Icon: a glowing upgraded drill bursting through rock with sparks. Thumbnail: split panel of a rusty starter tool vs a maxed neon machine.",
+        "date": "2026-12-26",
+        "direction": "Icon: a big character fist or tool smashing into a cracking object with debris flying. Thumbnail: the same destruction moment wide, fire and chunks against a bright sky.",
         "do": [
-          "Show the drill or tool smashing through with debris",
-          "Use Level 0 vs Level 100 split",
-          "Add flames and sparks",
-          "Keep the sky bright blue"
+          "Show the object mid-break with debris flying",
+          "Add fire or sparks for energy",
+          "Put the smasher big in the foreground",
+          "Use a bright sky so the debris pops"
         ],
         "icon_patterns": [
           {
-            "count": "5/12",
-            "pattern": "Tool or vehicle doing the breaking"
+            "count": "8/12",
+            "pattern": "Single hero subject (character, vehicle, monster) filling the frame"
           },
           {
             "count": "4/12",
-            "pattern": "Fire/explosion or debris effects"
+            "pattern": "Explosions, fire or flying debris"
           },
           {
             "count": "3/12",
-            "pattern": "Christmas decor"
+            "pattern": "Countdown or text-only placeholder icons"
           }
         ],
-        "members_hash": "89f39eac48",
-        "newcomer_shift": "NEW games use plain white backdrops, item grids and tank/gun props",
+        "members_hash": "04dc5e3c9c",
+        "newcomer_shift": "New entries are more varied and rougher: plain studio-white tank shot, voxel PvP, flat text icons.",
         "source": "vision",
-        "summary": "Break/dig leaders show the destruction itself: fire, debris and a glowing tool or vehicle, on bright skies.",
-        "text_usage": "Title logos and Level 0 to Level 100 labels",
+        "summary": "Break games show destruction in progress: fire, debris, smashed buildings or planets, with a big character or vehicle front and centre.",
+        "text_usage": "Mostly logo text only (CRASH DOWN A HILL, BED WARS, SILENT KILLER).",
         "thumbnail_patterns": [
           {
-            "count": "2/12",
-            "pattern": "Level 0 vs Level 100 or before/after upgrade"
+            "count": "6/12",
+            "pattern": "Destruction scene: fire, smoke, broken buildings or planets"
+          },
+          {
+            "count": "4/12",
+            "pattern": "Character punching or smashing toward camera"
           },
           {
             "count": "5/12",
-            "pattern": "Explosion or debris burst"
-          },
-          {
-            "count": "3/12",
-            "pattern": "Voxel/blocky world"
+            "pattern": "Bright saturated blue sky"
           }
         ]
       }
     },
     "mechanic:clicker": {
       "art_styles": {
-        "anime": 1,
         "dark_gritty": 1,
         "meme_chaotic": 1,
         "realistic": 1,
         "simulator_bright": 1,
-        "stylized": 2,
+        "stylized": 3,
         "voxel_blocky": 2
       },
       "games": [
@@ -6937,7 +6937,7 @@
         },
         {
           "age": 739,
-          "art_style": "anime",
+          "art_style": "stylized",
           "ccu": 71258,
           "icon": "6931042565_i.jpg",
           "id": "6931042565",
@@ -7419,7 +7419,7 @@
           "ccu": 12474,
           "icon": "10781798986_i.jpg",
           "id": "10781798986",
-          "map_style": "zone_progression",
+          "map_style": "linear_course",
           "media": [
             "10781798986_m0.jpg",
             "10781798986_m1.jpg",
@@ -7642,9 +7642,10 @@
       "map_styles": {
         "arena": 2,
         "interior": 2,
+        "linear_course": 1,
         "open_world": 2,
         "plot_base": 2,
-        "zone_progression": 4
+        "zone_progression": 3
       },
       "media": {
         "hues": [
@@ -7800,15 +7801,14 @@
     },
     "mechanic:cook_serve": {
       "art_styles": {
-        "anime": 1,
         "realistic": 1,
         "simulator_bright": 1,
-        "stylized": 5
+        "stylized": 6
       },
       "games": [
         {
           "age": 739,
-          "art_style": "anime",
+          "art_style": "stylized",
           "ccu": 71258,
           "icon": "6931042565_i.jpg",
           "id": "6931042565",
@@ -8260,7 +8260,7 @@
           "ccu": 12474,
           "icon": "10781798986_i.jpg",
           "id": "10781798986",
-          "map_style": "zone_progression",
+          "map_style": "linear_course",
           "media": [
             "10781798986_m0.jpg",
             "10781798986_m1.jpg",
@@ -8497,9 +8497,10 @@
       "label": "Dice / cards",
       "map_styles": {
         "interior": 4,
+        "linear_course": 1,
         "plot_base": 3,
         "town_roleplay": 1,
-        "zone_progression": 4
+        "zone_progression": 3
       },
       "media": {
         "hues": [
@@ -8650,16 +8651,16 @@
     },
     "mechanic:dress_style": {
       "art_styles": {
-        "anime": 2,
+        "anime": 1,
         "classic_studs": 1,
-        "realistic": 1,
+        "realistic": 2,
         "simulator_bright": 1,
         "stylized": 6
       },
       "games": [
         {
           "age": 739,
-          "art_style": "anime",
+          "art_style": "stylized",
           "ccu": 71258,
           "icon": "6931042565_i.jpg",
           "id": "6931042565",
@@ -8691,11 +8692,11 @@
         },
         {
           "age": 1165,
-          "art_style": "stylized",
+          "art_style": "realistic",
           "ccu": 38306,
           "icon": "5203828273_i.jpg",
           "id": "5203828273",
-          "map_style": "town_roleplay",
+          "map_style": "interior",
           "media": [
             "5203828273_m0.jpg",
             "5203828273_m1.jpg",
@@ -8948,11 +8949,11 @@
       "label": "Dress / style",
       "map_styles": {
         "arena": 1,
-        "interior": 3,
+        "interior": 4,
         "lobby_rounds": 4,
         "open_world": 1,
         "plot_base": 1,
-        "town_roleplay": 2
+        "town_roleplay": 1
       },
       "media": {
         "hues": [
@@ -9059,11 +9060,11 @@
     "mechanic:escape_run": {
       "art_styles": {
         "classic_studs": 1,
-        "dark_gritty": 2,
+        "dark_gritty": 1,
         "meme_chaotic": 1,
         "realistic": 1,
         "simulator_bright": 3,
-        "stylized": 3
+        "stylized": 4
       },
       "games": [
         {
@@ -9115,11 +9116,11 @@
         },
         {
           "age": 3465,
-          "art_style": "dark_gritty",
+          "art_style": "stylized",
           "ccu": 18390,
           "icon": "372226183_i.jpg",
           "id": "372226183",
-          "map_style": "lobby_rounds",
+          "map_style": "interior",
           "media": [
             "372226183_m0.jpg",
             "372226183_m1.jpg",
@@ -9357,9 +9358,9 @@
       "label": "Escape / run",
       "map_styles": {
         "arena": 1,
-        "interior": 3,
+        "interior": 4,
         "linear_course": 2,
-        "lobby_rounds": 3,
+        "lobby_rounds": 2,
         "open_world": 1,
         "plot_base": 2
       },
@@ -9917,50 +9918,50 @@
       "members_hash": "83e078eccd",
       "type": "mechanic",
       "vision": {
-        "art_style": "Anime and stylized dominate, ~8/12",
+        "art_style": "Anime and stylized cartoon dominate (about 7/12); a few realistic military shots.",
         "avoid": [
-          "Grey empty arenas in the thumbnail",
-          "Too many characters"
+          "Calm, flat lighting",
+          "Empty arena shots"
         ],
-        "date": "2026-12-25",
-        "direction": "Icon: one hero charging an attack with bright VFX. Thumbnail: two rivals split by a diagonal VS line with the logo below.",
+        "date": "2026-12-26",
+        "direction": "Icon: a fighter's face lit by a glowing power. Thumbnail: two fighters clashing with energy effects, logo in the corner.",
         "do": [
-          "Show two fighters facing off",
-          "Use strong energy VFX",
-          "Put a bold logo low in the frame",
-          "Seasonal hat on the hero"
+          "Use an angry or determined close-up face",
+          "Add a big glowing power effect",
+          "Use dark red, purple or blue contrast",
+          "Show a face-off composition on the thumbnail"
         ],
         "icon_patterns": [
           {
-            "count": "4/12",
-            "pattern": "Anime-style character face"
-          },
-          {
-            "count": "4/12",
-            "pattern": "Weapon held toward camera"
+            "count": "6/12",
+            "pattern": "Intense character face or anime fighter"
           },
           {
             "count": "5/12",
-            "pattern": "Christmas hats"
+            "pattern": "Dark backgrounds with red/purple glow"
+          },
+          {
+            "count": "2/12",
+            "pattern": "Countdown placeholder icons"
           }
         ],
-        "members_hash": "20f793c4a2",
-        "newcomer_shift": "NEW games use physics damage, voxel bed wars and prison brawls instead of anime fighters",
+        "members_hash": "83e078eccd",
+        "newcomer_shift": "New entries copy known anime looks, show crashing planes and voxel bed wars; more realistic vehicle damage.",
         "source": "vision",
-        "summary": "Fight games split between anime promo art for the leaders and clean stylized action for newcomers.",
-        "text_usage": "Game logo bottom corner; VS or AWAKEN slogans",
+        "summary": "Fight games use intense character faces and powers: anime fighters, glowing effects and dark red/purple palettes.",
+        "text_usage": "Logo text and short slogans like AWAKEN YOUR POWER.",
         "thumbnail_patterns": [
           {
             "count": "5/12",
-            "pattern": "Two sides facing off / VS split"
-          },
-          {
-            "count": "4/12",
-            "pattern": "Heavy VFX (fire, energy)"
+            "pattern": "Two fighters facing off or one powering up"
           },
           {
             "count": "5/12",
-            "pattern": "Title logo overlay"
+            "pattern": "Big glowing VFX: fire, energy, aura"
+          },
+          {
+            "count": "5/12",
+            "pattern": "Game logo in a lower corner"
           }
         ]
       }
@@ -10808,49 +10809,49 @@
       "members_hash": "c68554a11d",
       "type": "mechanic",
       "vision": {
-        "art_style": "Mix of stylized (~6/12) and dark/gritty (~5/12).",
+        "art_style": "Mostly stylized cartoon (about 9/12) with a couple of realistic survival scenes.",
         "avoid": [
-          "Dark low-contrast icons",
-          "Unclear crafted item"
+          "Murky scenes where the item is hard to see"
         ],
-        "date": "2026-12-23",
-        "direction": "Icon: two ingredient tiles with a + and the glowing result. Thumbnail: character holding the freshly forged item, sparks flying.",
+        "date": "2026-12-26",
+        "direction": "Icon: hands holding a glowing crafted item. Thumbnail: a basic item on the left and its upgraded form on the right with an arrow.",
         "do": [
-          "Show the combo formula (item + item)",
-          "Glowing result",
-          "Character looking at the item"
+          "Show the upgrade clearly: weak version left, strong version right",
+          "Use first-person hands with the tool",
+          "Add a + sign for combining",
+          "Keep lighting warm"
         ],
         "icon_patterns": [
           {
-            "count": "7/12",
-            "pattern": "character with a weapon or tool"
+            "count": "4/12",
+            "pattern": "Seasonal character close-ups (Santa, hats)"
           },
           {
-            "count": "5/12",
-            "pattern": "Christmas hats"
+            "count": "3/12",
+            "pattern": "Countdown or placeholder icons"
           },
           {
             "count": "4/12",
-            "pattern": "dark moody scene"
+            "pattern": "Dark or night-time backgrounds"
           }
         ],
-        "members_hash": "2adf7db731",
-        "newcomer_shift": "NEW games are small (low CCU), using first-person hammer and fortress building against disasters.",
+        "members_hash": "c68554a11d",
+        "newcomer_shift": "New games show first-person hammer building and realistic open-world survival.",
         "source": "vision",
-        "summary": "Craft games show the crafted item or combo (+ sign) next to a character, with mixed dark and bright styles.",
-        "text_usage": "Logos and timers (24 HOURS); a + combo symbol.",
+        "summary": "Craft games mix cozy story scenes and level-up comparisons; many show hands holding a tool or a before/after upgrade.",
+        "text_usage": "LEVEL 0 / LEVEL 100 style labels and short logos.",
         "thumbnail_patterns": [
           {
+            "count": "3/12",
+            "pattern": "Before/after or element combine (fire + water, Level 0 vs 100)"
+          },
+          {
+            "count": "3/12",
+            "pattern": "First-person hands holding a tool"
+          },
+          {
             "count": "4/12",
-            "pattern": "crafted item or combo shown prominently"
-          },
-          {
-            "count": "5/12",
-            "pattern": "dark atmospheric lighting"
-          },
-          {
-            "count": "2/12",
-            "pattern": "hand/tool first-person"
+            "pattern": "Warm lantern or sunset lighting"
           }
         ]
       }
@@ -11254,50 +11255,49 @@
       "members_hash": "1745995a31",
       "type": "mechanic",
       "vision": {
-        "art_style": "Split: bright stylized (~6/12) vs realistic/cozy (~5/12).",
+        "art_style": "Mixed: stylized cartoon (about 6/12) and realistic/painterly (about 5/12).",
         "avoid": [
-          "Flat empty fields",
-          "Too many characters"
+          "Wide shots where the crop is tiny"
         ],
-        "date": "2026-12-23",
-        "direction": "Icon: oversized crop with a farmer avatar reacting. Thumbnail: plot bursting with growth under warm light.",
+        "date": "2026-12-26",
+        "direction": "Icon: a single glowing oversized crop with a farmer avatar beside it. Thumbnail: the same crop exploding with growth, a short hook line on top.",
         "do": [
-          "Show the crop or creature huge",
-          "Warm golden light",
-          "Clear logo",
-          "One character reacting"
+          "Make one crop or plant huge in frame",
+          "Add a single short hook line",
+          "Use warm or bright saturated lighting",
+          "Show a small avatar for scale"
         ],
         "icon_patterns": [
           {
             "count": "6/12",
-            "pattern": "the grown item or creature as hero"
+            "pattern": "Character portrait close-up"
           },
           {
             "count": "5/12",
-            "pattern": "character face close-up"
-          },
-          {
-            "count": "5/12",
-            "pattern": "logo text on icon"
-          }
-        ],
-        "members_hash": "36f5777198",
-        "newcomer_shift": "NEW games use realistic avatar portraits, roleplay families and gritty oil/resource scenes.",
-        "source": "vision",
-        "summary": "Grow games mix bright growth payoff shots with cozy realistic interiors; the grown thing is shown oversized.",
-        "text_usage": "Logos and occasional OFFLINE/12 HOURS timers.",
-        "thumbnail_patterns": [
-          {
-            "count": "4/12",
-            "pattern": "warm cozy interior lighting"
-          },
-          {
-            "count": "4/12",
-            "pattern": "oversized growing item"
+            "pattern": "Warm or bright single-colour backgrounds"
           },
           {
             "count": "3/12",
-            "pattern": "realistic animals/nature"
+            "pattern": "Countdown or logo-only icons"
+          }
+        ],
+        "members_hash": "1745995a31",
+        "newcomer_shift": "New games show bold character faces (barber, rapper style) and pink roleplay homes rather than crops.",
+        "source": "vision",
+        "summary": "Grow games are split: bright close-ups of a single crop or object, and warmer realistic roleplay or nature scenes.",
+        "text_usage": "Short logo text or one hook phrase (GROWS OFFLINE, 1 in 677,398,704).",
+        "thumbnail_patterns": [
+          {
+            "count": "4/12",
+            "pattern": "One oversized crop, plant or object as the focus"
+          },
+          {
+            "count": "3/12",
+            "pattern": "Cozy indoor roleplay rooms with warm light"
+          },
+          {
+            "count": "5/12",
+            "pattern": "Logo text in a corner"
           }
         ]
       }
@@ -11708,60 +11708,61 @@
       "members_hash": "a9939a2574",
       "type": "mechanic",
       "vision": {
-        "art_style": "Bright simulator ~9/12",
+        "art_style": "Bright simulator / stylized cartoon look in about 10/12; one anime, one dark cinematic.",
         "avoid": [
-          "Dark palettes",
-          "Tiny eggs"
+          "Dark muted palettes",
+          "Long sentences of text"
         ],
-        "date": "2026-12-25",
-        "direction": "Icon: a giant cracked glowing egg with a creature peeking out. Thumbnail: avatar sneaking off with an egg past a sleeping beast, $/s label on top.",
+        "date": "2026-12-26",
+        "direction": "Icon: a giant glowing egg with a tiny avatar reaching for it. Thumbnail: avatar carrying a cracked egg, the rare creature behind, a rainbow $/s number on top.",
         "do": [
-          "Huge glowing egg center frame",
-          "Add egg name and $/s",
-          "Avatar carrying it with YOU! arrow",
-          "Bright sky"
+          "Make the egg or pet glow and fill a third of the frame",
+          "Add a $X/s rainbow number",
+          "Use a red arrow pointing at the prize",
+          "Keep the avatar small to sell the creature's size"
         ],
         "icon_patterns": [
           {
-            "count": "6/12",
-            "pattern": "Egg or pet as hero"
+            "count": "7/12",
+            "pattern": "Glowing egg or rare creature as the hero subject"
           },
           {
-            "count": "3/12",
-            "pattern": "Hourglass countdown overlay"
-          },
-          {
-            "count": "9/12",
-            "pattern": "Bright saturated cartoon"
-          }
-        ],
-        "members_hash": "2167189e6d",
-        "newcomer_shift": "NEW games show sleeping guardians you steal eggs from",
-        "source": "vision",
-        "summary": "Hatch games lead with a big glowing egg or pet plus a money/s number, bright and blocky.",
-        "text_usage": "Egg name + $89,121Sp/s style counters, YOU! callouts",
-        "thumbnail_patterns": [
-          {
-            "count": "3/12",
-            "pattern": "Egg/creature with $ per-second label"
+            "count": "5/12",
+            "pattern": "Countdown hourglass icons"
           },
           {
             "count": "4/12",
-            "pattern": "Avatar carrying egg or pet"
+            "pattern": "Santa hats or snow on the icon"
+          }
+        ],
+        "members_hash": "a9939a2574",
+        "newcomer_shift": "New games pair eggs with a twist verb (steal, stretch arms, ride a dragon) and show voxel creatures.",
+        "source": "vision",
+        "summary": "Hatch games put a glowing egg or rare creature next to a small Roblox avatar, often with a huge per-second money number.",
+        "text_usage": "Rainbow or gold money-per-second numbers, SECRET tags, YOU! callouts; icons mostly countdowns.",
+        "thumbnail_patterns": [
+          {
+            "count": "7/12",
+            "pattern": "Large egg or rare pet beside a small avatar"
+          },
+          {
+            "count": "4/12",
+            "pattern": "Huge $/s number or SECRET label in rainbow text"
           },
           {
             "count": "3/12",
-            "pattern": "Red arrow or YOU! label"
+            "pattern": "Red arrows and YOU! callouts"
           }
         ]
       }
     },
     "mechanic:hit_swing": {
       "art_styles": {
-        "anime": 2,
+        "anime": 1,
         "classic_studs": 1,
+        "dark_gritty": 1,
         "simulator_bright": 4,
-        "stylized": 4
+        "stylized": 5
       },
       "games": [
         {
@@ -11846,7 +11847,7 @@
         },
         {
           "age": 61,
-          "art_style": "anime",
+          "art_style": "stylized",
           "ccu": 17600,
           "icon": "10773149360_i.jpg",
           "id": "10773149360",
@@ -11894,18 +11895,18 @@
         },
         {
           "age": 19,
-          "art_style": "",
+          "art_style": "dark_gritty",
           "ccu": 13421,
           "icon": "10782099613_i.jpg",
           "id": "10782099613",
-          "map_style": "zone_progression",
+          "map_style": "interior",
           "media": [
             "10782099613_m0.jpg",
             "10782099613_m1.jpg",
             "10782099613_m2.jpg"
           ],
           "name": "HANG OR FALL",
-          "style_source": "inferred",
+          "style_source": "vision",
           "young": true
         },
         {
@@ -11914,7 +11915,7 @@
           "ccu": 12474,
           "icon": "10781798986_i.jpg",
           "id": "10781798986",
-          "map_style": "zone_progression",
+          "map_style": "linear_course",
           "media": [
             "10781798986_m0.jpg",
             "10781798986_m1.jpg",
@@ -12055,8 +12056,10 @@
       "label": "Hit / swing / launch",
       "map_styles": {
         "arena": 6,
+        "interior": 1,
+        "linear_course": 1,
         "open_world": 2,
-        "zone_progression": 4
+        "zone_progression": 2
       },
       "media": {
         "hues": [
@@ -12156,50 +12159,50 @@
       "members_hash": "4020477021",
       "type": "mechanic",
       "vision": {
-        "art_style": "Bright stylized/simulator cartoon, ~10/12",
+        "art_style": "Stylized cartoon renders of Roblox avatars dominate (about 9/12); one realistic anime-muscle outlier.",
         "avoid": [
-          "Dark scenes",
-          "Busy multi-panel layouts"
+          "Busy scenes with many small characters",
+          "Dark, low-contrast lighting"
         ],
-        "date": "2026-12-25",
-        "direction": "Icon: a startled avatar face with an object flying past on a glowing arc. Thumbnail: the throw mid-air over a bright map with a ??? target at the end.",
+        "date": "2026-12-26",
+        "direction": "Icon: one character's shocked face close-up as it gets hit, bright sky behind. Thumbnail: the hitter mid-swing on the left, the target flying off with streaks on the right.",
         "do": [
-          "Freeze the moment of impact with a curved trail",
-          "Use one exaggerated scared face",
-          "Bright sky and grass",
-          "Hint a secret reward with ???"
+          "Freeze the instant of impact with motion streaks",
+          "Give the hit target an exaggerated shocked face",
+          "Keep the background a simple bright sky or grass",
+          "Use one bold weapon or object in the foreground"
         ],
         "icon_patterns": [
           {
-            "count": "6/12",
-            "pattern": "Shocked or grimacing Roblox face close-up"
-          },
-          {
-            "count": "5/12",
-            "pattern": "Hourglass countdown overlay"
-          },
-          {
-            "count": "6/12",
-            "pattern": "Bright blue sky background"
-          }
-        ],
-        "members_hash": "53ee050275",
-        "newcomer_shift": "NEW games add secret reward hooks (??? , $1,000,000,000,000) and boxing/hospital themes",
-        "source": "vision",
-        "summary": "Hit/launch games win with exaggerated physics moments: a big face reacting, an object mid-flight and a clear arc.",
-        "text_usage": "Mostly no text; secret value numbers or ??? on a few",
-        "thumbnail_patterns": [
-          {
             "count": "8/12",
-            "pattern": "Character mid-action with motion arc or impact burst"
-          },
-          {
-            "count": "4/12",
-            "pattern": "Pale ragdoll/white figure"
+            "pattern": "Close-up character face or upper body, cartoon render"
           },
           {
             "count": "3/12",
-            "pattern": "Huge number or ??? secret text"
+            "pattern": "Countdown hourglass with big white HOURS text"
+          },
+          {
+            "count": "4/12",
+            "pattern": "Santa hats / snow seasonal touches"
+          }
+        ],
+        "members_hash": "4020477021",
+        "newcomer_shift": "New games lean on countdown icons and on creature/animal targets (rainbow dino, sea monster) instead of people.",
+        "source": "vision",
+        "summary": "Hit games sell the impact moment: a stylized Roblox character mid-swing or mid-hit with a shocked face and motion streaks.",
+        "text_usage": "Little text on thumbnails; icons use only countdown text; one uses a SECRET + huge money number.",
+        "thumbnail_patterns": [
+          {
+            "count": "8/12",
+            "pattern": "Character mid-action hitting, throwing or being punched, with motion lines"
+          },
+          {
+            "count": "5/12",
+            "pattern": "Shocked or screaming face on the victim"
+          },
+          {
+            "count": "5/12",
+            "pattern": "Bright blue sky or open grass background"
           }
         ]
       }
@@ -13068,9 +13071,8 @@
       "art_styles": {
         "anime": 1,
         "classic_studs": 1,
-        "dark_gritty": 1,
         "meme_chaotic": 1,
-        "stylized": 6
+        "stylized": 7
       },
       "games": [
         {
@@ -13123,7 +13125,7 @@
         },
         {
           "age": 2761,
-          "art_style": "dark_gritty",
+          "art_style": "stylized",
           "ccu": 28789,
           "icon": "1176784616_i.jpg",
           "id": "1176784616",
@@ -13523,7 +13525,7 @@
       "art_styles": {
         "anime": 1,
         "classic_studs": 1,
-        "realistic": 4,
+        "realistic": 5,
         "stylized": 1,
         "voxel_blocky": 2
       },
@@ -13610,11 +13612,11 @@
         },
         {
           "age": 70,
-          "art_style": "stylized",
+          "art_style": "realistic",
           "ccu": 14056,
           "icon": "10771544071_i.jpg",
           "id": "10771544071",
-          "map_style": "arena",
+          "map_style": "open_world",
           "media": [
             "10771544071_m0.jpg",
             "10771544071_m1.jpg",
@@ -13626,7 +13628,7 @@
         },
         {
           "age": 14,
-          "art_style": "",
+          "art_style": "stylized",
           "ccu": 10857,
           "icon": "10785758899_i.jpg",
           "id": "10785758899",
@@ -13637,7 +13639,7 @@
             "10785758899_m2.jpg"
           ],
           "name": "Dirt Fest [Sandbox]",
-          "style_source": "keywords",
+          "style_source": "vision",
           "young": false
         },
         {
@@ -13818,9 +13820,9 @@
       "key": "paint_create",
       "label": "Paint / create",
       "map_styles": {
-        "arena": 3,
+        "arena": 2,
         "interior": 2,
-        "open_world": 2,
+        "open_world": 3,
         "plot_base": 3,
         "town_roleplay": 1
       },
@@ -13923,48 +13925,49 @@
       "members_hash": "56bf978e79",
       "type": "mechanic",
       "vision": {
-        "art_style": "Mix of voxel, stylized and realistic; no single style over half",
+        "art_style": "Stylized cartoon in about 9/12, a couple realistic, some voxel.",
         "avoid": [
-          "Busy UI screenshots"
+          "Dark interiors"
         ],
-        "date": "2026-12-25",
-        "direction": "Icon: a pencil sketch popping into a colourful 3D object. Thumbnail: sketch on left, built creation on right, arrow between.",
+        "date": "2026-12-26",
+        "direction": "Icon: a finished colourful build with a proud avatar. Thumbnail: NOOB build left, PRO build right.",
         "do": [
-          "Show a hand drawing that turns into the real object",
-          "Make the creation fill half the frame",
-          "Use a red arrow from sketch to result"
+          "Show a finished impressive build",
+          "Use a NOOB vs PRO split",
+          "Keep a bright sky",
+          "Add one short hook phrase"
         ],
         "icon_patterns": [
           {
-            "count": "5/12",
-            "pattern": "Built object or creation as subject"
-          },
-          {
             "count": "3/12",
-            "pattern": "Shocked avatar reacting"
+            "pattern": "Built house or base as the subject"
           },
           {
-            "count": "4/12",
-            "pattern": "Christmas decor"
+            "count": "5/12",
+            "pattern": "Character close-up"
+          },
+          {
+            "count": "1/12",
+            "pattern": "Countdown icon"
           }
         ],
-        "members_hash": "9d316a5393",
-        "newcomer_shift": "NEW games show drawing-to-vehicle and satisfying sand physics",
+        "members_hash": "56bf978e79",
+        "newcomer_shift": "New games use satisfying physics (sand, hair, glass) and comic faces.",
         "source": "vision",
-        "summary": "Create games show what you made: houses, drawings or satisfying patterns, often with a hand or pencil.",
-        "text_usage": "Light text; SO SATISFYING, NOOB/PRO labels",
+        "summary": "Create games show the finished build big and colourful, often as a NOOB vs PRO split.",
+        "text_usage": "Short hooks: NOOB / PRO, SO SATISFYING, GROW + WIND = ???.",
         "thumbnail_patterns": [
           {
-            "count": "3/12",
-            "pattern": "First-person hands drawing or building"
-          },
-          {
             "count": "4/12",
-            "pattern": "Finished build shown big"
+            "pattern": "Built structure shown large and detailed"
           },
           {
             "count": "2/12",
-            "pattern": "Before/after or noob/pro"
+            "pattern": "NOOB vs PRO split comparison"
+          },
+          {
+            "count": "5/12",
+            "pattern": "Bright blue sky and green grass"
           }
         ]
       }
@@ -13973,25 +13976,25 @@
       "art_styles": {
         "classic_studs": 1,
         "low_poly": 1,
-        "simulator_bright": 2,
+        "simulator_bright": 3,
         "stylized": 3,
         "voxel_blocky": 1
       },
       "games": [
         {
           "age": 27,
-          "art_style": "",
+          "art_style": "simulator_bright",
           "ccu": 12779,
           "icon": "10779831424_i.jpg",
           "id": "10779831424",
-          "map_style": "lobby_rounds",
+          "map_style": "arena",
           "media": [
             "10779831424_m0.jpg",
             "10779831424_m1.jpg",
             "10779831424_m2.jpg"
           ],
           "name": "\ud83d\udca7Water Minigames!",
-          "style_source": "inferred",
+          "style_source": "vision",
           "young": false
         },
         {
@@ -14269,10 +14272,10 @@
       "key": "party_minigames",
       "label": "Party / minigames",
       "map_styles": {
-        "arena": 1,
+        "arena": 2,
         "interior": 2,
         "linear_course": 1,
-        "lobby_rounds": 7,
+        "lobby_rounds": 6,
         "plot_base": 1
       },
       "media": {
@@ -14828,7 +14831,7 @@
       "art_styles": {
         "anime": 1,
         "simulator_bright": 4,
-        "stylized": 1,
+        "stylized": 2,
         "voxel_blocky": 1
       },
       "games": [
@@ -14849,18 +14852,18 @@
         },
         {
           "age": 22,
-          "art_style": "",
+          "art_style": "stylized",
           "ccu": 21879,
           "icon": "10781131971_i.jpg",
           "id": "10781131971",
-          "map_style": "zone_progression",
+          "map_style": "open_world",
           "media": [
             "10781131971_m0.jpg",
             "10781131971_m1.jpg",
             "10781131971_m2.jpg"
           ],
           "name": "+1 Animal Rampage",
-          "style_source": "inferred",
+          "style_source": "vision",
           "young": false
         },
         {
@@ -15117,8 +15120,9 @@
       "label": "+1 stat per action",
       "map_styles": {
         "linear_course": 1,
+        "open_world": 1,
         "plot_base": 1,
-        "zone_progression": 10
+        "zone_progression": 9
       },
       "media": {
         "hues": [
@@ -16131,12 +16135,12 @@
     },
     "mechanic:rng_roll": {
       "art_styles": {
-        "anime": 2,
+        "anime": 1,
         "classic_studs": 1,
-        "dark_gritty": 1,
+        "dark_gritty": 2,
         "realistic": 1,
         "simulator_bright": 4,
-        "stylized": 2
+        "stylized": 3
       },
       "games": [
         {
@@ -16173,7 +16177,7 @@
         },
         {
           "age": 61,
-          "art_style": "anime",
+          "art_style": "stylized",
           "ccu": 17600,
           "icon": "10773149360_i.jpg",
           "id": "10773149360",
@@ -16204,18 +16208,18 @@
         },
         {
           "age": 19,
-          "art_style": "",
+          "art_style": "dark_gritty",
           "ccu": 13421,
           "icon": "10782099613_i.jpg",
           "id": "10782099613",
-          "map_style": "zone_progression",
+          "map_style": "interior",
           "media": [
             "10782099613_m0.jpg",
             "10782099613_m1.jpg",
             "10782099613_m2.jpg"
           ],
           "name": "HANG OR FALL",
-          "style_source": "inferred",
+          "style_source": "vision",
           "young": false
         },
         {
@@ -16430,11 +16434,12 @@
       "label": "RNG roll",
       "map_styles": {
         "arena": 1,
+        "interior": 1,
         "linear_course": 2,
         "lobby_rounds": 2,
         "open_world": 2,
         "plot_base": 3,
-        "zone_progression": 2
+        "zone_progression": 1
       },
       "media": {
         "hues": [
@@ -17904,8 +17909,9 @@
     "mechanic:steal_raid": {
       "art_styles": {
         "anime": 1,
+        "meme_chaotic": 1,
         "realistic": 3,
-        "simulator_bright": 4,
+        "simulator_bright": 3,
         "stylized": 3
       },
       "games": [
@@ -17927,7 +17933,7 @@
         },
         {
           "age": 589,
-          "art_style": "simulator_bright",
+          "art_style": "meme_chaotic",
           "ccu": 83176,
           "icon": "7709344486_i.jpg",
           "id": "7709344486",
@@ -18354,10 +18360,10 @@
     "mechanic:survive_nights": {
       "art_styles": {
         "classic_studs": 1,
-        "dark_gritty": 4,
+        "dark_gritty": 3,
         "meme_chaotic": 1,
         "realistic": 1,
-        "stylized": 4,
+        "stylized": 5,
         "voxel_blocky": 1
       },
       "games": [
@@ -18414,7 +18420,7 @@
           "ccu": 68223,
           "icon": "6331902150_i.jpg",
           "id": "6331902150",
-          "map_style": "lobby_rounds",
+          "map_style": "interior",
           "media": [
             "6331902150_m0.jpg",
             "6331902150_m1.jpg",
@@ -18474,7 +18480,7 @@
         },
         {
           "age": 2761,
-          "art_style": "dark_gritty",
+          "art_style": "stylized",
           "ccu": 28789,
           "icon": "1176784616_i.jpg",
           "id": "1176784616",
@@ -18652,9 +18658,9 @@
       "label": "Survive",
       "map_styles": {
         "arena": 1,
-        "interior": 3,
+        "interior": 4,
         "linear_course": 2,
-        "lobby_rounds": 2,
+        "lobby_rounds": 1,
         "open_world": 3,
         "tower_defense_lanes": 1
       },
@@ -18811,9 +18817,8 @@
     "mechanic:tower_defense": {
       "art_styles": {
         "anime": 3,
-        "dark_gritty": 1,
         "simulator_bright": 1,
-        "stylized": 4
+        "stylized": 5
       },
       "games": [
         {
@@ -18850,7 +18855,7 @@
         },
         {
           "age": 2761,
-          "art_style": "dark_gritty",
+          "art_style": "stylized",
           "ccu": 28789,
           "icon": "1176784616_i.jpg",
           "id": "1176784616",
@@ -19664,58 +19669,58 @@
       "members_hash": "ea1e77d2f8",
       "type": "mechanic",
       "vision": {
-        "art_style": "Bright stylized/simulator ~8/12",
+        "art_style": "Stylized bright cartoon in about 10/12.",
         "avoid": [
-          "Many small items"
+          "Clutter around the item"
         ],
-        "date": "2026-12-25",
-        "direction": "Icon: a single glowing limited item in a card frame. Thumbnail: avatar shocked beside the item with ONLY X LEFT text.",
+        "date": "2026-12-26",
+        "direction": "Icon: a sparkling rare item in a hand. Thumbnail: avatar showing the item with an excited face, logo in the corner.",
         "do": [
-          "Show one glowing rare item",
-          "Add a scarcity line (ONLY 35)",
-          "Shocked avatar beside it",
-          "Neon card frame"
+          "Hold the rare item close to camera",
+          "Add sparkle or glow on the item",
+          "Use a clean bright background",
+          "Show the owner's excited face"
         ],
         "icon_patterns": [
           {
             "count": "6/12",
-            "pattern": "Single item or creature as hero"
+            "pattern": "One prized item front and centre"
           },
           {
-            "count": "3/12",
-            "pattern": "Avatar holding the prize"
-          },
-          {
-            "count": "8/12",
-            "pattern": "Bright saturated colours"
-          }
-        ],
-        "members_hash": "8de1888894",
-        "newcomer_shift": "NEW games sell limited-supply items, card binders and rare usernames",
-        "source": "vision",
-        "summary": "Trading games highlight one rare, shiny item and the chase to own it.",
-        "text_usage": "Scarcity text like ONLY 35 OF EACH; username reveals",
-        "thumbnail_patterns": [
-          {
-            "count": "3/12",
-            "pattern": "Rare item glowing / limited supply text"
+            "count": "5/12",
+            "pattern": "Bright saturated gradient backgrounds"
           },
           {
             "count": "2/12",
-            "pattern": "Card or collection binder"
+            "pattern": "Countdown NOW icons"
+          }
+        ],
+        "members_hash": "ea1e77d2f8",
+        "newcomer_shift": "New entries focus on usernames, cases and football academies.",
+        "source": "vision",
+        "summary": "Trading games show one prized item held up close: a gem, gun skin, ball or pet, with bright gradients.",
+        "text_usage": "Logos, GROW & SELL, short tags.",
+        "thumbnail_patterns": [
+          {
+            "count": "6/12",
+            "pattern": "Character holding or reacting to a rare item"
           },
           {
-            "count": "3/12",
-            "pattern": "Shocked avatar"
+            "count": "4/12",
+            "pattern": "Logo in a corner"
+          },
+          {
+            "count": "2/12",
+            "pattern": "NOOB vs PRO or case-opening layout"
           }
         ]
       }
     },
     "mechanic:tycoon_build": {
       "art_styles": {
+        "classic_studs": 1,
         "dark_gritty": 1,
         "realistic": 2,
-        "simulator_bright": 1,
         "stylized": 4,
         "voxel_blocky": 4
       },
@@ -19865,7 +19870,7 @@
         },
         {
           "age": 39,
-          "art_style": "simulator_bright",
+          "art_style": "classic_studs",
           "ccu": 16527,
           "icon": "10777341527_i.jpg",
           "id": "10777341527",
@@ -20564,13 +20569,14 @@
     },
     "niche:brainrot": {
       "art_styles": {
-        "simulator_bright": 4,
+        "meme_chaotic": 1,
+        "simulator_bright": 3,
         "stylized": 1
       },
       "games": [
         {
           "age": 589,
-          "art_style": "simulator_bright",
+          "art_style": "meme_chaotic",
           "ccu": 83176,
           "icon": "7709344486_i.jpg",
           "id": "7709344486",
@@ -21364,18 +21370,18 @@
       "art_styles": {
         "anime": 1,
         "classic_studs": 1,
-        "realistic": 1,
+        "realistic": 2,
         "simulator_bright": 1,
-        "stylized": 4
+        "stylized": 3
       },
       "games": [
         {
           "age": 1165,
-          "art_style": "stylized",
+          "art_style": "realistic",
           "ccu": 38306,
           "icon": "5203828273_i.jpg",
           "id": "5203828273",
-          "map_style": "town_roleplay",
+          "map_style": "interior",
           "media": [
             "5203828273_m0.jpg",
             "5203828273_m1.jpg",
@@ -21654,9 +21660,10 @@
       "key": "dress_up",
       "label": "Dress up",
       "map_styles": {
+        "interior": 1,
         "linear_course": 4,
         "lobby_rounds": 3,
-        "town_roleplay": 4
+        "town_roleplay": 3
       },
       "media": {
         "hues": [
@@ -26841,10 +26848,9 @@
     "niche:simulator": {
       "art_styles": {
         "anime": 1,
-        "dark_gritty": 1,
         "realistic": 4,
         "simulator_bright": 3,
-        "stylized": 3
+        "stylized": 4
       },
       "games": [
         {
@@ -26881,7 +26887,7 @@
         },
         {
           "age": 2761,
-          "art_style": "dark_gritty",
+          "art_style": "stylized",
           "ccu": 28789,
           "icon": "1176784616_i.jpg",
           "id": "1176784616",
@@ -27243,15 +27249,15 @@
     },
     "niche:sports": {
       "art_styles": {
-        "anime": 2,
+        "anime": 1,
         "realistic": 1,
         "simulator_bright": 2,
-        "stylized": 7
+        "stylized": 8
       },
       "games": [
         {
           "age": 739,
-          "art_style": "anime",
+          "art_style": "stylized",
           "ccu": 71258,
           "icon": "6931042565_i.jpg",
           "id": "6931042565",
@@ -27647,14 +27653,14 @@
     },
     "niche:steal_a": {
       "art_styles": {
-        "meme_chaotic": 1,
-        "simulator_bright": 5,
+        "meme_chaotic": 2,
+        "simulator_bright": 4,
         "voxel_blocky": 1
       },
       "games": [
         {
           "age": 589,
-          "art_style": "simulator_bright",
+          "art_style": "meme_chaotic",
           "ccu": 83176,
           "icon": "7709344486_i.jpg",
           "id": "7709344486",
@@ -28475,7 +28481,7 @@
           "ccu": 68223,
           "icon": "6331902150_i.jpg",
           "id": "6331902150",
-          "map_style": "lobby_rounds",
+          "map_style": "interior",
           "media": [
             "6331902150_m0.jpg",
             "6331902150_m1.jpg",
@@ -28746,9 +28752,8 @@
       "label": "Survival",
       "map_styles": {
         "arena": 1,
-        "interior": 3,
+        "interior": 4,
         "linear_course": 2,
-        "lobby_rounds": 1,
         "open_world": 5
       },
       "media": {
@@ -28856,9 +28861,8 @@
     "niche:tower_defense": {
       "art_styles": {
         "anime": 2,
-        "dark_gritty": 1,
         "realistic": 1,
-        "stylized": 4,
+        "stylized": 5,
         "voxel_blocky": 1
       },
       "games": [
@@ -28896,7 +28900,7 @@
         },
         {
           "age": 2761,
-          "art_style": "dark_gritty",
+          "art_style": "stylized",
           "ccu": 28789,
           "icon": "1176784616_i.jpg",
           "id": "1176784616",
@@ -29661,8 +29665,9 @@
     "subgenre:1 vs All": {
       "art_styles": {
         "classic_studs": 2,
-        "dark_gritty": 5,
-        "meme_chaotic": 1
+        "dark_gritty": 4,
+        "meme_chaotic": 1,
+        "stylized": 1
       },
       "games": [
         {
@@ -29686,7 +29691,7 @@
           "ccu": 68223,
           "icon": "6331902150_i.jpg",
           "id": "6331902150",
-          "map_style": "lobby_rounds",
+          "map_style": "interior",
           "media": [
             "6331902150_m0.jpg",
             "6331902150_m1.jpg",
@@ -29729,11 +29734,11 @@
         },
         {
           "age": 3465,
-          "art_style": "dark_gritty",
+          "art_style": "stylized",
           "ccu": 18390,
           "icon": "372226183_i.jpg",
           "id": "372226183",
-          "map_style": "lobby_rounds",
+          "map_style": "interior",
           "media": [
             "372226183_m0.jpg",
             "372226183_m1.jpg",
@@ -29957,8 +29962,8 @@
       "label": "1 vs All",
       "map_styles": {
         "arena": 2,
-        "interior": 2,
-        "lobby_rounds": 8
+        "interior": 4,
+        "lobby_rounds": 6
       },
       "media": {
         "hues": [
@@ -31474,11 +31479,11 @@
     },
     "subgenre:Battlegrounds & Fighting": {
       "art_styles": {
-        "anime": 2,
+        "anime": 1,
         "classic_studs": 1,
         "realistic": 2,
         "simulator_bright": 1,
-        "stylized": 3,
+        "stylized": 4,
         "voxel_blocky": 2
       },
       "games": [
@@ -31577,7 +31582,7 @@
         },
         {
           "age": 61,
-          "art_style": "anime",
+          "art_style": "stylized",
           "ccu": 17600,
           "icon": "10773149360_i.jpg",
           "id": "10773149360",
@@ -32630,25 +32635,25 @@
     "subgenre:Classic Obby": {
       "art_styles": {
         "classic_studs": 1,
-        "dark_gritty": 1,
+        "dark_gritty": 2,
         "simulator_bright": 1,
         "stylized": 1
       },
       "games": [
         {
           "age": 19,
-          "art_style": "",
+          "art_style": "dark_gritty",
           "ccu": 13421,
           "icon": "10782099613_i.jpg",
           "id": "10782099613",
-          "map_style": "zone_progression",
+          "map_style": "interior",
           "media": [
             "10782099613_m0.jpg",
             "10782099613_m1.jpg",
             "10782099613_m2.jpg"
           ],
           "name": "HANG OR FALL",
-          "style_source": "inferred",
+          "style_source": "vision",
           "young": false
         },
         {
@@ -32902,9 +32907,9 @@
       "key": "Classic Obby",
       "label": "Classic Obby",
       "map_styles": {
+        "interior": 1,
         "linear_course": 9,
-        "lobby_rounds": 1,
-        "zone_progression": 1
+        "lobby_rounds": 1
       },
       "media": {
         "hues": [
@@ -33784,17 +33789,17 @@
     },
     "subgenre:Dress Up": {
       "art_styles": {
-        "realistic": 2,
-        "stylized": 5
+        "realistic": 3,
+        "stylized": 4
       },
       "games": [
         {
           "age": 1165,
-          "art_style": "stylized",
+          "art_style": "realistic",
           "ccu": 38306,
           "icon": "5203828273_i.jpg",
           "id": "5203828273",
-          "map_style": "town_roleplay",
+          "map_style": "interior",
           "media": [
             "5203828273_m0.jpg",
             "5203828273_m1.jpg",
@@ -33968,8 +33973,9 @@
       "key": "Dress Up",
       "label": "Dress Up",
       "map_styles": {
+        "interior": 1,
         "lobby_rounds": 4,
-        "town_roleplay": 3
+        "town_roleplay": 2
       },
       "media": {
         "hues": [
@@ -35478,7 +35484,7 @@
         "anime": 1,
         "dark_gritty": 1,
         "simulator_bright": 6,
-        "stylized": 2
+        "stylized": 3
       },
       "games": [
         {
@@ -35547,18 +35553,18 @@
         },
         {
           "age": 22,
-          "art_style": "",
+          "art_style": "stylized",
           "ccu": 21879,
           "icon": "10781131971_i.jpg",
           "id": "10781131971",
-          "map_style": "zone_progression",
+          "map_style": "open_world",
           "media": [
             "10781131971_m0.jpg",
             "10781131971_m1.jpg",
             "10781131971_m2.jpg"
           ],
           "name": "+1 Animal Rampage",
-          "style_source": "inferred",
+          "style_source": "vision",
           "young": false
         },
         {
@@ -35774,8 +35780,8 @@
       "map_styles": {
         "interior": 3,
         "linear_course": 1,
-        "open_world": 2,
-        "zone_progression": 5
+        "open_world": 3,
+        "zone_progression": 4
       },
       "media": {
         "hues": [
@@ -40726,7 +40732,7 @@
       "art_styles": {
         "classic_studs": 1,
         "simulator_bright": 1,
-        "stylized": 3,
+        "stylized": 4,
         "voxel_blocky": 5
       },
       "games": [
@@ -40780,7 +40786,7 @@
         },
         {
           "age": 14,
-          "art_style": "",
+          "art_style": "stylized",
           "ccu": 10857,
           "icon": "10785758899_i.jpg",
           "id": "10785758899",
@@ -40791,7 +40797,7 @@
             "10785758899_m2.jpg"
           ],
           "name": "Dirt Fest [Sandbox]",
-          "style_source": "keywords",
+          "style_source": "vision",
           "young": false
         },
         {
@@ -41718,14 +41724,14 @@
     },
     "subgenre:Sports": {
       "art_styles": {
-        "anime": 3,
+        "anime": 2,
         "realistic": 1,
-        "stylized": 7
+        "stylized": 8
       },
       "games": [
         {
           "age": 739,
-          "art_style": "anime",
+          "art_style": "stylized",
           "ccu": 71258,
           "icon": "6931042565_i.jpg",
           "id": "6931042565",
@@ -42527,9 +42533,8 @@
     "subgenre:Tower Defense": {
       "art_styles": {
         "anime": 5,
-        "dark_gritty": 1,
         "realistic": 1,
-        "stylized": 3
+        "stylized": 4
       },
       "games": [
         {
@@ -42580,7 +42585,7 @@
         },
         {
           "age": 2761,
-          "art_style": "dark_gritty",
+          "art_style": "stylized",
           "ccu": 28789,
           "icon": "1176784616_i.jpg",
           "id": "1176784616",
@@ -43697,7 +43702,9 @@
     "subgenre:Tycoon": {
       "art_styles": {
         "anime": 1,
-        "simulator_bright": 9,
+        "classic_studs": 1,
+        "meme_chaotic": 1,
+        "simulator_bright": 7,
         "stylized": 2
       },
       "games": [
@@ -43739,7 +43746,7 @@
           "ccu": 129954,
           "icon": "10776692342_i.jpg",
           "id": "10776692342",
-          "map_style": "zone_progression",
+          "map_style": "linear_course",
           "media": [
             "10776692342_m0.jpg",
             "10776692342_m1.jpg",
@@ -43767,7 +43774,7 @@
         },
         {
           "age": 589,
-          "art_style": "simulator_bright",
+          "art_style": "meme_chaotic",
           "ccu": 83176,
           "icon": "7709344486_i.jpg",
           "id": "7709344486",
@@ -43831,7 +43838,7 @@
         },
         {
           "age": 39,
-          "art_style": "simulator_bright",
+          "art_style": "classic_studs",
           "ccu": 16527,
           "icon": "10777341527_i.jpg",
           "id": "10777341527",
@@ -43883,7 +43890,7 @@
           "ccu": 12474,
           "icon": "10781798986_i.jpg",
           "id": "10781798986",
-          "map_style": "zone_progression",
+          "map_style": "linear_course",
           "media": [
             "10781798986_m0.jpg",
             "10781798986_m1.jpg",
@@ -43994,9 +44001,10 @@
       "key": "Tycoon",
       "label": "Tycoon",
       "map_styles": {
+        "linear_course": 2,
         "plot_base": 7,
         "town_roleplay": 1,
-        "zone_progression": 4
+        "zone_progression": 2
       },
       "media": {
         "hues": [
@@ -44100,7 +44108,7 @@
     },
     "subgenre:Vehicle Sim": {
       "art_styles": {
-        "realistic": 8,
+        "realistic": 10,
         "stylized": 1
       },
       "games": [
@@ -44202,23 +44210,23 @@
         },
         {
           "age": 16,
-          "art_style": "",
+          "art_style": "realistic",
           "ccu": 11693,
           "icon": "10783713927_i.jpg",
           "id": "10783713927",
-          "map_style": "",
+          "map_style": "open_world",
           "media": [
             "10783713927_m0.jpg",
             "10783713927_m1.jpg",
             "10783713927_m2.jpg"
           ],
           "name": "Truck Driver",
-          "style_source": "",
+          "style_source": "vision",
           "young": false
         },
         {
           "age": 182,
-          "art_style": "",
+          "art_style": "realistic",
           "ccu": 10925,
           "icon": "10402038432_i.jpg",
           "id": "10402038432",
@@ -44228,7 +44236,7 @@
             "10402038432_m1.jpg"
           ],
           "name": "[\ud83d\udd25UPDATE!] QuietRiders",
-          "style_source": "keywords",
+          "style_source": "vision",
           "young": false
         },
         {
@@ -44396,7 +44404,7 @@
       "label": "Vehicle Sim",
       "map_styles": {
         "linear_course": 3,
-        "open_world": 6,
+        "open_world": 7,
         "plot_base": 2
       },
       "media": {
@@ -45340,7 +45348,7 @@
     "theme:animals": {
       "art_styles": {
         "simulator_bright": 7,
-        "stylized": 3,
+        "stylized": 4,
         "voxel_blocky": 1
       },
       "games": [
@@ -45398,7 +45406,7 @@
           "ccu": 129954,
           "icon": "10776692342_i.jpg",
           "id": "10776692342",
-          "map_style": "zone_progression",
+          "map_style": "linear_course",
           "media": [
             "10776692342_m0.jpg",
             "10776692342_m1.jpg",
@@ -45490,18 +45498,18 @@
         },
         {
           "age": 22,
-          "art_style": "",
+          "art_style": "stylized",
           "ccu": 21879,
           "icon": "10781131971_i.jpg",
           "id": "10781131971",
-          "map_style": "zone_progression",
+          "map_style": "open_world",
           "media": [
             "10781131971_m0.jpg",
             "10781131971_m1.jpg",
             "10781131971_m2.jpg"
           ],
           "name": "+1 Animal Rampage",
-          "style_source": "inferred",
+          "style_source": "vision",
           "young": true
         },
         {
@@ -45638,11 +45646,12 @@
       "label": "Animals",
       "map_styles": {
         "arena": 1,
+        "linear_course": 1,
         "lobby_rounds": 1,
-        "open_world": 1,
+        "open_world": 2,
         "plot_base": 3,
         "town_roleplay": 1,
-        "zone_progression": 5
+        "zone_progression": 3
       },
       "media": {
         "hues": [
@@ -46196,13 +46205,14 @@
     },
     "theme:brainrot": {
       "art_styles": {
-        "simulator_bright": 4,
+        "meme_chaotic": 1,
+        "simulator_bright": 3,
         "stylized": 1
       },
       "games": [
         {
           "age": 589,
-          "art_style": "simulator_bright",
+          "art_style": "meme_chaotic",
           "ccu": 83176,
           "icon": "7709344486_i.jpg",
           "id": "7709344486",
@@ -48563,7 +48573,7 @@
           "ccu": 13364,
           "icon": "10766972131_i.jpg",
           "id": "10766972131",
-          "map_style": "zone_progression",
+          "map_style": "linear_course",
           "media": [
             "10766972131_m0.jpg",
             "10766972131_m1.jpg",
@@ -48802,10 +48812,10 @@
       "key": "food",
       "label": "Food / candy",
       "map_styles": {
-        "linear_course": 2,
+        "linear_course": 3,
         "open_world": 4,
         "plot_base": 1,
-        "zone_progression": 3
+        "zone_progression": 2
       },
       "media": {
         "hues": [
@@ -50642,10 +50652,11 @@
     },
     "theme:military": {
       "art_styles": {
-        "classic_studs": 1,
+        "classic_studs": 2,
         "low_poly": 1,
-        "simulator_bright": 2,
-        "stylized": 4
+        "realistic": 1,
+        "simulator_bright": 1,
+        "stylized": 3
       },
       "games": [
         {
@@ -50666,7 +50677,7 @@
         },
         {
           "age": 39,
-          "art_style": "simulator_bright",
+          "art_style": "classic_studs",
           "ccu": 16527,
           "icon": "10777341527_i.jpg",
           "id": "10777341527",
@@ -50682,11 +50693,11 @@
         },
         {
           "age": 70,
-          "art_style": "stylized",
+          "art_style": "realistic",
           "ccu": 14056,
           "icon": "10771544071_i.jpg",
           "id": "10771544071",
-          "map_style": "arena",
+          "map_style": "open_world",
           "media": [
             "10771544071_m0.jpg",
             "10771544071_m1.jpg",
@@ -50937,9 +50948,9 @@
       "key": "military",
       "label": "Military / war",
       "map_styles": {
-        "arena": 5,
+        "arena": 4,
         "interior": 1,
-        "open_world": 1,
+        "open_world": 2,
         "plot_base": 4,
         "zone_progression": 1
       },
@@ -51046,8 +51057,9 @@
     },
     "theme:money": {
       "art_styles": {
+        "classic_studs": 1,
         "realistic": 3,
-        "simulator_bright": 5,
+        "simulator_bright": 4,
         "stylized": 3
       },
       "games": [
@@ -51085,7 +51097,7 @@
         },
         {
           "age": 39,
-          "art_style": "simulator_bright",
+          "art_style": "classic_studs",
           "ccu": 16527,
           "icon": "10777341527_i.jpg",
           "id": "10777341527",
@@ -53980,9 +53992,9 @@
     "theme:seasonal": {
       "art_styles": {
         "anime": 2,
-        "dark_gritty": 3,
+        "dark_gritty": 1,
         "simulator_bright": 2,
-        "stylized": 5
+        "stylized": 7
       },
       "games": [
         {
@@ -54067,7 +54079,7 @@
         },
         {
           "age": 2761,
-          "art_style": "dark_gritty",
+          "art_style": "stylized",
           "ccu": 28789,
           "icon": "1176784616_i.jpg",
           "id": "1176784616",
@@ -54099,11 +54111,11 @@
         },
         {
           "age": 3465,
-          "art_style": "dark_gritty",
+          "art_style": "stylized",
           "ccu": 18390,
           "icon": "372226183_i.jpg",
           "id": "372226183",
-          "map_style": "lobby_rounds",
+          "map_style": "interior",
           "media": [
             "372226183_m0.jpg",
             "372226183_m1.jpg",
@@ -54276,8 +54288,7 @@
       "label": "Seasonal / holiday",
       "map_styles": {
         "arena": 1,
-        "interior": 2,
-        "lobby_rounds": 1,
+        "interior": 3,
         "open_world": 4,
         "tower_defense_lanes": 2,
         "town_roleplay": 1,
@@ -54834,15 +54845,15 @@
     },
     "theme:sports": {
       "art_styles": {
-        "anime": 2,
+        "anime": 1,
         "realistic": 1,
         "simulator_bright": 1,
-        "stylized": 7
+        "stylized": 8
       },
       "games": [
         {
           "age": 739,
-          "art_style": "anime",
+          "art_style": "stylized",
           "ccu": 71258,
           "icon": "6931042565_i.jpg",
           "id": "6931042565",
@@ -55236,18 +55247,18 @@
     "theme:stone_rocks": {
       "art_styles": {
         "anime": 1,
-        "dark_gritty": 2,
+        "dark_gritty": 1,
         "simulator_bright": 3,
-        "stylized": 1
+        "stylized": 2
       },
       "games": [
         {
           "age": 3465,
-          "art_style": "dark_gritty",
+          "art_style": "stylized",
           "ccu": 18390,
           "icon": "372226183_i.jpg",
           "id": "372226183",
-          "map_style": "lobby_rounds",
+          "map_style": "interior",
           "media": [
             "372226183_m0.jpg",
             "372226183_m1.jpg",
@@ -55533,8 +55544,8 @@
       "label": "Stones / rocks / ores",
       "map_styles": {
         "arena": 2,
+        "interior": 1,
         "linear_course": 1,
-        "lobby_rounds": 1,
         "open_world": 3,
         "plot_base": 1,
         "town_roleplay": 1,
