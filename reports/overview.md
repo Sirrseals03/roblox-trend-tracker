@@ -44,7 +44,7 @@
 - Mouse Hide & Seek: 0 → 29,495 CCU
 - GOOF [HORROR]: 8,882 → 32,060 CCU
 - 🎄Half Ragdoll: 0 → 21,241 CCU
-- [👻] Reverse Tower Defense: 15,687 → 35,323 CCU
+- [❄️] Reverse Tower Defense: 15,687 → 35,323 CCU
 
 ## Last 30 days
 
@@ -87,7 +87,7 @@
 
 - Thrift Off!: 0 → 67,873 CCU
 - THE BLEAK: 0 → 36,892 CCU
-- [👻] Reverse Tower Defense: 0 → 34,625 CCU
+- [❄️] Reverse Tower Defense: 0 → 34,625 CCU
 - [BIG UPD] Ragdoll Prison: 0 → 34,502 CCU
 - GOOF [HORROR]: 0 → 31,789 CCU
 - Siren: INVASION: 0 → 30,151 CCU
