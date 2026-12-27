@@ -241,50 +241,52 @@
       ]
     },
     "mechanic:fight_battle": {
-      "art_style": "Anime and stylized cartoon dominate (about 7/12); a few realistic military shots.",
+      "art_style": "Anime splash art for the biggest (3/12), stylized cartoon and voxel for NEW games, realistic for military/physics.",
       "avoid": [
-        "Calm, flat lighting",
-        "Empty arena shots"
+        "Cluttered crowds where no fighter stands out"
       ],
-      "date": "2026-12-26",
-      "direction": "Icon: a fighter's face lit by a glowing power. Thumbnail: two fighters clashing with energy effects, logo in the corner.",
+      "date": "2026-12-27",
+      "direction": "Icon: one fighter mid-swing with glowing VFX. Thumbnail: two teams facing off with a hit landing in the centre.",
       "do": [
-        "Use an angry or determined close-up face",
-        "Add a big glowing power effect",
-        "Use dark red, purple or blue contrast",
-        "Show a face-off composition on the thumbnail"
+        "Show a clear face-off between two sides",
+        "Add strong VFX on the hit",
+        "Use one fighter close-up for the icon"
       ],
       "icon_patterns": [
         {
-          "count": "6/12",
-          "pattern": "Intense character face or anime fighter"
+          "count": "9/12",
+          "pattern": "Single fighter or weapon close-up"
         },
         {
           "count": "5/12",
-          "pattern": "Dark backgrounds with red/purple glow"
+          "pattern": "Intense VFX, fire or glow"
         },
         {
-          "count": "2/12",
-          "pattern": "Countdown placeholder icons"
+          "count": "3/12",
+          "pattern": "Game logo on icon"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Holiday hat"
         }
       ],
-      "members_hash": "83e078eccd",
-      "newcomer_shift": "New entries copy known anime looks, show crashing planes and voxel bed wars; more realistic vehicle damage.",
+      "members_hash": "72b5e533d5",
+      "newcomer_shift": "NEW games show physical comedy hits, voxel bed battles and vehicle combat instead of anime powers.",
       "source": "vision",
-      "summary": "Fight games use intense character faces and powers: anime fighters, glowing effects and dark red/purple palettes.",
-      "text_usage": "Logo text and short slogans like AWAKEN YOUR POWER.",
+      "summary": "Fight winners use dramatic character art with heavy VFX, split between anime splash art and clean first-person weapon shots.",
+      "text_usage": "Logos on anime games; NEW games mostly no text except a health bar or game name.",
       "thumbnail_patterns": [
         {
           "count": "5/12",
-          "pattern": "Two fighters facing off or one powering up"
+          "pattern": "Two sides facing off or attacker vs target"
         },
         {
-          "count": "5/12",
-          "pattern": "Big glowing VFX: fire, energy, aura"
+          "count": "4/12",
+          "pattern": "Heavy colour VFX (fire, purple energy)"
         },
         {
-          "count": "5/12",
-          "pattern": "Game logo in a lower corner"
+          "count": "4/12",
+          "pattern": "Realistic or clean grey environment"
         }
       ]
     },
@@ -384,145 +386,166 @@
       ]
     },
     "mechanic:grow_farm": {
-      "art_style": "Mixed: stylized cartoon (about 6/12) and realistic/painterly (about 5/12).",
+      "art_style": "Mixed: bright simulator/blocky look (~6/12) vs warm realistic-lit roleplay interiors (~4/12).",
       "avoid": [
-        "Wide shots where the crop is tiny"
+        "Dark night scenes",
+        "Long text"
       ],
-      "date": "2026-12-26",
-      "direction": "Icon: a single glowing oversized crop with a farmer avatar beside it. Thumbnail: the same crop exploding with growth, a short hook line on top.",
+      "date": "2026-12-27",
+      "direction": "Icon: a small character pulling or hugging a giant glowing crop. Thumbnail: the crop bursting out of the ground with a big rainbow odds number above it.",
       "do": [
-        "Make one crop or plant huge in frame",
-        "Add a single short hook line",
-        "Use warm or bright saturated lighting",
-        "Show a small avatar for scale"
+        "Make the growing thing huge next to a tiny character",
+        "Add one short hook line (odds or 'grows offline')",
+        "Use flat green grass and blue sky",
+        "Show the reward glowing or rare-looking"
       ],
       "icon_patterns": [
         {
-          "count": "6/12",
-          "pattern": "Character portrait close-up"
+          "count": "5/12",
+          "pattern": "Character interacting with an oversized object (tree, egg, crop, seed)"
+        },
+        {
+          "count": "7/12",
+          "pattern": "Bright saturated colours, grass green or sky blue"
         },
         {
           "count": "5/12",
-          "pattern": "Warm or bright single-colour backgrounds"
+          "pattern": "Game logo text on icon"
         },
-        {
-          "count": "3/12",
-          "pattern": "Countdown or logo-only icons"
-        }
-      ],
-      "members_hash": "1745995a31",
-      "newcomer_shift": "New games show bold character faces (barber, rapper style) and pink roleplay homes rather than crops.",
-      "source": "vision",
-      "summary": "Grow games are split: bright close-ups of a single crop or object, and warmer realistic roleplay or nature scenes.",
-      "text_usage": "Short logo text or one hook phrase (GROWS OFFLINE, 1 in 677,398,704).",
-      "thumbnail_patterns": [
         {
           "count": "4/12",
-          "pattern": "One oversized crop, plant or object as the focus"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Cozy indoor roleplay rooms with warm light"
-        },
+          "pattern": "Character portrait close-up"
+        }
+      ],
+      "members_hash": "c0dca0bd87",
+      "newcomer_shift": "NEW games use big rarity odds text, angry faces with star ratings, and celebrity-style avatar portraits.",
+      "source": "vision",
+      "summary": "Grow/farm winners pair a simple Roblox character with an oversized crop, egg or growth object on bright green or sky backgrounds.",
+      "text_usage": "Short bold hooks: 'GROWS OFFLINE', '1 in 677,398,704', 'Egg SECRET'; logos on roleplay icons.",
+      "thumbnail_patterns": [
         {
           "count": "5/12",
-          "pattern": "Logo text in a corner"
+          "pattern": "Giant growth object dominating the frame"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Big odds or offline text (1 in X, GROWS OFFLINE, Egg SECRET)"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Warm cosy interior scene (roleplay games)"
         }
       ]
     },
     "mechanic:hatch_gacha": {
-      "art_style": "Bright simulator / stylized cartoon look in about 10/12; one anime, one dark cinematic.",
+      "art_style": "Bright simulator style dominates (~8/12); anime pixel art and dark cinematic for a few leaders.",
       "avoid": [
         "Dark muted palettes",
-        "Long sentences of text"
+        "Showing many small eggs instead of one hero egg"
       ],
-      "date": "2026-12-26",
-      "direction": "Icon: a giant glowing egg with a tiny avatar reaching for it. Thumbnail: avatar carrying a cracked egg, the rare creature behind, a rainbow $/s number on top.",
+      "date": "2026-12-27",
+      "direction": "Icon: a character holding a glowing rainbow egg overhead on blue sky. Thumbnail: the egg and the legendary pet it hatches, with a big outlined $/s number and an arrow.",
       "do": [
-        "Make the egg or pet glow and fill a third of the frame",
-        "Add a $X/s rainbow number",
-        "Use a red arrow pointing at the prize",
-        "Keep the avatar small to sell the creature's size"
+        "Make the egg glow with rainbow or galaxy effects",
+        "Show a character lifting it overhead",
+        "Put a big $/s number in outlined yellow text",
+        "Add an arrow pointing at the prize"
       ],
       "icon_patterns": [
         {
           "count": "7/12",
-          "pattern": "Glowing egg or rare creature as the hero subject"
+          "pattern": "Egg or pet as the hero object"
         },
         {
-          "count": "5/12",
-          "pattern": "Countdown hourglass icons"
+          "count": "6/12",
+          "pattern": "Roblox character carrying or reaching for it"
         },
         {
-          "count": "4/12",
-          "pattern": "Santa hats or snow on the icon"
+          "count": "6/12",
+          "pattern": "Holiday hat or snow"
+        },
+        {
+          "count": "9/12",
+          "pattern": "Bright saturated background"
         }
       ],
-      "members_hash": "a9939a2574",
-      "newcomer_shift": "New games pair eggs with a twist verb (steal, stretch arms, ride a dragon) and show voxel creatures.",
+      "members_hash": "5ebbfe0ec1",
+      "newcomer_shift": "NEW games add a steal/chase angle: a character running off with an egg, 'HUSS HUSS!' callouts.",
       "source": "vision",
-      "summary": "Hatch games put a glowing egg or rare creature next to a small Roblox avatar, often with a huge per-second money number.",
-      "text_usage": "Rainbow or gold money-per-second numbers, SECRET tags, YOU! callouts; icons mostly countdowns.",
+      "summary": "Hatch winners show a character holding or chasing a glowing rare egg or pet, with big income/odds text and rainbow effects.",
+      "text_usage": "Thumbnails use bold outlined income text ($8B/s, $89,121Sp/s) and egg names; icons mostly no text.",
       "thumbnail_patterns": [
         {
-          "count": "7/12",
-          "pattern": "Large egg or rare pet beside a small avatar"
+          "count": "5/12",
+          "pattern": "Big yellow/rainbow text with $/s or egg name"
         },
         {
           "count": "4/12",
-          "pattern": "Huge $/s number or SECRET label in rainbow text"
+          "pattern": "Rainbow/glowing legendary creature next to the egg"
         },
         {
           "count": "3/12",
-          "pattern": "Red arrows and YOU! callouts"
+          "pattern": "Red arrows or 'YOU!' callouts"
         }
       ]
     },
     "mechanic:hit_swing": {
-      "art_style": "Stylized cartoon renders of Roblox avatars dominate (about 9/12); one realistic anime-muscle outlier.",
+      "art_style": "Stylized glossy cartoon renders dominate (~10/12); two NEW games lean dark/creepy (creature, monkey).",
       "avoid": [
-        "Busy scenes with many small characters",
-        "Dark, low-contrast lighting"
+        "Busy text or logos on the icon",
+        "Static standing poses"
       ],
-      "date": "2026-12-26",
-      "direction": "Icon: one character's shocked face close-up as it gets hit, bright sky behind. Thumbnail: the hitter mid-swing on the left, the target flying off with streaks on the right.",
+      "date": "2026-12-27",
+      "direction": "Icon: tight close-up of a shocked character just as they get hit, on a bright sky. Thumbnail: the full hit moment with motion lines and a launch arc, the victim flying across a funny setting.",
       "do": [
-        "Freeze the instant of impact with motion streaks",
-        "Give the hit target an exaggerated shocked face",
-        "Keep the background a simple bright sky or grass",
-        "Use one bold weapon or object in the foreground"
+        "Show one character mid-impact with a huge reaction face",
+        "Add motion streaks or a launch arc so the action reads instantly",
+        "Use a bright sky or clean saturated background",
+        "Keep the icon a close-up face with no text"
       ],
       "icon_patterns": [
         {
+          "count": "10/12",
+          "pattern": "Single character face or upper body filling the frame, close-up"
+        },
+        {
           "count": "8/12",
-          "pattern": "Close-up character face or upper body, cartoon render"
+          "pattern": "Exaggerated expression (shock, pain, grin, rage)"
         },
         {
-          "count": "3/12",
-          "pattern": "Countdown hourglass with big white HOURS text"
+          "count": "5/12",
+          "pattern": "Santa hat or holiday prop"
         },
         {
-          "count": "4/12",
-          "pattern": "Santa hats / snow seasonal touches"
+          "count": "8/12",
+          "pattern": "Bright blue sky or saturated background"
+        },
+        {
+          "count": "12/12",
+          "pattern": "No text on icon"
         }
       ],
-      "members_hash": "4020477021",
-      "newcomer_shift": "New games lean on countdown icons and on creature/animal targets (rainbow dino, sea monster) instead of people.",
+      "members_hash": "d23d30266e",
+      "newcomer_shift": "NEW games add a comedic setting (airplane cabin, creature lair) and a clear victim reaction; one uses a rainbow creature target.",
       "source": "vision",
-      "summary": "Hit games sell the impact moment: a stylized Roblox character mid-swing or mid-hit with a shocked face and motion streaks.",
-      "text_usage": "Little text on thumbnails; icons use only countdown text; one uses a SECRET + huge money number.",
+      "summary": "Hit/launch winners show a shocked or smug Roblox character mid-impact in a bright, cartoony render, with almost no text.",
+      "text_usage": "Icons have no text; thumbnails rarely use text beyond a small '???' or a $/s number.",
       "thumbnail_patterns": [
         {
           "count": "8/12",
-          "pattern": "Character mid-action hitting, throwing or being punched, with motion lines"
+          "pattern": "Mid-action impact pose: punch, kick, fling or slip with motion lines/streaks"
         },
         {
-          "count": "5/12",
-          "pattern": "Shocked or screaming face on the victim"
+          "count": "7/12",
+          "pattern": "Victim with screaming/dazed face"
         },
         {
-          "count": "5/12",
-          "pattern": "Bright blue sky or open grass background"
+          "count": "10/12",
+          "pattern": "Stylized glossy Roblox render with soft lighting"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Big arc or trajectory line showing the launch"
         }
       ]
     },
@@ -625,49 +648,49 @@
       ]
     },
     "mechanic:paint_create": {
-      "art_style": "Stylized cartoon in about 9/12, a couple realistic, some voxel.",
+      "art_style": "Split: realistic/cinematic (~5/12), voxel builds (~3/12), stylized cartoon for the rest.",
       "avoid": [
-        "Dark interiors"
+        "Empty plots",
+        "Tiny unreadable builds"
       ],
-      "date": "2026-12-26",
-      "direction": "Icon: a finished colourful build with a proud avatar. Thumbnail: NOOB build left, PRO build right.",
+      "date": "2026-12-27",
+      "direction": "Icon: a hand placing the final piece on a cosy finished build. Thumbnail: NOOB vs PRO split showing a tiny start and a huge finished creation.",
       "do": [
-        "Show a finished impressive build",
-        "Use a NOOB vs PRO split",
-        "Keep a bright sky",
-        "Add one short hook phrase"
+        "Show the best possible build or the most satisfying moment",
+        "Use a NOOB vs PRO split when progression is visual",
+        "Keep text to one short hook"
       ],
       "icon_patterns": [
         {
+          "count": "6/12",
+          "pattern": "Built structure or vehicle as the subject"
+        },
+        {
           "count": "3/12",
-          "pattern": "Built house or base as the subject"
+          "pattern": "Voxel/blocky materials"
         },
         {
           "count": "5/12",
-          "pattern": "Character close-up"
-        },
-        {
-          "count": "1/12",
-          "pattern": "Countdown icon"
+          "pattern": "Character face close-up"
         }
       ],
-      "members_hash": "56bf978e79",
-      "newcomer_shift": "New games use satisfying physics (sand, hair, glass) and comic faces.",
+      "members_hash": "5cf18f9b5e",
+      "newcomer_shift": "NEW games use reaction faces and short formula text (GROW + WIND = ???, SO SATISFYING).",
       "source": "vision",
-      "summary": "Create games show the finished build big and colourful, often as a NOOB vs PRO split.",
-      "text_usage": "Short hooks: NOOB / PRO, SO SATISFYING, GROW + WIND = ???.",
+      "summary": "Create/sandbox winners show the finished build or the satisfying physics moment, split between bright voxel builds and realistic-lit scenes.",
+      "text_usage": "Light: 'NOOB vs PRO', 'SO SATISFYING', 'GROW + WIND = ???' short hooks; often none.",
       "thumbnail_patterns": [
         {
           "count": "4/12",
-          "pattern": "Built structure shown large and detailed"
+          "pattern": "Finished build shown big and detailed"
         },
         {
-          "count": "2/12",
-          "pattern": "NOOB vs PRO split comparison"
+          "count": "4/12",
+          "pattern": "Destruction or physics chaos (crashes, smashes)"
         },
         {
           "count": "5/12",
-          "pattern": "Bright blue sky and green grass"
+          "pattern": "Realistic lighting and materials"
         }
       ]
     },
@@ -1252,48 +1275,49 @@
       ]
     },
     "theme:anime": {
-      "art_style": "anime illustration dominates (about 8/12)",
+      "art_style": "Anime splash art (~7/12); pixel-anime and simple Roblox scenes for the rest.",
       "avoid": [
-        "blurry logo-only thumbnails"
+        "Using recognizable licensed anime characters",
+        "Blurry background-only art"
       ],
-      "date": "2026-12-24",
-      "direction": "Icon: an anime hero portrait with fire or lightning behind and the logo below. Thumbnail: two rivals split diagonally with VFX between them.",
+      "date": "2026-12-27",
+      "direction": "Icon: an original anime fighter with glowing eyes and a bold logo. Thumbnail: a card pull moment with rarity glow and a big odds number.",
       "do": [
-        "Use a drawn anime hero with intense eyes",
-        "Split the frame between two rivals",
-        "Add a bright UPDATE badge"
+        "Use strong anime character art with glow",
+        "Show cards or summons if the game has them",
+        "Add a bold logo or one big number"
       ],
       "icon_patterns": [
         {
           "count": "7/12",
-          "pattern": "drawn anime character portrait"
+          "pattern": "Anime character splash art"
         },
         {
           "count": "6/12",
-          "pattern": "logo text on the icon"
+          "pattern": "Game logo on icon"
         },
         {
-          "count": "3/12",
-          "pattern": "plain Roblox noob instead of anime art"
+          "count": "6/12",
+          "pattern": "Dark purple/red palette with glow"
         }
       ],
-      "members_hash": "6c84dd5e63",
-      "newcomer_shift": "NEW games mix Roblox avatars with anime cards and team-building framing",
+      "members_hash": "e426ce9375",
+      "newcomer_shift": "NEW games put anime cards or faces on bright Roblox grass (sniping, team building) instead of full splash art.",
       "source": "vision",
-      "summary": "Anime games use hand-drawn anime character art with fire or lightning backdrops and bold logos.",
-      "text_usage": "logos plus UPDATE badges; odds text and short calls (BEAT THE BOSSES)",
+      "summary": "Anime winners use dense anime splash art with heavy logos and odds text, while NEW games mix anime faces into simple Roblox scenes.",
+      "text_usage": "Logos everywhere; odds numbers and 'BUILD YOUR ANIME TEAM' style headline text.",
       "thumbnail_patterns": [
         {
           "count": "4/12",
-          "pattern": "two-character split or versus layout"
+          "pattern": "Two anime characters facing off"
         },
         {
-          "count": "6/12",
-          "pattern": "glowing VFX (fire, lightning, aura)"
+          "count": "2/12",
+          "pattern": "Huge odds text (1 in 834,821,999)"
         },
         {
-          "count": "1/12",
-          "pattern": "rarity odds text (1 in 834,821,999)"
+          "count": "3/12",
+          "pattern": "Card or summon UI shown"
         }
       ]
     },
@@ -1560,94 +1584,99 @@
       ]
     },
     "theme:space": {
-      "art_style": "stylized cartoon renders (about 9/12) with vivid cosmic purples and blues",
+      "art_style": "Stylized cartoon and bright simulator dominate (~8/12); a couple of dark/realistic.",
       "avoid": [
-        "dim realistic space with no character"
+        "Plain grey sci-fi interiors"
       ],
-      "date": "2026-12-24",
-      "direction": "Icon: a character with a glowing object against a starfield and Earth. Thumbnail: the object streaking toward a black hole or planet with a comet trail.",
+      "date": "2026-12-27",
+      "direction": "Icon: a character launching something toward a glowing planet. Thumbnail: Earth below, a swirling black hole and a '???' hook.",
       "do": [
-        "Put Earth or a planet in frame for scale",
-        "Use a glowing purple black hole or comet trail",
-        "Keep a reacting character in the foreground"
+        "Put a planet or black hole in the frame",
+        "Use deep blue/purple space with neon glow",
+        "Add one short mystery hook like '???'"
       ],
       "icon_patterns": [
         {
           "count": "4/12",
-          "pattern": "planet or cosmic glow in frame"
-        },
-        {
-          "count": "2/12",
-          "pattern": "hourglass countdown overlay"
-        },
-        {
-          "count": "4/12",
-          "pattern": "cartoon creature with big eyes (alien, monkey, gingerbread)"
-        }
-      ],
-      "members_hash": "91ffc6d509",
-      "newcomer_shift": "NEW games show Earth exploding or dragons in cosmic rifts: destruction over exploration",
-      "source": "vision",
-      "summary": "Space-themed games lean on planet-scale stakes: Earth in frame, black holes and things hurled at or through space.",
-      "text_usage": "minimal; '???' mysteries and logos",
-      "thumbnail_patterns": [
-        {
-          "count": "4/12",
-          "pattern": "Earth seen from space being hit or launched past"
+          "pattern": "Goofy creature or monkey face with big eyes"
         },
         {
           "count": "3/12",
-          "pattern": "swirling black hole or purple cosmic effects"
+          "pattern": "Planet, black hole or glowing orb"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Holiday hat or decor"
+        }
+      ],
+      "members_hash": "264f4725aa",
+      "newcomer_shift": "NEW games are ragdoll/physics and warlord strategy rather than planet power fantasies.",
+      "source": "vision",
+      "summary": "Space-tagged winners show a planet or black hole being hit or launched at, mixed with goofy creature faces, in very saturated colours.",
+      "text_usage": "Light: '???', '$8B/s', 'BECOME A WARLORD'.",
+      "thumbnail_patterns": [
+        {
+          "count": "3/12",
+          "pattern": "Earth/planet with energy blast or black hole"
         },
         {
           "count": "6/12",
-          "pattern": "cartoon character reacting in foreground"
+          "pattern": "Saturated rainbow or neon palette"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Comedic creature reaction"
         }
       ]
     },
     "theme:superheroes": {
-      "art_style": "split between anime (5/12) and stylized Roblox hero renders",
+      "art_style": "Anime splash art (~4/12) and stylized hero renders with heavy glow (~6/12).",
       "avoid": [
-        "heroes standing still with no effect"
+        "Using real licensed hero likenesses",
+        "Flat lighting"
       ],
-      "date": "2026-12-24",
-      "direction": "Icon: a hero with glowing fists or aura close up. Thumbnail: the hero blasting or lifting a huge object with power trails and a one-word verb.",
+      "date": "2026-12-27",
+      "direction": "Icon: an original masked hero charging a glowing green power. Thumbnail: the beam blasting a target with +1 popups flying off.",
       "do": [
-        "Wrap the hero in a bright glowing aura",
-        "Show the power hitting something",
-        "Add a one-word verb in bold caps"
+        "Show a power beam or energy blast clearly",
+        "Use a dark background so the glow pops",
+        "Pick one hero figure for the icon"
       ],
       "icon_patterns": [
         {
-          "count": "7/12",
-          "pattern": "glowing aura or energy effects around the character"
+          "count": "9/12",
+          "pattern": "Hero or villain figure with glowing power (green/purple)"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Dark or space background"
         },
         {
           "count": "4/12",
-          "pattern": "anime hero portraits"
+          "pattern": "Anime character art"
         },
         {
-          "count": "3/12",
-          "pattern": "lifting or punching something huge"
+          "count": "4/12",
+          "pattern": "Holiday hat"
         }
       ],
-      "members_hash": "6912bf43dc",
-      "newcomer_shift": "NEW games use villain faces (green-glow masks) and +1 power counters",
+      "members_hash": "186a2521f3",
+      "newcomer_shift": "NEW games lean on a single villain-style figure, dark backgrounds and +1 growth popups.",
       "source": "vision",
-      "summary": "Power games show a hero mid-power: glowing energy, cape or aura, and a feat of strength.",
-      "text_usage": "logos and one-word calls (SURVIVE, SUMMON, AWAKEN YOUR POWER!)",
+      "summary": "Superhero winners show a caped or armored hero firing a glowing power beam, often a villain-like green armored figure, on dark space or city backgrounds.",
+      "text_usage": "Mostly logos; NEW games use one word ('SURVIVE') or +1 popups.",
       "thumbnail_patterns": [
         {
-          "count": "7/12",
-          "pattern": "power effects (green, purple, fire) mid-use"
+          "count": "6/12",
+          "pattern": "Energy beam or power effect hitting something"
         },
         {
-          "count": "3/12",
-          "pattern": "versus or transformation framing"
+          "count": "4/12",
+          "pattern": "Green armored villain look"
         },
         {
-          "count": "3/12",
-          "pattern": "logo-heavy title cards"
+          "count": "2/12",
+          "pattern": "Big odds or +1 numbers"
         }
       ]
     }
