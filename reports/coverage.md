@@ -1,6 +1,6 @@
 # Tracker 2.4.0 | Collection health
 
-Updated 2026-12-29T22:07:23Z · 6,554 active games
+Updated 2026-12-29T22:37:19Z · 6,554 active games
 
 **0/7 qualifying UTC days** · Training gate closed
 
@@ -13,7 +13,7 @@ UTC day | Valid slots / 48 | Missed completed slots | Games with 40+ slots
 2026-12-26 | 41 | 7 | 6,145
 2026-12-27 | 41 | 7 | 6,230
 2026-12-28 | 30 | 18 | 0
-2026-12-29 | 28 | 17 | 0
+2026-12-29 | 29 | 17 | 0
 
 **0 active games** have 40+ readings on each of the last seven completed UTC days.
 Each poll must cover 90% of the current active roster. Only the first valid reading per game per half-hour counts.
