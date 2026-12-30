@@ -1,389 +1,405 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "ideas": [
     {
-      "title": "Hatch Star Pups for Cash 🐶",
+      "title": "Stock Shelves for Aliens 👽",
       "scope": "medium",
       "genre": "Simulator · Space",
       "mechanics": [
-        "Hatch / gacha",
-        "Sell / run a shop"
+        "Sell / run a shop",
+        "Tycoon / base building"
       ],
       "theme": "Space",
-      "hook": "Hatch alien puppies from meteor eggs, then sell them from your own pet shop on a space station to visiting aliens who each want a different kind of pup.",
+      "hook": "Run the only corner store on a busy space station. Alien ships dock every few minutes, walk your aisles and buy the strange goods their planet needs.",
       "core_loop": [
-        "Buy a meteor egg with stardust",
-        "Hatch it into a star pup with a random rarity and planet type",
-        "Put pups in your shop window and set a price",
-        "Aliens walk in, browse and buy the pups they like",
-        "Spend profit on better eggs and unlock the next planet dock"
+        "Fly a cargo pod to nearby moons to pick up goods",
+        "Stock shelves and set prices",
+        "Aliens dock, shop and pay in stardust",
+        "Buy new aisles, freezers and checkout bots",
+        "Unlock the next station ring with richer species"
       ],
-      "twist": "Each alien species only pays top price for pups from its home planet, so you plan which eggs to hatch around who is docking at your station this hour.",
+      "twist": "Each alien species reads your shelves differently: what one race calls a snack another calls a weapon, so the same item sells for 5x on the right dock day.",
       "monetization": [
-        "2x hatch luck pass",
-        "Auto-hatch pass",
-        "Extra shop window slots (storage)",
-        "VIP dock that brings richer alien customers"
+        "2x stardust pass",
+        "Auto-restock bot (speed)",
+        "Extra aisle storage pass",
+        "VIP dock for rich alien shoppers"
       ],
       "retention": [
-        "Pet index for every planet",
-        "Rotating alien visitor schedule",
-        "Rebuild and expand your shop plot",
-        "Codes for free meteor eggs"
+        "Alien species index",
+        "Rotating dock schedule each hour",
+        "Store makeover tiers",
+        "Codes for free cargo runs"
       ],
-      "why_now": "Sell / run a shop x Space is the top gap in the data (score 8.78, thin). Sell / run a shop is the fastest rising mechanic at 2.87 (up 0.27 this week) and Hatch + Sell is the strongest pair: 5 new games with 883,218 CCU, led by Chop a Tree and Grow an Egg [🎄] (175,111 CCU). Space is rising at 2.32 with Throw An Egg Into Space (51,756 CCU).",
+      "why_now": "Sell / run a shop x Space is the top gap in the data (score 8.04, thin). Sell / run a shop is the fastest rising mechanic at 2.80 (up 0.23 this week) and Space is rising at 2.20 with Throw An Egg Into Space (56,111 CCU) and 🎁Road to Area 51 (37,010 CCU). Interiors are rising at 1.59, led by Thrift Off! (109,281 CCU).",
       "inspired_by": [
-        "Chop a Tree and Grow an Egg [🎄]",
-        "Throw An Egg Into Space",
-        "💰 Sneaky Thief [🎁]"
+        "Thrift Off!",
+        "[🛍️] My Mall Empire",
+        "Throw An Egg Into Space"
       ],
-      "differentiator": "Space games launch or throw eggs; here the egg is stock in your own shop and the customers decide what is worth hatching.",
+      "differentiator": "Space games throw or launch things; here space is a customer base, and reading alien tastes is the skill.",
+      "art_style": "simulator_bright",
+      "map_style": "interior"
+    },
+    {
+      "title": "Trade Orbs for Combos 🔮",
+      "scope": "medium",
+      "genre": "Action · Superheroes",
+      "mechanics": [
+        "Trading",
+        "Fight / battle"
+      ],
+      "theme": "Superheroes / powers",
+      "hook": "Every power is a glowing orb you can hold two of at once. Trade orbs with other players to build the strongest two-power combo, then defend the city when the villain alarm goes off.",
+      "core_loop": [
+        "Get a random power orb from the daily drop",
+        "Trade orbs in the plaza with other heroes",
+        "Slot two orbs to unlock a combo move",
+        "Fight villain raids in the city",
+        "Earn rarer orbs and hero rank from each raid"
+      ],
+      "twist": "Combos are secret: fire plus ice makes steam cloak, but nobody knows the full list, so players trade to experiment and the first to find a combo gets their name on it.",
+      "monetization": [
+        "Third orb slot pass",
+        "VIP trade booth",
+        "2x hero rank multiplier",
+        "Extra orb storage"
+      ],
+      "retention": [
+        "Combo discovery book with first-finder names",
+        "Villain raid every 10 minutes",
+        "Daily free orb",
+        "Weekly hero rank board"
+      ],
+      "why_now": "Trading x Superheroes / powers is the second gap in the data (score 5.52, thin). Superheroes / powers is rising at 2.65 (up 0.23) with [🎄] Superhero Sim (16,631 CCU) and Destroy Planets for Powers! (13,325 CCU). Trading is at 1.37 with only 11 new games.",
+      "inspired_by": [
+        "[🎄] Superhero Sim",
+        "Destroy Planets for Powers!",
+        "OpenCraft [NEW SMP 🌎]"
+      ],
+      "differentiator": "Hero games hand you powers by grinding; here powers are traded goods and the combos are a server-wide puzzle.",
+      "art_style": "stylized",
+      "map_style": "open_world"
+    },
+    {
+      "title": "Forge Rings for Planets 🪐",
+      "scope": "large",
+      "genre": "Simulator · Space",
+      "mechanics": [
+        "Forge / craft",
+        "Break / mine / dig"
+      ],
+      "theme": "Space",
+      "hook": "You own a small bare planet. Mine asteroids for ore, forge it into giant rings and set them around your planet. Every ring boosts your income and makes your planet glow on the server map.",
+      "core_loop": [
+        "Fly out and crack asteroids for ore",
+        "Smelt ore types at your forge",
+        "Forge a ring band and pick its colour",
+        "Set it around your planet for passive income",
+        "Unlock deeper asteroid belts with rarer ore"
+      ],
+      "twist": "Ring bands stack like a recipe: the order of metals decides the bonus, so a gold-ice-gold ring is worth far more than ice-gold-gold.",
+      "monetization": [
+        "2x ore multiplier",
+        "Fast smelt pass (speed)",
+        "VIP asteroid belt",
+        "Extra ring slots"
+      ],
+      "retention": [
+        "Ring recipe book",
+        "Planet beauty leaderboard",
+        "New asteroid belt each update",
+        "Offline smelting"
+      ],
+      "why_now": "Forge / craft x Space is an open gap (score 4.31). Space is rising at 2.20 with Throw An Egg Into Space (56,111 CCU) and 🎁Road to Area 51 (37,010 CCU). Forge / craft is at 1.20 across 20 spread-out new games, and Break / mine / dig is at 1.23 with Destroy Planets for Powers! (13,325 CCU).",
+      "inspired_by": [
+        "Destroy Planets for Powers!",
+        "Craft Every Element",
+        "Throw An Egg Into Space"
+      ],
+      "differentiator": "Space crafting games build ships; here the product is your own planet's look, and the recipe order is the depth.",
       "art_style": "simulator_bright",
       "map_style": "zone_progression"
     },
     {
-      "title": "Swap Mixtapes for Fans 📼",
-      "scope": "small",
-      "genre": "Social · Music",
-      "mechanics": [
-        "Trading",
-        "Party / minigames"
-      ],
-      "theme": "Music / dance",
-      "hook": "Everyone spawns with a random mixtape of 3 songs. Trade tracks with other players to build the best tape, then play it at the block party and see who draws the biggest crowd.",
-      "core_loop": [
-        "Open a free daily cassette for random tracks",
-        "Trade tracks with players on the boardwalk",
-        "Build a 3-track mixtape",
-        "Play it at the block party stage",
-        "Earn fans and rarer cassettes from the crowd vote"
-      ],
-      "twist": "Tracks gain value when they are rare on the server, so the hit song of one server can be worthless on the next and players hop to sell high.",
-      "monetization": [
-        "VIP trade booth",
-        "2x fans multiplier",
-        "Extra mixtape storage slots"
-      ],
-      "retention": [
-        "Track collection index",
-        "Weekly chart of the most played tapes",
-        "Daily free cassette"
-      ],
-      "why_now": "Trading x Music / dance is an open gap (score 1.9, thin). Trading is rising at 1.41 with only 11 new games, and Music / dance is at 1.14 with 🕺Trending Emote Dance (12,352 CCU), [❄️] Jazz Band Simulator (8,371 CCU) and Grow A Concert (5,362 CCU).",
-      "inspired_by": [
-        "🕺Trending Emote Dance",
-        "[❄️] Jazz Band Simulator",
-        "Grow A Concert"
-      ],
-      "differentiator": "Music games here are about performing; this one makes the songs themselves the trade goods.",
-      "art_style": "stylized",
-      "map_style": "town_roleplay"
-    },
-    {
-      "title": "Forge Boots for the Moon 🥾",
+      "title": "Sketch Huts for Sloths 🦥",
       "scope": "medium",
-      "genre": "Racing · Space",
-      "mechanics": [
-        "Forge / craft",
-        "Race / drive"
-      ],
-      "theme": "Space",
-      "hook": "Mine moon ore, forge it into rocket boots at your anvil, then race other players across low-gravity moon tracks. Better boots mean longer jumps and faster laps.",
-      "core_loop": [
-        "Collect moon ore along the track edges",
-        "Forge ore into boot parts (soles, thrusters, springs)",
-        "Equip the boots and race a lunar course",
-        "Win stardust and rare ore from placings",
-        "Forge stronger boots to unlock the next moon"
-      ],
-      "twist": "Every boot has a weight stat: heavy boots grip craters, light boots fly far, so the best build changes per track.",
-      "monetization": [
-        "2x forge speed pass",
-        "VIP anvil with an extra part slot",
-        "Ore storage pass"
-      ],
-      "retention": [
-        "Weekly track leaderboard",
-        "Boot recipe index",
-        "New moon track each update"
-      ],
-      "why_now": "Forge / craft x Space is a gap (score 5.28). Forge / craft is at 1.38 (up 0.26 this week) with 💰 Sneaky Thief [🎁] (30,763 CCU) and [🎄XMAS] Hideout (20,087 CCU). Space is rising at 2.32, and Linear course maps are at 1.34 with 86 new games, led by 🎁Road to Area 51 (42,576 CCU).",
-      "inspired_by": [
-        "💰 Sneaky Thief [🎁]",
-        "[🎄XMAS] Hideout",
-        "🎁Road to Area 51"
-      ],
-      "differentiator": "Space racers hand you a vehicle; here you build the gear yourself, piece by piece, and the track tests your build.",
-      "art_style": "stylized",
-      "map_style": "linear_course"
-    },
-    {
-      "title": "Build a Block Jungle 🌴",
-      "scope": "small",
-      "genre": "Sandbox · Nature",
+      "genre": "Simulator · Nature",
       "mechanics": [
         "Paint / create",
         "Tycoon / base building"
       ],
       "theme": "Jungle / nature",
-      "hook": "Get a bare voxel plot and build a jungle on it block by block: trees, rivers, waterfalls. Wild animals move in when your jungle has the right plants, and visitors pay to see them.",
+      "hook": "Draw a hut on a jungle tree and it pops into a real 3D build. Sloths, toucans and monkeys move into the huts they like and pay you in fruit.",
       "core_loop": [
-        "Place voxel blocks to shape land, water and trees",
-        "Plant jungle plants to attract animal species",
-        "Animals arrive and roam your plot",
-        "Visitors pay entry based on your animals",
-        "Spend earnings on new block types and bigger plots"
+        "Pick a tree on your jungle plot",
+        "Draw the hut outline with your brush",
+        "Watch it pop into 3D and furnish it",
+        "Animals move in and drop fruit",
+        "Spend fruit on bigger brushes and rarer animals"
       ],
-      "twist": "Each animal needs a specific habitat recipe (a toucan needs tall trees near water), so building is a puzzle, not just decoration.",
+      "twist": "Each animal judges the drawing: sloths want low wide huts, monkeys want tall ones with ropes, so how you draw decides who moves in.",
       "monetization": [
-        "Extra plot size pass",
-        "2x visitor cash multiplier",
-        "VIP block palette",
-        "Block storage pass"
+        "Golden brush (2x fruit)",
+        "Extra tree slots (storage)",
+        "VIP rare animal lure",
+        "Colour pack"
       ],
       "retention": [
         "Animal index",
-        "Weekly best jungle vote",
-        "New block sets each update"
+        "Weekly drawing theme contest",
+        "Plot visits and likes",
+        "Daily fruit basket"
       ],
-      "why_now": "Paint / create x Jungle / nature is a thin gap (score 3.17). Voxel / blocky is the fastest rising art style at 1.98 and the Sandbox subgenre is up 0.58 this week to 1.91, led by Voxel Building Sandbox 🔨 (21,431 CCU) and [🔨] Block Building Sandbox [PLOTS] (20,870 CCU). Paint / create is at 1.22 with 32 new games.",
+      "why_now": "Paint / create x Jungle / nature is an open gap (score 3.94, thin). Paint / create is up 0.47 this week to 1.50 with [🔨] Block Building Sandbox [PLOTS] (22,378 CCU) and the new Draw Your Bodyguard, and Jungle / nature is at 1.45 led by Chop a Tree and Grow an Egg [🎄] (201,530 CCU).",
       "inspired_by": [
-        "Voxel Building Sandbox 🔨",
+        "Draw Your Bodyguard",
         "[🔨] Block Building Sandbox [PLOTS]",
-        "OpenCraft [NEW SMP 🌎]"
+        "Chop a Tree and Grow an Egg [🎄]"
       ],
-      "differentiator": "Block sandboxes build houses; this one builds a living habitat where what you place decides which animals show up.",
-      "art_style": "voxel_blocky",
+      "differentiator": "Drawing games turn a sketch into a fighter or a goal; here the sketch is housing, and animals reward good design.",
+      "art_style": "stylized",
       "map_style": "plot_base"
     },
     {
-      "title": "Farm Kelp for Cash 🌿",
+      "title": "Draw Pets for Eggs 🥚",
       "scope": "small",
-      "genre": "Simulator · Ocean",
+      "genre": "Simulator · Pets",
       "mechanics": [
-        "Grow / farm",
-        "Sell / run a shop"
-      ],
-      "theme": "Ocean / pirates",
-      "hook": "Grow kelp on your sea-floor plot, harvest it and sell kelp snacks from your underwater shack to fish customers swimming by.",
-      "core_loop": [
-        "Plant kelp seeds on your sea-floor plot",
-        "Wait for them to grow (they keep growing offline)",
-        "Harvest and turn kelp into snacks",
-        "Sell snacks at your shack window",
-        "Buy rarer seeds and a bigger plot"
-      ],
-      "twist": "Currents shift every few minutes and carry customers past different shacks, so you move your shop sign to catch the flow.",
-      "monetization": [
-        "2x growth speed multiplier",
-        "VIP shack spot on the main current",
-        "Lucky seed pass"
-      ],
-      "retention": [
-        "Offline growth",
-        "Mutation kelp to collect",
-        "Trade rare seeds with friends"
-      ],
-      "why_now": "Grow + Sell is a strong pair: 4 new games with 186,265 CCU. Grow / farm is rising at 1.67 (up 0.24 this week) and Ocean / pirates is at 1.38 (up 0.28), with คนใต้เนทีฟ - Native Southerner (49,814 CCU) and Surf Giant Wave (16,765 CCU).",
-      "inspired_by": [
-        "คนใต้เนทีฟ - Native Southerner",
-        "Chop a Tree and Grow an Egg [🎄]",
-        "Surf Giant Wave"
-      ],
-      "differentiator": "Farming games sit on land; this one moves the whole loop underwater with currents that change who walks past your shop.",
-      "art_style": "simulator_bright",
-      "map_style": "plot_base"
-    },
-    {
-      "title": "Smack Sharks for Treasure 🦈",
-      "scope": "small",
-      "genre": "Simulator · Ocean",
-      "mechanics": [
-        "Hit / swing / launch",
+        "Paint / create",
         "Hatch / gacha"
       ],
-      "theme": "Ocean / pirates",
-      "hook": "Stand on a pier with a giant paddle and smack sharks out of the water. The harder the hit, the farther they fly and the rarer the treasure chest they cough up.",
+      "theme": "Eggs",
+      "hook": "Doodle any pet you want, seal the drawing in an egg and hatch it. The egg rolls a rarity, so your doodle comes out plain, shiny or rainbow.",
       "core_loop": [
-        "Time your swing as a shark jumps",
-        "Launch it for distance",
-        "Collect the treasure chest it drops",
-        "Open chests for paddles and pet fish",
-        "Upgrade your paddle to reach bigger sharks"
+        "Draw a pet on the sketch pad",
+        "Seal it in an egg",
+        "Hatch it to roll a rarity",
+        "Pets follow you and boost coin pickup",
+        "Spend coins on better egg shells and brushes"
       ],
-      "twist": "Each shark species jumps on a different rhythm, so timing matters as much as power.",
+      "twist": "Other players can hatch copies of your drawing from the shared egg shelf, and you earn a coin every time they do.",
       "monetization": [
-        "2x power multiplier",
-        "VIP pier with rarer sharks",
-        "Auto-open chests pass"
+        "Lucky shell pass",
+        "Auto-hatch",
+        "Extra pet storage",
+        "Bigger canvas pass"
       ],
       "retention": [
-        "Distance leaderboard",
-        "Pet fish index",
-        "New shark species each update"
+        "Your drawings' hatch count",
+        "Daily top doodle on the shelf",
+        "Rarity index",
+        "Codes for free shells"
       ],
-      "why_now": "Hit / swing / launch is at 1.55 with 75 new games, the most spread-out rising mechanic, led by Throw An Egg Into Space (51,756 CCU) and [UPD 3.1] Ragdoll Prison (19,187 CCU). Hatch + Hit is a pair with 4 new games and 57,568 CCU, and Ocean / pirates is up 0.28 this week to 1.38.",
+      "why_now": "Paint / create x Eggs is an open gap (score 3.46, thin). Paint / create is up 0.47 this week to 1.50, and Hatch / gacha sits at 1.46 with egg games like Spear and Hatch (13,160 CCU) and Race An Egg (9,712 CCU). \"___ for ___\" titles lead the formulas at 1.96, with Snipe For Animals at 94,307 CCU.",
       "inspired_by": [
-        "Throw An Egg Into Space",
-        "[UPD 3.1] Ragdoll Prison",
-        "Surf Giant Wave"
+        "Spear and Hatch",
+        "Race An Egg",
+        "[2V2] Draw to Score!"
       ],
-      "differentiator": "Launch games hit eggs or people; here the target fights back with its own timing, and the loot is a chest, not just a number.",
+      "differentiator": "Every egg game has fixed pets; here players design the pets and get paid when others hatch them.",
       "art_style": "simulator_bright",
       "map_style": "zone_progression"
     },
     {
-      "title": "Build a Robot Night Watch 🤖",
-      "scope": "large",
-      "genre": "Survival · Robots",
+      "title": "+1 Size Per Trade 📦",
+      "scope": "small",
+      "genre": "Social · Trading",
       "mechanics": [
-        "Survive",
-        "Tycoon / base building"
+        "Trading",
+        "+1 stat per action"
       ],
-      "theme": "Robots / mechs",
-      "hook": "By day, run a robot factory on your plot. By night, something comes out of the fog, and the robots you built are all that stands between it and your factory.",
+      "theme": "Giant / huge",
+      "hook": "Every finished trade makes both players +1 size. Trade anything with anyone and grow until you tower over the server.",
       "core_loop": [
-        "Build and upgrade factory machines by day",
-        "Assemble guard robots from parts",
-        "Place robots around your plot",
-        "Survive the night as creatures attack",
-        "Use salvage from the night to build better robots"
+        "Pick up random junk items around the map",
+        "Offer trades to other players",
+        "Both players grow +1 on every accepted trade",
+        "Bigger players reach high shelves with rare items",
+        "Use size to unlock giant-only zones"
       ],
-      "twist": "Robots you build learn from each night they survive, so a veteran robot is worth more than a new one and losing it hurts.",
+      "twist": "Unfair trades shrink the winner, so the best way to grow fast is to give good deals.",
       "monetization": [
-        "VIP factory with an extra assembly line",
-        "2x salvage multiplier",
-        "Extra robot storage",
-        "Speed pass for faster building"
+        "VIP trade booth",
+        "2x size per trade",
+        "Extra backpack slots",
+        "Size lock after rebirth"
       ],
       "retention": [
-        "Nights survived streak",
-        "Robot index",
-        "New night creature each week"
+        "Biggest player board",
+        "Daily junk drop",
+        "Rebirth with a permanent size bonus",
+        "Giant-only zones"
       ],
-      "why_now": "Survive + Tycoon is a strong pair: 11 new games with 76,006 CCU, led by [Pt 2] Horror Stories [The Hob] (47,637 CCU). Robots / mechs is rising at 1.38 with 11 new games spread out, Horror is at 1.40 with 46 new games, and Dark / gritty art is at 1.09.",
+      "why_now": "Trading x Giant / huge is an open gap (score 2.89, thin). \"+1 ___\" titles are up 0.25 this week to 1.13 with +1 Animal Rampage (34,145 CCU), and Giant / huge is at 1.18 across 41 new games with Surf Giant Wave (35,358 CCU).",
       "inspired_by": [
-        "[Pt 2] Horror Stories [The Hob]",
-        "[UPD! 🚀] Build an AI",
-        "❄️ Horror One Block [GUNS]"
+        "+1 Animal Rampage",
+        "Surf Giant Wave",
+        "Forest Market [You Sell, I Offer]"
       ],
-      "differentiator": "Night survival games make you fight; here your factory makes your defenders, so the tycoon and the survival feed each other.",
-      "art_style": "dark_gritty",
+      "differentiator": "+1 games grow you by grinding alone; this one only grows you through other players.",
+      "art_style": "simulator_bright",
+      "map_style": "open_world"
+    },
+    {
+      "title": "Kick Eggs for Pets ⚽",
+      "scope": "small",
+      "genre": "Simulator · Sports",
+      "mechanics": [
+        "Hit / swing / launch",
+        "Hatch / gacha"
+      ],
+      "theme": "Eggs",
+      "hook": "Kick giant eggs down a field toward glowing goals. The further and cleaner the kick, the rarer the pet that hatches when the egg lands.",
+      "core_loop": [
+        "Line up an egg on the tee",
+        "Charge and kick it down the field",
+        "Land it in a goal ring to hatch it",
+        "Pets boost kick power",
+        "Unlock longer fields with rarer egg types"
+      ],
+      "twist": "Eggs crack if they hit the posts, so a power kick is risky; skilled curved kicks beat raw power.",
+      "monetization": [
+        "2x hatch luck pass",
+        "Auto-kick",
+        "Extra pet slots",
+        "VIP golden field"
+      ],
+      "retention": [
+        "Pet index",
+        "Longest kick board",
+        "New field each update",
+        "Daily free golden egg"
+      ],
+      "why_now": "Hit / swing / launch and Hatch / gacha pair up in 4 new games with 64,720 CCU. Hit / swing / launch is at 1.47 across 73 new games and Hatch / gacha at 1.46. [🎄] Illegal Soccer (29,890 CCU) shows kicking works, and egg games like Throw An Egg Into Space (56,111 CCU) and Race An Egg (9,712 CCU) are climbing.",
+      "inspired_by": [
+        "[🎄] Illegal Soccer",
+        "Throw An Egg Into Space",
+        "Race An Egg"
+      ],
+      "differentiator": "Egg launch games are about raw distance; this adds aim, risk and goals, so skill decides the pet.",
+      "art_style": "simulator_bright",
+      "map_style": "linear_course"
+    },
+    {
+      "title": "Grow a Mint 🪙",
+      "scope": "medium",
+      "genre": "Tycoon · Money",
+      "mechanics": [
+        "Grow / farm",
+        "Sell / run a shop"
+      ],
+      "theme": "Money / rich",
+      "hook": "Plant a coin press seed and it grows into a money factory. Each floor prints a different coin. Sell rare coins to collectors who line up at your counter.",
+      "core_loop": [
+        "Plant and water a coin press seed",
+        "It grows new floors that print coins",
+        "Sort coins by rarity",
+        "Sell rare ones to collectors at your counter",
+        "Upgrade presses and grow taller"
+      ],
+      "twist": "Misprints are worth the most: a coin with a flipped face or wrong colour sells for 50x, so you tune your presses to fail on purpose.",
+      "monetization": [
+        "2x print speed",
+        "Offline printing pass",
+        "VIP collector line",
+        "Extra vault storage"
+      ],
+      "retention": [
+        "Coin collection book",
+        "Offline earnings",
+        "Weekly misprint of the week",
+        "Tower height board"
+      ],
+      "why_now": "Grow / farm and Sell / run a shop pair up in 5 new games with 219,733 CCU. Grow / farm is up 0.45 this week to 1.89, Sell / run a shop leads at 2.80, and Money / rich is up 0.27 to 1.90, led by Chop a Tree and Grow an Egg [🎄] (201,530 CCU). Grow an Apartment [BETA] shows the grow-a-building angle.",
+      "inspired_by": [
+        "Chop a Tree and Grow an Egg [🎄]",
+        "Grow an Apartment [BETA]",
+        "[💈] Barber Empire"
+      ],
+      "differentiator": "Grow games grow crops or buildings; here the thing you grow makes the money, and misprints are the rare drops.",
+      "art_style": "simulator_bright",
       "map_style": "plot_base"
     },
     {
-      "title": "Sell Potions to the Raid 🧪",
+      "title": "Be a Haunted TV Host 📺",
+      "scope": "small",
+      "genre": "Party · Horror",
+      "mechanics": [
+        "Party / minigames",
+        "Survive"
+      ],
+      "theme": "Horror",
+      "hook": "One player hosts a late-night TV show in a haunted studio. The rest are contestants playing quick minigames while something in the studio picks off whoever loses.",
+      "core_loop": [
+        "Join the studio lobby",
+        "Host picks the next minigame from a wheel",
+        "Contestants play a 30 second round",
+        "Losers get dragged off stage by the studio monster",
+        "Last contestant standing becomes next host"
+      ],
+      "twist": "The host can secretly help or sabotage, but the audience votes at the end, and a host who looks unfair gets fed to the monster.",
+      "monetization": [
+        "Host priority pass",
+        "VIP dressing room",
+        "Extra lives per show",
+        "Cosmetic host suits"
+      ],
+      "retention": [
+        "New minigames each week",
+        "Win streak board",
+        "Monster skins",
+        "Daily free spin"
+      ],
+      "why_now": "Party / minigames is up 0.31 this week to 1.16 with 💧Water Minigames! (22,940 CCU), and Horror is at 1.38 across 42 new games with [CHAPTER 2] Horror Stories (47,624 CCU). Interiors are rising at 1.59 with THE BLEAK (54,489 CCU). \"Be a ___\" titles sit at 1.07.",
+      "inspired_by": [
+        "💧Water Minigames!",
+        "Lucy Says! [HORROR]",
+        "THE BLEAK"
+      ],
+      "differentiator": "Horror games chase you; party games just score you. Here losing a minigame is what brings the monster.",
+      "art_style": "dark_gritty",
+      "map_style": "lobby_rounds"
+    },
+    {
+      "title": "Build a Hero HQ 🦸",
       "scope": "large",
-      "genre": "RPG · Fantasy",
+      "genre": "Tycoon · Superheroes",
       "mechanics": [
         "Sell / run a shop",
         "Fight / battle"
       ],
-      "theme": "Fantasy / medieval",
-      "hook": "You are the potion seller at the edge of a turn-based boss raid. Brew potions, sell them to players between turns, and step into the fight yourself when your shop is rich enough.",
+      "theme": "Superheroes / powers",
+      "hook": "Build your own hero headquarters, rent rooms to rookie heroes and send them out on missions. When villains attack your HQ, you and your heroes fight them off.",
       "core_loop": [
-        "Brew potions from herbs at your stall",
-        "Sell them to raiders between boss turns",
-        "Watch the boss fight and restock what is selling",
-        "Spend profit on rare ingredients and a bigger stall",
-        "Join the raid with your own potions when you are ready"
+        "Build HQ floors: gym, lab, hangar",
+        "Rent rooms to rookie heroes for cash",
+        "Send heroes on city missions for loot",
+        "Defend the HQ in villain waves",
+        "Spend loot on new floors and rarer heroes"
       ],
-      "twist": "The boss changes element every round, so the potion that sold out last turn can be useless the next, and the best sellers read the fight.",
+      "twist": "Rooms you build decide which heroes apply: a lava pool brings fire heroes, a wind tunnel brings flyers, so the building is the team builder.",
       "monetization": [
-        "2x brew speed pass",
-        "VIP stall at the raid entrance",
-        "Ingredient storage pass",
-        "Multiplier on potion prices"
+        "2x rent pass",
+        "VIP rare hero lure",
+        "Extra floor slots",
+        "Auto-mission pass"
       ],
       "retention": [
-        "Weekly raid boss",
-        "Recipe index",
-        "Merchant rank leaderboard"
+        "Hero roster index",
+        "Villain raid every hour",
+        "HQ visits and likes",
+        "New floor types each update"
       ],
-      "why_now": "Fight + Sell is a pair with 705,629 CCU across 2 new games, and Sell / run a shop is rising at 2.87. Turn-based RPG is the fastest rising subgenre at 2.97, led by Anime Pixel Legends (705,228 CCU), and Fantasy / medieval is at 1.23 with OpenCraft [NEW SMP 🌎] (19,943 CCU).",
+      "why_now": "Fight / battle and Sell / run a shop pair up in 2 new games with 813,394 CCU, and Superheroes / powers is rising at 2.65 with [🎄] Superhero Sim (16,631 CCU). \"Build a ___\" titles are at 1.19 across 10 spread-out new games like Build Your House! 🔨 (18,470 CCU) and [❄️] Build an Army! (13,294 CCU).",
       "inspired_by": [
-        "Anime Pixel Legends",
-        "OpenCraft [NEW SMP 🌎]",
-        "💰 Sneaky Thief [🎁]"
+        "[🎄] Superhero Sim",
+        "Build Your House! 🔨",
+        "[❄️] Build an Army!"
       ],
-      "differentiator": "Turn-based RPGs make you the hero; this one starts you as the shopkeeper who keeps the heroes alive.",
+      "differentiator": "Hero sims are about your own power; here you run the building, and the rooms you build pick your team.",
       "art_style": "stylized",
-      "map_style": "arena"
-    },
-    {
-      "title": "Be a Water Taxi 🚤",
-      "scope": "medium",
-      "genre": "Roleplay · Ocean",
-      "mechanics": [
-        "Race / drive",
-        "Roleplay / life sim"
-      ],
-      "theme": "Ocean / pirates",
-      "hook": "Drive a water taxi around a canal town. Pick up passengers, race other taxis to the fare, and upgrade from a rowboat to a speedboat.",
-      "core_loop": [
-        "Wait at a dock for a passenger call",
-        "Race other taxis to pick them up",
-        "Drive the route through canals and shortcuts",
-        "Get paid with tips for speed",
-        "Buy faster boats and boat paint"
-      ],
-      "twist": "Players can also be passengers who pay more for wild rides, so drivers and riders roleplay together.",
-      "monetization": [
-        "VIP boat garage",
-        "2x tips multiplier",
-        "Speed boost pass"
-      ],
-      "retention": [
-        "Driver rank",
-        "Boat collection",
-        "New canal district each update"
-      ],
-      "why_now": "Race + Roleplay is the widest pair in the data: 16 new games with 126,077 CCU, led by 🎁Road to Area 51 (42,576 CCU) and [🎄 CHRISTMAS] Raise a Baby 🍼 Family RP (16,850 CCU). Ocean / pirates is up 0.28 this week to 1.38, and the \"Be a ___\" formula is at 1.08 with Be a Cheater [FPS] (3,449 CCU).",
-      "inspired_by": [
-        "🎁Road to Area 51",
-        "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP",
-        "Be a Cheater [FPS]"
-      ],
-      "differentiator": "Taxi games are on roads; canals add shortcuts, jumps and boat-to-boat bumping, and other players are the passengers.",
-      "art_style": "stylized",
-      "map_style": "town_roleplay"
-    },
-    {
-      "title": "Duel for Every Square ♟️",
-      "scope": "small",
-      "genre": "Party · Board game",
-      "mechanics": [
-        "Party / minigames",
-        "Dice / cards"
-      ],
-      "theme": "Robots / mechs",
-      "hook": "Chess, but every capture is decided by a minigame duel. Your robot pawn wants the square? Beat the robot queen in a 20-second minigame first.",
-      "core_loop": [
-        "Move a robot piece on the board",
-        "Attack an enemy piece",
-        "Both players play a quick minigame duel",
-        "The winner takes the square",
-        "Win matches to unlock new robot piece skins and minigames"
-      ],
-      "twist": "Stronger pieces get harder minigames when defending, so a pawn can upset a queen.",
-      "monetization": [
-        "VIP cosmetic robot sets",
-        "2x win reward multiplier"
-      ],
-      "retention": [
-        "Ranked ladder",
-        "Minigame unlocks",
-        "Daily puzzle board"
-      ],
-      "why_now": "Board & Card Games is rising at 1.37 with RoChess! [100M ❤️] (11,772 CCU), Phonk Chess (10,290 CCU) and Chess Battle (6,643 CCU), which also lead Robots / mechs (1.38). Party / minigames is at 1.12 with 💧Water Minigames! (16,602 CCU).",
-      "inspired_by": [
-        "RoChess! [100M ❤️]",
-        "Phonk Chess",
-        "💧Water Minigames!"
-      ],
-      "differentiator": "Roblox chess games play straight chess; this one turns every capture into a party game so skill at both matters.",
-      "art_style": "stylized",
-      "map_style": "lobby_rounds"
+      "map_style": "plot_base"
     }
   ]
 }

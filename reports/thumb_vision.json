@@ -1,48 +1,48 @@
 {
   "niches": {
     "mechanic:break_mine": {
-      "art_style": "bright stylized cartoon, about 9/12; a couple of voxel/blocky",
+      "art_style": "Mostly bright stylized (8/12), some dark sci-fi and voxel.",
       "avoid": [
-        "Calm empty scenes"
+        "Quiet scenes without action"
       ],
-      "date": "2026-12-29",
-      "direction": "Icon: a shocked character next to a cracking giant target with fire. Thumbnail: a city-scale smash with debris flying and a bold number for damage.",
+      "date": "2026-12-30",
+      "direction": "Icon: a giant target cracking apart with a hero in front. Thumbnail: wide destruction moment with debris and a damage counter.",
       "do": [
-        "Show the moment something shatters",
-        "Add fire and debris",
-        "Use a giant scale contrast (tiny player, huge target)"
+        "Show the moment of destruction",
+        "Use bright explosions with debris",
+        "Add a damage number or HP bar"
       ],
       "icon_patterns": [
         {
-          "count": "8/12",
-          "pattern": "single character or vehicle close-up"
-        },
-        {
           "count": "6/12",
-          "pattern": "fire, explosion or glowing power effect"
+          "pattern": "Explosion, debris or impact VFX"
         },
         {
           "count": "5/12",
-          "pattern": "bright blue sky backdrop"
+          "pattern": "Giant creature or vehicle"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Shocked character face"
         }
       ],
-      "members_hash": "31a594c707",
-      "newcomer_shift": "NEW games use voxel art, cosmic power visuals and ragdoll comedy faces.",
+      "members_hash": "4fd51f82a8",
+      "newcomer_shift": "NEW games destroy unusual targets (planets, tanks, monsters) and show glowing power effects.",
       "source": "vision",
-      "summary": "Break/destroy games show big destruction moments: explosions, crashing vehicles, giant monsters and glowing powers, in bright stylized art.",
-      "text_usage": "Game logos and occasional big counters or news-style banners.",
+      "summary": "Destruction games show a giant thing smashing or being smashed, with explosions, debris and city backdrops.",
+      "text_usage": "Short logo or a big HP/number counter.",
       "thumbnail_patterns": [
         {
           "count": "6/12",
-          "pattern": "explosion or wreckage mid-action"
+          "pattern": "Destruction in progress with flying debris"
         },
         {
           "count": "4/12",
-          "pattern": "giant thing smashing a city or object"
+          "pattern": "City or street setting"
         },
         {
-          "count": "4/12",
-          "pattern": "logo text in thumbnail"
+          "count": "2/12",
+          "pattern": "News-style overlay or big number UI"
         }
       ]
     },
@@ -333,191 +333,202 @@
       ]
     },
     "mechanic:forge_craft": {
-      "art_style": "mixed: stylized cartoon most common, with anime and dark/gritty minorities",
+      "art_style": "Mixed: about half bright stylized, half dark/gritty or anime.",
       "avoid": [
-        "Flat screenshots with UI clutter"
+        "Busy dark scenes with no clear subject"
       ],
-      "date": "2026-12-29",
-      "direction": "Icon: a blocky hero with glowing eyes and two element cards joined by a plus. Thumbnail: split panel of a weak item becoming a glowing legendary one.",
+      "date": "2026-12-30",
+      "direction": "Icon: a character holding two elements merging into a glowing result. Thumbnail: the upgrade path from basic to maxed item, split down the middle.",
       "do": [
-        "Show two ingredients combining with a plus sign",
-        "Add glowing elemental effects",
-        "Use a level 0 vs level 100 split"
+        "Show A + B = C visually",
+        "Use glowing element VFX",
+        "Show a before/after level split"
       ],
       "icon_patterns": [
         {
-          "count": "6/12",
-          "pattern": "Christmas theme (hats, snow, lights)"
+          "count": "5/12",
+          "pattern": "Character with glowing eyes or effects"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Element icons (fire, water, etc.)"
         },
         {
           "count": "5/12",
-          "pattern": "character with glowing effects"
-        },
-        {
-          "count": "5/12",
-          "pattern": "dark or night background"
+          "pattern": "Holiday dressing"
         }
       ],
-      "members_hash": "f6b5962aca",
-      "newcomer_shift": "NEW games use anime heroes, flying wings and open fantasy worlds.",
+      "members_hash": "c61b1ea73c",
+      "newcomer_shift": "NEW games use clean white backgrounds with element icons, or anime characters.",
       "source": "vision",
-      "summary": "Forge/craft winners are mixed: holiday scenes, combine-two-items (fire + water) visuals, and anime heroes with glowing VFX.",
-      "text_usage": "Upgrade labels (LEVEL 0 vs LEVEL 100) or game logos; little else.",
+      "summary": "Craft games show the combine moment: two elements or materials merging with glowing VFX, usually with one character.",
+      "text_usage": "Little text; plus signs and level numbers carry the idea.",
       "thumbnail_patterns": [
         {
+          "count": "3/12",
+          "pattern": "Combine/plus visual (A + B)"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Level 0 vs Level 100 upgrade split"
+        },
+        {
           "count": "5/12",
-          "pattern": "holiday scene"
-        },
-        {
-          "count": "3/12",
-          "pattern": "combine/upgrade visual (A + B, level 0 to level 100)"
-        },
-        {
-          "count": "3/12",
-          "pattern": "anime or glowing VFX"
+          "pattern": "Dark atmospheric scenes"
         }
       ]
     },
     "mechanic:grow_farm": {
-      "art_style": "bright stylized cartoon and simulator_bright, about 8/12",
+      "art_style": "Bright stylized/simulator look dominates (about 9/12); creature games use realistic animal art.",
       "avoid": [
-        "Busy cluttered farms",
-        "Dark lighting"
+        "Plain crop rows with no focal object"
       ],
-      "date": "2026-12-29",
-      "direction": "Icon: a giant glowing crop with a blocky farmer tugging it. Thumbnail: the crop bursting out of a soil cross-section with a big rainbow odds number.",
+      "date": "2026-12-30",
+      "direction": "Icon: one giant, glowing version of the thing you grow with a small character tending it. Thumbnail: before/after scale or the object bursting with coins on a sunny field, title top corner.",
       "do": [
-        "Make the crop/egg huge and glowing",
-        "Add a 1 in X odds number",
-        "Use a bright green field with blue sky",
-        "Show a small character pulling or harvesting it"
+        "Make the growing thing huge and centered",
+        "Add a tiny character pointing or working on it",
+        "Use sparkles/coins to show it producing",
+        "Keep a lush green + blue palette"
       ],
       "icon_patterns": [
         {
+          "count": "7/12",
+          "pattern": "Oversized central object (egg, plant, building, wings)"
+        },
+        {
           "count": "6/12",
-          "pattern": "blocky character with the hero crop/egg/object"
+          "pattern": "Bright green grass and blue sky"
         },
         {
-          "count": "8/12",
-          "pattern": "bright saturated background"
-        },
-        {
-          "count": "4/12",
-          "pattern": "short game name text on icon"
-        }
-      ],
-      "members_hash": "2a6a196ab3",
-      "newcomer_shift": "NEW games use bigger personality faces and fantasy wings/dragons over plain farm scenes.",
-      "source": "vision",
-      "summary": "Grow games mix bright simulator scenes with a single hero object (egg, plant, block) and rarity odds text; leaders vary widely in style.",
-      "text_usage": "Short logos or huge odds counters like 1 in 677,398,704.",
-      "thumbnail_patterns": [
-        {
-          "count": "5/12",
-          "pattern": "one oversized hero object in the centre"
+          "count": "6/12",
+          "pattern": "Small Roblox character for scale"
         },
         {
           "count": "3/12",
-          "pattern": "rarity odds or $ number text (1 in X)"
+          "pattern": "Animal/creature close-up for survival games"
+        }
+      ],
+      "members_hash": "134305abbc",
+      "newcomer_shift": "NEW games swap crops for unusual things to grow (apartments, wings, concerts) and lean on 24-hour challenge or celebrity-style faces.",
+      "source": "vision",
+      "summary": "Grow/farm games show one oversized growing thing beside a small character, in grassy greens and blue skies.",
+      "text_usage": "Short title in top corner, sometimes huge odds numbers (1 in 677,398,704).",
+      "thumbnail_patterns": [
+        {
+          "count": "6/12",
+          "pattern": "Giant growing object dominating the frame"
         },
         {
-          "count": "7/12",
-          "pattern": "bright outdoor stylized scene"
+          "count": "5/12",
+          "pattern": "Title text in a top corner"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Gold coins/sparkles flying off the object"
         }
       ]
     },
     "mechanic:hatch_gacha": {
-      "art_style": "bright simulator/stylized cartoon, about 10/12",
+      "art_style": "Bright simulator/stylized dominates (9/12); a few dark promo art covers.",
       "avoid": [
-        "Small eggs lost in a busy scene"
+        "Dark, muted palettes",
+        "Tiny eggs"
       ],
-      "date": "2026-12-29",
-      "direction": "Icon: a blocky character hugging a giant rainbow egg. Thumbnail: the egg glowing beside its winged pet, with GENESIS-style name and a huge $/s line.",
+      "date": "2026-12-30",
+      "direction": "Icon: a character mid-action carrying a huge rainbow egg with a rarity label. Thumbnail: the egg cracking into a winged creature with a giant $/s number on top.",
       "do": [
-        "Make the egg huge with a rainbow glow",
-        "Put the egg name and $/s in big bold text",
-        "Show a blocky character carrying it",
-        "Use a bright sky background"
+        "Make the egg huge and glowing",
+        "Add a rarity label in rainbow text",
+        "Show the hatched creature behind it",
+        "Show the character doing the core verb with the egg"
       ],
       "icon_patterns": [
         {
           "count": "7/12",
-          "pattern": "giant egg or creature next to a blocky character"
+          "pattern": "Egg as the hero object"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Rainbow/glowing rarity effect"
+        },
+        {
+          "count": "6/12",
+          "pattern": "Character holding or running with the egg"
+        },
+        {
+          "count": "9/12",
+          "pattern": "Bright simulator colours"
+        }
+      ],
+      "members_hash": "96ff468c2c",
+      "newcomer_shift": "NEW games pair the egg with a verb (race, spear, carry) and show the character in motion with the egg.",
+      "source": "vision",
+      "summary": "Hatch games put a glowing egg or rare creature right next to a character, with rainbow rarity glow and huge $/s numbers.",
+      "text_usage": "Short rarity labels (SECRET, GENESIS EGG) and $/s numbers.",
+      "thumbnail_patterns": [
+        {
+          "count": "4/12",
+          "pattern": "Egg plus the creature it hatches side by side"
         },
         {
           "count": "5/12",
-          "pattern": "rainbow or glowing rarity effects"
-        },
-        {
-          "count": "8/12",
-          "pattern": "bright blue/green background"
-        }
-      ],
-      "members_hash": "8e033dc2f9",
-      "newcomer_shift": "NEW games show the player carrying or racing the egg, and physical comedy (car crash, water bucket).",
-      "source": "vision",
-      "summary": "Hatch games centre a giant rare egg or creature next to a blocky character, with rainbow glows and huge $/s or rarity text.",
-      "text_usage": "Egg name plus $/s in big rainbow/yellow text at the top.",
-      "thumbnail_patterns": [
-        {
-          "count": "7/12",
-          "pattern": "hero egg or pet in the centre"
-        },
-        {
-          "count": "4/12",
-          "pattern": "big $/s or egg name text at top"
+          "pattern": "Big $/s or secret label"
         },
         {
           "count": "3/12",
-          "pattern": "red arrow or motion pointer"
+          "pattern": "Character shocked face with ! marks"
         }
       ]
     },
     "mechanic:hit_swing": {
-      "art_style": "bright stylized cartoon with blocky Roblox characters, about 10/12",
+      "art_style": "Bright stylized cartoon for about 10/12; two dark creature/horror ones.",
       "avoid": [
-        "Static poses",
-        "Dark backgrounds that hide the action"
+        "Static standing poses"
       ],
-      "date": "2026-12-29",
-      "direction": "Icon: a shocked blocky face mid-hit with an impact burst. Thumbnail: first-person swing launching a target into the sky, with a big yellow distance number.",
+      "date": "2026-12-30",
+      "direction": "Icon: a character mid-swing with a glowing trail and a target flying away. Thumbnail: the launch arc over the world with a giant distance number.",
       "do": [
-        "Freeze the exact moment of impact",
-        "Give the target a shocked face",
-        "Add a big distance or damage number",
-        "Use a bright blue sky or green baseplate background"
+        "Freeze the exact hit frame",
+        "Add a curved motion trail",
+        "Put a huge distance number in yellow",
+        "Use shocked faces"
       ],
       "icon_patterns": [
         {
-          "count": "9/12",
-          "pattern": "character face close-up with strong expression"
+          "count": "8/12",
+          "pattern": "Character face with shocked or determined expression"
+        },
+        {
+          "count": "7/12",
+          "pattern": "Bright blue sky backgrounds"
         },
         {
           "count": "4/12",
-          "pattern": "Christmas hat"
+          "pattern": "Holiday hats"
         },
         {
-          "count": "4/12",
-          "pattern": "glowing or icy effect on subject"
+          "count": "5/12",
+          "pattern": "Weapon or object being swung/thrown"
         }
       ],
-      "members_hash": "0d53e46298",
-      "newcomer_shift": "NEW games use first-person hands hitting something and more meme/cute characters.",
+      "members_hash": "a5ae472fa0",
+      "newcomer_shift": "NEW games add a giant creature or vehicle being hit and show crash/break physics.",
       "source": "vision",
-      "summary": "Hit games show a character mid-swing or mid-launch with motion, impact effects and surprised faces, mostly bright blocky Roblox style.",
-      "text_usage": "Mostly none; some use a huge distance or $/s counter, or BEFORE/AFTER labels.",
+      "summary": "Hit/launch games freeze the moment of impact: a character mid-swing or flying, with motion trails and big distance numbers.",
+      "text_usage": "Large numbers (999,999km, $/s) more than words.",
       "thumbnail_patterns": [
         {
           "count": "8/12",
-          "pattern": "mid-impact action with motion lines or debris"
-        },
-        {
-          "count": "8/12",
-          "pattern": "blocky Roblox characters in bright outdoor scene"
+          "pattern": "Mid-action impact pose with motion lines"
         },
         {
           "count": "3/12",
-          "pattern": "big number or label text (km, $/s, BEFORE/AFTER)"
+          "pattern": "Big distance/money number in the corner"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Ragdoll bodies flying"
         }
       ]
     },
@@ -620,94 +631,100 @@
       ]
     },
     "mechanic:paint_create": {
-      "art_style": "bright stylized cartoon with voxel builds, about 8/12",
+      "art_style": "Bright stylized renders dominate; a few realistic physics and dark interior scenes.",
       "avoid": [
-        "Dark interiors"
+        "Empty plots",
+        "Muddy brown palettes"
       ],
-      "date": "2026-12-29",
-      "direction": "Icon: a cutaway house with a character pointing at it. Thumbnail: NOOB vs PRO split of a tiny box next to a huge finished build.",
+      "date": "2026-12-30",
+      "direction": "Icon: a hand with a pencil finishing a sketch that is turning 3D. Thumbnail: split image of the doodle and the real creation in action on a bright field.",
       "do": [
-        "Use a noob vs pro split",
-        "Show a cutaway of the inside of a build",
-        "Keep the sky bright blue"
+        "Show the creation big and finished",
+        "Use a hand holding a pencil/tool to signal creating",
+        "Try a before/after split",
+        "Keep bright sky backgrounds"
       ],
       "icon_patterns": [
         {
           "count": "6/12",
-          "pattern": "a build or object as the subject"
+          "pattern": "Finished build or vehicle as the hero object"
         },
         {
-          "count": "6/12",
-          "pattern": "bright blue sky"
+          "count": "7/12",
+          "pattern": "Bright outdoor sky/grass"
         },
         {
-          "count": "4/12",
-          "pattern": "character reacting beside the build"
+          "count": "5/12",
+          "pattern": "Character face/reaction close-up"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Drawing or pencil motif in NEW games"
         }
       ],
-      "members_hash": "559e19d02f",
-      "newcomer_shift": "NEW games show physics drawing toys and satisfying sand/pixel visuals.",
+      "members_hash": "6906446685",
+      "newcomer_shift": "NEW games push 'draw it and it comes alive' (pencil over a sketch) and ragdoll impact moments.",
       "source": "vision",
-      "summary": "Create games show builds and satisfying results, often noob vs pro or cutaway houses, in bright stylized blocky art.",
-      "text_usage": "Short labels like NOOB/PRO, SO SATISFYING, INK; otherwise none.",
+      "summary": "Build/create games lead with the finished creation and a character showing it off, mostly sunny sandbox scenes.",
+      "text_usage": "Minimal; a few logos and a NOOB/PRO split.",
       "thumbnail_patterns": [
         {
-          "count": "3/12",
-          "pattern": "before/after or noob vs pro split"
+          "count": "4/12",
+          "pattern": "Cutaway or reveal of what was built"
+        },
+        {
+          "count": "2/12",
+          "pattern": "Noob vs Pro / before-after split"
         },
         {
           "count": "3/12",
-          "pattern": "cutaway or reveal of a hidden build"
-        },
-        {
-          "count": "6/12",
-          "pattern": "bright outdoor stylized scene"
+          "pattern": "Ragdoll bodies mid-impact"
         }
       ]
     },
     "mechanic:party_minigames": {
-      "art_style": "bright stylized cartoon with classic Roblox avatars, about 9/12",
+      "art_style": "Bright stylized cartoon dominates (10/12).",
       "avoid": [
-        "Generic lobby shots"
+        "A single lonely character"
       ],
-      "date": "2026-12-29",
-      "direction": "Icon: two blocky rivals glaring with a VS split. Thumbnail: both racing over a table of minigame props with 25+ GAMES-style text.",
+      "date": "2026-12-30",
+      "direction": "Icon: two characters in a VS split with lightning. Thumbnail: a crowd of players mid-minigame with '25+ GAMES' text.",
       "do": [
-        "Show two rivals with funny faces",
-        "Put the minigame prop in the middle",
-        "Add a short bold count like 25+ GAMES"
+        "Show two players reacting to each other",
+        "Use a VS split",
+        "Mention game count in big text"
       ],
       "icon_patterns": [
         {
           "count": "7/12",
-          "pattern": "blocky character with exaggerated face"
+          "pattern": "Two or more characters"
         },
         {
-          "count": "5/12",
-          "pattern": "bold text (VS, 24 HOURS, TOGETHER)"
+          "count": "8/12",
+          "pattern": "Bright saturated background"
         },
         {
-          "count": "7/12",
-          "pattern": "bright saturated colours"
+          "count": "6/12",
+          "pattern": "Big emotional faces"
         }
       ],
-      "members_hash": "5119a0b15e",
-      "newcomer_shift": "NEW games lean on horror levels and school/hide stories with darker colours.",
+      "members_hash": "075df8e334",
+      "newcomer_shift": "NEW games lean into story moments (sneaking, skipping school) and horror levels.",
       "source": "vision",
-      "summary": "Party games show two or more blocky characters facing off in a funny challenge, with big faces, VS framing and bold text.",
-      "text_usage": "Big bold words: game name, 25+ GAMES, VS.",
+      "summary": "Party games show two or more Roblox characters reacting to each other, often face-to-face or VS, in bright settings.",
+      "text_usage": "Short challenge lines or game counts.",
       "thumbnail_patterns": [
         {
-          "count": "5/12",
-          "pattern": "two players facing each other in a challenge"
+          "count": "6/12",
+          "pattern": "Characters facing off or reacting together"
         },
         {
-          "count": "5/12",
-          "pattern": "big title text"
+          "count": "2/12",
+          "pattern": "Game count text (25+ GAMES)"
         },
         {
-          "count": "4/12",
-          "pattern": "a prop showing the minigame (cups, chairs, balls)"
+          "count": "1/12",
+          "pattern": "Thai or local-language text"
         }
       ]
     },
@@ -905,54 +922,54 @@
       ]
     },
     "mechanic:sell_shop": {
-      "art_style": "bright stylized cartoon over classic blocky Roblox characters, about 8/12; a few dark/gritty",
+      "art_style": "Mostly bright stylized cartoon renders (about 9/12); two dark/gritty outliers.",
       "avoid": [
-        "Dark muddy scenes",
-        "Long titles in the image"
+        "Dark, low-contrast scenes",
+        "Long titles"
       ],
-      "date": "2026-12-29",
-      "direction": "Icon: a grinning blocky shopkeeper close-up holding the product, star rating above. Thumbnail: a busy bright shop counter with a huge gold $/s number at the top.",
+      "date": "2026-12-30",
+      "direction": "Icon: a grinning owner holding a key or product in front of a colourful, growing shop on a blue sky. Thumbnail: the full shop interior packed with customers and a giant gold $/s counter across the top.",
       "do": [
-        "Show one blocky character mid-action with a clear shop prop",
-        "Add a big yellow $/s or star rating at the top",
-        "Use warm, bright interior lighting",
-        "Put a Christmas hat on the character this week"
+        "Show the shop or building itself with a happy owner in front",
+        "Put one huge yellow $/s number at the top",
+        "Use a bright sky-blue or grass-green background",
+        "Give the customer an exaggerated reaction face"
       ],
       "icon_patterns": [
         {
-          "count": "8/12",
-          "pattern": "single character close-up filling the frame"
+          "count": "10/12",
+          "pattern": "Single Roblox character as main subject, close or mid shot"
+        },
+        {
+          "count": "7/12",
+          "pattern": "Bright saturated blue/green/yellow background"
+        },
+        {
+          "count": "5/12",
+          "pattern": "Bold title wordmark on icon"
         },
         {
           "count": "4/12",
           "pattern": "Christmas hat or holiday props"
-        },
-        {
-          "count": "4/12",
-          "pattern": "star rating or $ money bag/counter"
-        },
-        {
-          "count": "8/12",
-          "pattern": "bright saturated background"
         }
       ],
-      "members_hash": "9887a3fa47",
-      "newcomer_shift": "NEW games lean on satisfying object scenes (ballpit, solar generator) and giant $/s counters instead of character faces.",
+      "members_hash": "3322ece2f1",
+      "newcomer_shift": "NEW games show the whole shop/building growing (apartment, mall counter) with a cash-per-second counter instead of a lone character.",
       "source": "vision",
-      "summary": "Shop leaders use close-up Roblox characters or a hero item with Christmas hats, bright saturated colour and money/star ratings; new games push big $/s counters and cozy satisfying scenes.",
-      "text_usage": "Little text; when used it is a huge $/s counter, star ratings or a one-word button like EQUIP.",
+      "summary": "Shop and empire games sell with one expressive Roblox character next to the product or customer, on bright saturated backgrounds.",
+      "text_usage": "Short title words or one big number ($/s, 24 HOURS, star ratings); rarely more than 3 words.",
       "thumbnail_patterns": [
         {
-          "count": "7/12",
-          "pattern": "classic blocky Roblox character in a bright stylized scene"
+          "count": "6/12",
+          "pattern": "Character interacting with the shop object (counter, chair, building)"
         },
         {
           "count": "4/12",
-          "pattern": "star ratings or big $ per-second text"
+          "pattern": "Big money-per-second or star-rating UI on image"
         },
         {
-          "count": "3/12",
-          "pattern": "first-person hand holding a tool"
+          "count": "5/12",
+          "pattern": "Exaggerated facial expression (angry, shocked, grinning)"
         }
       ]
     },
