@@ -1,93 +1,94 @@
-# Market overview — through 2026-12-31
+# Market overview — through 2027-01-01
 
 ## Last 7 days
 
-7 days of data · whole market (same games) +4% · 11,228,862,104 visits · 12 new games launched, holding 0.5% of CCU
+7 days of data · whole market (same games) +2% · 11,358,662,415 visits · 16 new games launched, holding 0.6% of CCU
 
 ### Genres (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| RPG | +31% | | Adventure | -13% |
-| Shopping | +9% | | Strategy | -10% |
-| Social | +8% | | Simulation | -3% |
-| Roleplay & Avatar Sim | +7% | | Action | -1% |
-|  |  | | Entertainment | +2% |
+| RPG | +21% | | Adventure | -12% |
+| Entertainment | +16% | | Strategy | -11% |
+| Shopping | +13% | | Simulation | -9% |
+| Social | +11% | | Puzzle | -2% |
+| Roleplay & Avatar Sim | +10% | |  |  |
+| Obby & Platformer | +6% | |  |  |
 
 ### Mechanics (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Fight / battle | +18% | | +1 stat per action | -14% |
-| Dress / style | +15% | | Dice / cards | -14% |
-| Fishing | +13% | | Paint / create | -10% |
-| Clicker / tap | +12% | | RNG roll | -9% |
-| Quiz / guess | +10% | | Job / shift | -8% |
-| Raise / pet care | +10% | | Tycoon / base building | -8% |
+| Dress / style | +17% | | +1 stat per action | -13% |
+| Fight / battle | +13% | | Dice / cards | -13% |
+| Raise / pet care | +12% | | Grow / farm | -11% |
+| Clicker / tap | +11% | | Tower defense | -10% |
+| Quiz / guess | +11% | | Collect / index | -10% |
+| Cook / serve | +9% | | Paint / create | -9% |
 
 ### Themes (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Food / candy | +60% | | Ancient / pyramids | -36% |
-| Brainrot | +24% | | Space | -28% |
-| Fashion / beauty | +10% | | Robots / mechs | -24% |
-| Memes / noob | +9% | | Dinosaurs | -18% |
-| Jungle / nature | +7% | | Toys / plush | -11% |
-|  |  | | Fantasy / medieval | -11% |
+| Food / candy | +34% | | Ancient / pyramids | -32% |
+| Fashion / beauty | +12% | | Space | -31% |
+| School | +8% | | Robots / mechs | -25% |
+| Memes / noob | +7% | | Toys / plush | -22% |
+| Sports | +4% | | Dinosaurs | -17% |
+|  |  | | Eggs | -16% |
 
 ### New games gaining the most (30 days old or less)
 
-- ✈️ Half Ragdoll: 0 → 46,522 CCU
-- Last Warzone: 0 → 36,615 CCU
-- THE BLEAK: 26,445 → 62,169 CCU
-- THATS NOT AUNTIE: 0 → 35,568 CCU
-- Phonk Chess[New Pieces!]: 0 → 28,863 CCU
-- +1 Animal Rampage: 0 → 22,894 CCU
+- Last Warzone: 0 → 45,868 CCU
+- Phonk Chess[New Pieces!]: 0 → 40,884 CCU
+- THATS NOT AUNTIE: 0 → 40,275 CCU
+- ✈️ Half Ragdoll: 15,644 → 51,029 CCU
+- THE BLEAK: 33,922 → 66,697 CCU
+- +1 Animal Rampage: 0 → 28,354 CCU
 
 ## Last 30 days
 
-30 days of data · whole market (same games) +17% · 40,829,808,896 visits · 132 new games launched, holding 5.9% of CCU
+30 days of data · whole market (same games) +16% · 41,703,358,939 visits · 148 new games launched, holding 7.1% of CCU
 
 ### Genres (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| RPG | +134% | | Strategy | -16% |
-| Entertainment | +56% | | Roleplay & Avatar Sim | -4% |
-| Shopping | +38% | | Party & Casual | -4% |
-| Adventure | +29% | | Simulation | -3% |
-| Survival | +28% | | Action | +14% |
+| RPG | +129% | | Strategy | -18% |
+| Entertainment | +64% | | Simulation | -6% |
+| Shopping | +43% | | Roleplay & Avatar Sim | -3% |
+| Survival | +31% | | Party & Casual | -2% |
+| Adventure | +26% | |  |  |
 | Shooter | +25% | |  |  |
 
 ### Mechanics (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Sell / run a shop | +169% | | Raise / pet care | -39% |
-| Fight / battle | +73% | | Forge / craft | -28% |
-| Grow / farm | +60% | | Tower defense | -23% |
-| Quiz / guess | +49% | | +1 stat per action | -23% |
-| Hatch / gacha | +45% | | Break / mine / dig | -19% |
-| Shooter | +41% | | Merge / fuse | -16% |
+| Sell / run a shop | +162% | | Raise / pet care | -40% |
+| Fight / battle | +72% | | Forge / craft | -29% |
+| Quiz / guess | +54% | | Tower defense | -24% |
+| Grow / farm | +49% | | +1 stat per action | -22% |
+| Shooter | +43% | | Break / mine / dig | -19% |
+| Dress / style | +42% | | Paint / create | -16% |
 
 ### Themes (ranked against the market)
 
 | Beating the market | Change | | Lagging | Change |
 |---|---|---|---|---|
-| Superheroes / powers | +127% | | Ancient / pyramids | -33% |
-| Food / candy | +102% | | Fantasy / medieval | -28% |
-| Anime | +88% | | Toys / plush | -12% |
-| Jungle / nature | +84% | | Stones / rocks / ores | -9% |
-| Brainrot | +81% | | Zombies | -7% |
-| Ice / fire / elements | +31% | | Military / war | -7% |
+| Superheroes / powers | +122% | | Fantasy / medieval | -32% |
+| Food / candy | +96% | | Ancient / pyramids | -32% |
+| Anime | +84% | | Dinosaurs | -15% |
+| Jungle / nature | +76% | | Toys / plush | -15% |
+| Brainrot | +73% | | Seasonal / holiday | -14% |
+| Music / dance | +33% | | Animals | -9% |
 
 ### New games gaining the most (30 days old or less)
 
-- THE BLEAK: 0 → 62,241 CCU
-- ✈️ Half Ragdoll: 0 → 48,295 CCU
-- Last Warzone: 0 → 37,608 CCU
-- THATS NOT AUNTIE: 0 → 35,191 CCU
-- Mouse Hide & Seek: 0 → 32,674 CCU
-- Phonk Chess[New Pieces!]: 0 → 29,272 CCU
+- THE BLEAK: 0 → 66,769 CCU
+- ✈️ Half Ragdoll: 0 → 52,801 CCU
+- Last Warzone: 0 → 46,861 CCU
+- Phonk Chess[New Pieces!]: 0 → 41,293 CCU
+- THATS NOT AUNTIE: 0 → 39,898 CCU
+- [NEW] Juragan Kost Simulator: 0 → 32,099 CCU
 
