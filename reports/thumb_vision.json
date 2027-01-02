@@ -1,48 +1,49 @@
 {
   "niches": {
     "mechanic:break_mine": {
-      "art_style": "Mostly bright stylized (8/12), some dark sci-fi and voxel.",
+      "art_style": "Mix of stylized bright (about 7/12) and realistic physics (3/12).",
       "avoid": [
-        "Quiet scenes without action"
+        "Static pre-destruction scenes"
       ],
-      "date": "2026-12-30",
-      "direction": "Icon: a giant target cracking apart with a hero in front. Thumbnail: wide destruction moment with debris and a damage counter.",
+      "date": "2027-01-02",
+      "direction": "Icon: a giant mid-smash with debris flying. Thumbnail: a city block exploding with a LIVE news banner and a small avatar causing it.",
       "do": [
-        "Show the moment of destruction",
-        "Use bright explosions with debris",
-        "Add a damage number or HP bar"
+        "Catch the exact moment of impact",
+        "Show scale: tiny people vs giant destruction",
+        "Use fire orange against blue sky",
+        "Try a news-banner frame"
       ],
       "icon_patterns": [
         {
-          "count": "6/12",
-          "pattern": "Explosion, debris or impact VFX"
-        },
-        {
           "count": "5/12",
-          "pattern": "Giant creature or vehicle"
+          "pattern": "Destruction: fire, explosions, broken vehicles"
         },
         {
-          "count": "4/12",
-          "pattern": "Shocked character face"
+          "count": "3/12",
+          "pattern": "Hourglass countdown"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Giant monster or mech"
         }
       ],
-      "members_hash": "4fd51f82a8",
-      "newcomer_shift": "NEW games destroy unusual targets (planets, tanks, monsters) and show glowing power effects.",
+      "members_hash": "3e7d3af226",
+      "newcomer_shift": "New games use secret-room and mech reveals and voxel Bed Wars-style framing.",
       "source": "vision",
-      "summary": "Destruction games show a giant thing smashing or being smashed, with explosions, debris and city backdrops.",
-      "text_usage": "Short logo or a big HP/number counter.",
+      "summary": "Break/destruction games show huge explosions or a giant destroyer against a city or sky, with bright action colours.",
+      "text_usage": "Short labels; news banners; big numbers.",
       "thumbnail_patterns": [
         {
           "count": "6/12",
-          "pattern": "Destruction in progress with flying debris"
+          "pattern": "Big explosion or debris mid-action"
         },
         {
           "count": "4/12",
-          "pattern": "City or street setting"
+          "pattern": "City or street as the thing being wrecked"
         },
         {
           "count": "2/12",
-          "pattern": "News-style overlay or big number UI"
+          "pattern": "News-broadcast or UI framing (LIVE, DETONATE)"
         }
       ]
     },
@@ -239,49 +240,49 @@
       ]
     },
     "mechanic:fight_battle": {
-      "art_style": "stylized/anime in 6 of 12; bright simulator/ragdoll in 4",
+      "art_style": "Stylized/anime with heavy effects (about 8/12); some realistic shooters.",
       "avoid": [
-        "Static poses",
-        "Grey empty arenas"
+        "Empty arenas"
       ],
-      "date": "2027-01-01",
-      "direction": "Icon: fighter landing a huge punch with impact flash. Thumbnail: ragdoll launched across a crowded arena.",
+      "date": "2027-01-02",
+      "direction": "Icon: an avatar mid-attack with glowing effects. Thumbnail: two teams clashing in the centre with a big '2v2' or format label.",
       "do": [
-        "Freeze a big hit mid-impact with motion lines",
-        "Use a red vs blue split",
-        "Keep characters large and faces expressive"
+        "Show two opponents facing off",
+        "Add bright VFX on the hit",
+        "Use purple/red energy or bright arena colours",
+        "Label the format (1v1, 2v2)"
       ],
       "icon_patterns": [
         {
-          "count": "8/12",
-          "pattern": "Character face or fighter in action"
+          "count": "4/12",
+          "pattern": "Anime character with big VFX"
         },
         {
-          "count": "4/12",
-          "pattern": "Bright saturated red/blue split colours"
+          "count": "3/12",
+          "pattern": "Weapon as the subject"
         },
         {
-          "count": "4/12",
-          "pattern": "Weapon as hero object"
+          "count": "1/12",
+          "pattern": "Hourglass countdown"
         }
       ],
-      "members_hash": "396151e80f",
-      "newcomer_shift": "NEW games use bright ragdoll impacts with white/orange blocky characters and arena clutter",
+      "members_hash": "fdb7d501ee",
+      "newcomer_shift": "New fight games show team vs team (2v2, beds) with cartoon avatars instead of solo anime heroes.",
       "source": "vision",
-      "summary": "Fight games lead with characters mid-action: anime fighters at the top, bright ragdoll and VS splits among newcomers.",
-      "text_usage": "Minimal: VS, BEFORE/AFTER, game logos",
+      "summary": "Fight games split between anime VFX-heavy art and clean bright shooter/duel shots; several NEW games use 2v2 and voxel framing.",
+      "text_usage": "Logos, '2v2', 'BED WARS'.",
       "thumbnail_patterns": [
         {
           "count": "5/12",
-          "pattern": "Mid-action hit or ragdoll impact"
+          "pattern": "Two sides facing off"
         },
         {
-          "count": "3/12",
-          "pattern": "VS split or before/after"
+          "count": "6/12",
+          "pattern": "Bright stylized arena"
         },
         {
-          "count": "3/12",
-          "pattern": "Anime art"
+          "count": "4/12",
+          "pattern": "Purple/red high-energy colour"
         }
       ]
     },
@@ -380,98 +381,98 @@
       ]
     },
     "mechanic:grow_farm": {
-      "art_style": "Bright stylized cartoon / simulator look in most (about 9/12), with a couple of voxel animal survival games.",
+      "art_style": "Bright simulator and stylized cartoon (about 9/12), with realistic/dark outliers.",
       "avoid": [
-        "Dark night scenes",
-        "Too many small crops instead of one hero object"
+        "Cluttered scenes without a single focus",
+        "Dark palettes"
       ],
-      "date": "2026-12-31",
-      "direction": "Icon: a giant glowing version of the crop/object towering over a tiny avatar in a green field. Thumbnail: before/after growth or a huge harvest with a short outlined title on a bright sky.",
+      "date": "2027-01-02",
+      "direction": "Icon: an avatar hugging a giant glowing crop. Thumbnail: left-to-right growth stages from seed to huge plant with a bold rarity number above.",
       "do": [
-        "Make the grown thing enormous and centered",
-        "Use a sunny outdoor green field",
-        "Add a short 2-word title in thick outlined font",
-        "Show a small avatar reacting to the size"
+        "Show one oversized growing thing front and centre",
+        "Add a stage progression or big rarity number",
+        "Use bright saturated greens and blues",
+        "Keep the avatar small next to the giant object for scale"
       ],
       "icon_patterns": [
         {
-          "count": "7/12",
-          "pattern": "one big grown object dominating the frame with a small avatar"
+          "count": "6/12",
+          "pattern": "White hourglass countdown with 'X HOURS' text"
         },
         {
-          "count": "7/12",
-          "pattern": "bright blue sky / green grass outdoor setting"
+          "count": "3/12",
+          "pattern": "Roblox avatar with a growth or transformation"
         },
         {
-          "count": "4/12",
-          "pattern": "voxel or blocky stylized objects"
+          "count": "3/12",
+          "pattern": "Animal character close-up"
         }
       ],
-      "members_hash": "c7649e3869",
-      "newcomer_shift": "NEW games go more literal and weird: wings, an apartment block, a concert, an oil gusher; bold single-object close-ups.",
+      "members_hash": "6fca567bf7",
+      "newcomer_shift": "New games use countdown icons and huge odds numbers or stage progressions instead of plain scenes.",
       "source": "vision",
-      "summary": "Grow/farm games lean on a giant growing object (egg, tree, plant, building) next to a small avatar in bright outdoor scenes.",
-      "text_usage": "Short titles ('GROWS OFFLINE', 'GROW WINGS') at the top; a few use 1-in-N odds numbers.",
+      "summary": "Grow/farm games are dominated by hourglass countdown icons and bright thumbnails showing one oversized growing object.",
+      "text_usage": "Countdown hours on icons, big odds or stage labels (AGE 0 to AGE 30, 1 in 677M) on thumbnails.",
       "thumbnail_patterns": [
         {
-          "count": "5/12",
-          "pattern": "oversized crop/object growing out of the ground"
+          "count": "4/12",
+          "pattern": "One giant object (egg, plant, crop) as the focus"
         },
         {
-          "count": "5/12",
-          "pattern": "title text at top in white or gold outlined font"
+          "count": "6/12",
+          "pattern": "Bright green/blue simulator colours"
         },
         {
           "count": "2/12",
-          "pattern": "huge odds or money number as the hook"
+          "pattern": "Stage-by-stage growth sequence"
         }
       ]
     },
     "mechanic:hatch_gacha": {
-      "art_style": "simulator_bright in about 9 of 12",
+      "art_style": "Bright simulator with saturated colours (about 9/12).",
       "avoid": [
-        "Plain eggs without rarity glow",
-        "Dark backgrounds"
+        "Dull colours",
+        "Too many tiny pets"
       ],
-      "date": "2027-01-01",
-      "direction": "Icon: avatar lifting a huge glowing rainbow egg. Thumbnail: named egg plus its legendary pet with a giant $/s number.",
+      "date": "2027-01-02",
+      "direction": "Icon: glowing rare egg cracking with light. Thumbnail: the legendary creature lying beside its egg, an avatar lifting the egg, red arrow, and a huge $/s number.",
       "do": [
-        "Make the egg huge and glowing in the centre",
-        "Add a rainbow legendary pet next to it",
-        "Print a giant $/s number",
-        "Avatar holding the egg overhead"
+        "Show a small avatar lifting a huge glowing egg",
+        "Name the creature in big coloured text",
+        "Add a giant income-per-second number",
+        "Use a red arrow from creature to egg"
       ],
       "icon_patterns": [
         {
-          "count": "7/12",
-          "pattern": "Giant egg or pet as the hero object"
-        },
-        {
           "count": "6/12",
-          "pattern": "Rainbow/glowing rarity effects"
+          "pattern": "White hourglass countdown icon"
         },
         {
-          "count": "5/12",
-          "pattern": "Avatar carrying or reaching for the egg"
+          "count": "3/12",
+          "pattern": "Cute pet or mascot close-up"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Fireworks / New Year decoration"
         }
       ],
-      "members_hash": "b88150afbb",
-      "newcomer_shift": "NEW games show the egg with winged/rainbow legendary pets and very large $/s numbers",
+      "members_hash": "9011213914",
+      "newcomer_shift": "New hatch games pair a named creature with its egg and a red arrow, plus race or steal framing.",
       "source": "vision",
-      "summary": "Hatch games sell the egg or the rare pet: giant glowing eggs, rainbow rarity and huge $/s or 1-in-X numbers.",
-      "text_usage": "Big numbers and egg names in rainbow or gold outline text",
+      "summary": "Hatch/gacha games use giant glowing eggs or pets held by a small avatar, with an enormous income or rarity number on top.",
+      "text_usage": "Egg name plus a giant income number (e.g. $915Qi/s), or 'X2 EVENT'.",
       "thumbnail_patterns": [
         {
           "count": "4/12",
-          "pattern": "Big money-per-second number ($8B/s, 999,999km)"
+          "pattern": "Avatar lifting an oversized egg with a red arrow pointing to it"
         },
         {
-          "count": "3/12",
-          "pattern": "Named egg in bold text (TREX EGG, GENESIS EGG)"
+          "count": "4/12",
+          "pattern": "Huge $/s or Qi/s number in the corner"
         },
         {
-          "count": "3/12",
-          "pattern": "NOOB\u2192PRO or upgrade arrow"
+          "count": "4/12",
+          "pattern": "Glowing purple/rainbow egg"
         }
       ]
     },
@@ -625,50 +626,50 @@
       ]
     },
     "mechanic:paint_create": {
-      "art_style": "voxel_blocky and stylized bright in about 6 of 12; realistic sandbox in 3",
+      "art_style": "Stylized bright cartoon dominates (about 8/12); a few realistic physics sandboxes (3/12).",
       "avoid": [
-        "Dark scenes that hide the build",
-        "Long text"
+        "Empty scenes without a clear creation",
+        "Heavy text"
       ],
-      "date": "2027-01-01",
-      "direction": "Icon: a hand drawing or placing the creation with a vivid finished result. Thumbnail: BEFORE/AFTER split showing a plain start and a dazzling finished creation.",
+      "date": "2027-01-02",
+      "direction": "Icon: first-person hand placing the last piece on a striking creation. Thumbnail: side-by-side of a small start and a huge finished build on a bright sky background.",
       "do": [
-        "Show the creation in progress with a hand holding the tool",
-        "Use a BEFORE/AFTER split with a red arrow",
-        "Keep a bright grass-and-sky backdrop",
-        "Let the finished build fill most of the frame"
+        "Make the creation itself the hero of the image",
+        "Show a hand mid-build or mid-draw",
+        "Use bright grass and blue sky",
+        "Consider a before/after split"
       ],
       "icon_patterns": [
         {
-          "count": "4/12",
-          "pattern": "Voxel/blocky build (house, base) on green grass and blue sky"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Avatar hand or pencil in the act of building/drawing"
+          "count": "5/12",
+          "pattern": "Bright grass-and-sky sandbox background"
         },
         {
           "count": "3/12",
-          "pattern": "Close-up ragdoll or character face"
+          "pattern": "First-person hands building or drawing"
+        },
+        {
+          "count": "3/12",
+          "pattern": "Cyan glowing stylized ragdoll/character face"
         }
       ],
-      "members_hash": "232f3b5ce0",
-      "newcomer_shift": "NEW games use before/after splits and drawn line art (ink bar, blue-dot drawings)",
+      "members_hash": "609e4863c0",
+      "newcomer_shift": "New ragdoll sandboxes use anime/superhero characters smacking a glowing cyan ragdoll dummy.",
       "source": "vision",
-      "summary": "Create/sandbox games show the build itself: cozy voxel houses, drawn outlines and noob-vs-pro or before/after splits.",
-      "text_usage": "Little text; NOOB/PRO or BEFORE/AFTER labels in chunky white letters",
+      "summary": "Create/sandbox games show the thing being built, with a hand or avatar doing the making, on bright green-and-blue sky backgrounds.",
+      "text_usage": "Little text; a short title or NOOB/PRO labels.",
       "thumbnail_patterns": [
         {
-          "count": "3/12",
-          "pattern": "Split-screen NOOB vs PRO or BEFORE vs AFTER"
+          "count": "6/12",
+          "pattern": "The built object is the subject (house, drawing, vehicle)"
+        },
+        {
+          "count": "1/12",
+          "pattern": "Before/after or noob/pro split"
         },
         {
           "count": "4/12",
-          "pattern": "Cutaway or finished build shown large"
-        },
-        {
-          "count": "3/12",
-          "pattern": "Realistic sandbox terrain/vehicle scenes"
+          "pattern": "Anime or superhero characters fighting a ragdoll"
         }
       ]
     },
@@ -912,54 +913,54 @@
       ]
     },
     "mechanic:sell_shop": {
-      "art_style": "simulator_bright / stylized cartoon in about 7 of 12; a few dark or anime outliers",
+      "art_style": "Mostly stylized cartoon renders (about 7/12), with a dark/gritty cluster (4/12) for survival or horror shops.",
       "avoid": [
-        "Dark moody scenes",
-        "Cluttered collages with no clear product"
+        "Dark muddy lighting for a cheerful shop game",
+        "Tiny text"
       ],
-      "date": "2027-01-01",
-      "direction": "Icon: smiling avatar at a shop counter with stacked goods and a big $/s number. Thumbnail: bright store interior with a conveyor of items and a giant gold income counter.",
+      "date": "2027-01-02",
+      "direction": "Icon: close-up of a grinning avatar holding a product with a bold number behind it. Thumbnail: a packed, bright shop interior with a conveyor or counter full of goods and a huge $/s counter at the top.",
       "do": [
-        "Show the shop counter piled with goods and a smiling avatar behind it",
-        "Put a giant gold $/s number across the top",
-        "Use a bright blue/green background and saturated product colours",
-        "Add one red arrow for an upgrade or before/after"
+        "Show the avatar behind a busy shop counter with products piled up",
+        "Put a giant yellow $/s income number across the top",
+        "Use a bright, saturated store interior",
+        "Keep the avatar's face big and excited"
       ],
       "icon_patterns": [
         {
-          "count": "6/12",
-          "pattern": "Smiling blocky Roblox avatar as the main subject"
-        },
-        {
-          "count": "6/12",
-          "pattern": "Bright saturated colours with blue sky or green background"
+          "count": "5/12",
+          "pattern": "Single character close-up with exaggerated expression"
         },
         {
           "count": "4/12",
-          "pattern": "Christmas/holiday hats or decor"
+          "pattern": "Seasonal Santa hat or Christmas props"
+        },
+        {
+          "count": "2/12",
+          "pattern": "White hourglass countdown over a darkened icon (game not yet open)"
         },
         {
           "count": "5/12",
-          "pattern": "Big bold title text or UI button (EQUIP)"
+          "pattern": "Bold white/yellow title text on the icon"
         }
       ],
-      "members_hash": "ef3e99569c",
-      "newcomer_shift": "NEW games lean on a shop counter or conveyor with a huge $/s number and clean bright interiors",
+      "members_hash": "4efe289dbe",
+      "newcomer_shift": "New shop games put a huge $X/s income number over a store counter or building and show the avatar pointing at it.",
       "source": "vision",
-      "summary": "Shop niche mixes bright simulator scenes with a big $/s counter and before/after equip panels; dark holiday art on the older leaders.",
-      "text_usage": "Short bold titles or a giant $/s number; UI buttons like EQUIP used as text",
+      "summary": "Shop and selling games lean on bright stylized Roblox avatars with huge per-second money counters, while several leaders sit behind countdown-timer placeholder icons.",
+      "text_usage": "Short title words or a giant $/s counter; countdown 'X HOURS' on pre-launch icons.",
       "thumbnail_patterns": [
         {
           "count": "6/12",
-          "pattern": "Bright simulator scene with the product or room as the hero"
+          "pattern": "Bright stylized cartoon scene with a Roblox avatar mid-action"
         },
         {
-          "count": "3/12",
-          "pattern": "Big floating money counter ($/s)"
+          "count": "2/12",
+          "pattern": "Big money-per-second number at the top"
         },
         {
-          "count": "3/12",
-          "pattern": "Before/after or upgrade arrow comparison"
+          "count": "4/12",
+          "pattern": "Dark horror-lit scene for the survival/shop hybrids"
         }
       ]
     },
@@ -1158,92 +1159,96 @@
       ]
     },
     "mechanic:trade": {
-      "art_style": "Stylized cartoon in about 8/12; anime and realistic outliers.",
+      "art_style": "Stylized cartoon dominates (about 9/12).",
       "avoid": [
-        "Busy marketplace screenshots"
+        "Busy crowd scenes"
       ],
-      "date": "2026-12-31",
-      "direction": "Icon: one rare glowing item held up by an avatar. Thumbnail: two avatars swapping items with a value jump shown in big numbers.",
+      "date": "2027-01-02",
+      "direction": "Icon: one glowing collectible with a ??? tag. Thumbnail: a cute pile of rare collectibles with the avatar reaching for the best one and a short 'Become the Richest' tagline.",
       "do": [
-        "Show the most-wanted item big",
-        "Use a bright saturated background",
-        "Hint at rarity with glow or ???"
+        "Make one coveted item the hero",
+        "Add a mystery or rarity cue",
+        "Use bright, cute colours",
+        "Add a short tagline about getting rich"
       ],
       "icon_patterns": [
         {
           "count": "7/12",
-          "pattern": "one desirable item or cute character as subject"
+          "pattern": "Single hero item or character close-up"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Cute pets or mascots"
         },
         {
           "count": "8/12",
-          "pattern": "bright saturated colours"
-        },
-        {
-          "count": "5/12",
-          "pattern": "noob avatar present"
+          "pattern": "Bright saturated background"
         }
       ],
-      "members_hash": "5eb3bbbc86",
-      "newcomer_shift": "NEW games show progress jumps (noob to pro, 120B/s to 8Sx/s) and mystery reveals (@ogu ???).",
+      "members_hash": "be06234486",
+      "newcomer_shift": "New trading games show the collectible itself (cases, pets, usernames) as the subject with mystery ??? elements.",
       "source": "vision",
-      "summary": "Trading games are visually mixed; the common thread is a single desirable item or character in strong colour.",
-      "text_usage": "Mostly logos; newer ones use $/s or ??? mystery text.",
+      "summary": "Trading games vary widely; the common thread is a bright, stylized single hero item or character and cute collectible pets.",
+      "text_usage": "Logos and short taglines like 'BECOME THE RICHEST!' or 'GROW & SELL'.",
       "thumbnail_patterns": [
         {
-          "count": "7/12",
-          "pattern": "stylized cartoon scene with item in focus"
+          "count": "6/12",
+          "pattern": "Stylized cartoon avatar with collectible item"
         },
         {
-          "count": "1/12",
-          "pattern": "NOOB vs PRO upgrade split"
+          "count": "4/12",
+          "pattern": "Seasonal snow/Christmas setting"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Big title logo"
         }
       ]
     },
     "mechanic:tycoon_build": {
-      "art_style": "voxel_blocky / stylized bright in about 7 of 12; a few realistic or horror",
+      "art_style": "Mixed: voxel/blocky and stylized bright about 7/12, realistic/dark 4/12.",
       "avoid": [
-        "Horror or dark lighting unless the game is horror",
-        "Tiny details that vanish at icon size"
+        "Generic UI screenshots"
       ],
-      "date": "2027-01-01",
-      "direction": "Icon: one avatar proudly in front of a big shiny base. Thumbnail: NOOB vs PRO split of the base from shack to mansion.",
+      "date": "2027-01-02",
+      "direction": "Icon: avatar proudly next to an impressive build. Thumbnail: a split of a tiny start and a massive finished base in bright voxel style.",
       "do": [
-        "Show the base at its best, big and bright",
-        "Add an avatar reacting to it",
-        "Use a NOOB\u2192PRO split if it shows growth",
-        "Keep sky blue and grass green"
+        "Show the finished base or building at large scale",
+        "Put the avatar small beside it for scale",
+        "Use a bright sky",
+        "Try a NOOB/PRO split"
       ],
       "icon_patterns": [
         {
-          "count": "5/12",
-          "pattern": "Voxel or blocky house/base build"
+          "count": "4/12",
+          "pattern": "Voxel/blocky house or build"
+        },
+        {
+          "count": "4/12",
+          "pattern": "Single avatar close-up with a tool or prop"
         },
         {
           "count": "6/12",
-          "pattern": "Avatar close-up as main subject"
-        },
-        {
-          "count": "6/12",
-          "pattern": "Bright blue sky backgrounds"
+          "pattern": "Bright sky background"
         }
       ],
-      "members_hash": "7d18fdfe5f",
-      "newcomer_shift": "NEW games go for one hero avatar with a strong prop (pickaxe, pen, bed) and voxel art",
+      "members_hash": "bed7a53c3b",
+      "newcomer_shift": "New tycoons lean voxel/blocky and show a big payoff moment (finished mansion, fireworks, signing a decree).",
       "source": "vision",
-      "summary": "Tycoon/build leaders show the finished base or house in bright voxel style; NEW games add a single bold avatar with a dramatic prop.",
-      "text_usage": "Mostly no text; a few bold titles (BED WARS, 2027, NOOB/PRO)",
+      "summary": "Tycoon/build games mix bright voxel house builds with a spread of other styles; NEW ones favour blocky Minecraft-like visuals and milestone scenes.",
+      "text_usage": "Minimal; title logos or a short label.",
       "thumbnail_patterns": [
         {
           "count": "4/12",
-          "pattern": "Finished house/base shown large in daylight"
+          "pattern": "Finished build shown big with the avatar beside it"
+        },
+        {
+          "count": "1/12",
+          "pattern": "NOOB vs PRO / before-after split"
         },
         {
           "count": "3/12",
-          "pattern": "NOOB vs PRO or arrow-led comparison"
-        },
-        {
-          "count": "4/12",
-          "pattern": "Avatar with a clear emotion and prop"
+          "pattern": "Realistic or gritty lighting for horror/military"
         }
       ]
     },

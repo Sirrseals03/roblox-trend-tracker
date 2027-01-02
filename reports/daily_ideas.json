@@ -1,8 +1,8 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "ideas": [
     {
-      "title": "Rent Jetpacks for Cash 🚀",
+      "title": "Pump Moon Gas for Cash ⛽",
       "scope": "small",
       "genre": "Simulator · Space",
       "mechanics": [
@@ -10,39 +10,39 @@
         "Tycoon / base building"
       ],
       "theme": "Space",
-      "hook": "Run a jetpack rental stand on a moon base. Fuel packs, rent them to visiting astronauts and cash in when they fly back.",
+      "hook": "Run the only gas station on the Moon. Pump fuel into rovers and rockets that land at your pads, and get paid before they blast off.",
       "core_loop": [
-        "Fuel jetpacks at your pump",
-        "Rent them to astronauts in the queue",
-        "Collect cash when they land safely",
-        "Buy faster pumps and rarer jetpacks",
-        "Open new stands on Mars and an asteroid"
+        "Drill moon gas from your plot's craters",
+        "Pump it into ships waiting at your pads",
+        "Collect cash as each ship takes off",
+        "Buy bigger tanks, faster pumps and more landing pads",
+        "Open stations on Mars and a comet"
       ],
-      "twist": "Renters bring back space loot from where they flew. Better jetpacks fly farther and return with rarer loot you can sell.",
+      "twist": "Bigger ships pay more but need more fuel before their timer runs out; a ship that leaves half-full still pays, but less.",
       "monetization": [
-        "2x rental cash pass",
-        "Auto-fuel helper (speed)",
-        "Extra jetpack rack (storage)",
-        "VIP gold jetpack line"
+        "2x fuel cash pass",
+        "Auto-pump helper (speed)",
+        "Extra storage tanks",
+        "VIP rocket lane"
       ],
       "retention": [
-        "New planet stands",
-        "Hourly meteor-shower rush",
-        "Loot index",
+        "New planet stations",
+        "Hourly rocket rush with huge tankers",
+        "Ship index to fill",
         "Codes for free fuel"
       ],
-      "why_now": "Sell / run a shop x Space is the top gap in the data (score 7.11, thin). Sell / run a shop is the fastest rising mechanic at 2.74 and Space is rising at 2.03, led by Throw An Egg Into Space (46,248 CCU) and 🎆Road to Area 51 (42,141 CCU). The \"___ for ___\" formula is rising at 1.8 with Snipe For Animals (76,572 CCU).",
+      "why_now": "Sell / run a shop x Space is the top gap in the data (score 5.77, thin). Sell / run a shop is the fastest rising mechanic at 2.54 and Space is rising at 1.9, led by Throw An Egg Into Space (52,428 CCU) and 🎆Road to Area 51 (31,883 CCU). The \"___ for ___\" formula is rising at 1.73 with Snipe For Animals (90,576 CCU).",
       "inspired_by": [
         "Throw An Egg Into Space",
-        "Drag a Zombie Home",
-        "Snipe For Animals"
+        "🎆Road to Area 51",
+        "Drag a Zombie Home"
       ],
-      "differentiator": "Space games throw or fly things themselves; here you run the rental counter and other people's flights earn for you.",
+      "differentiator": "Space games launch things themselves; here you are the service stop and other people's ships earn for you.",
       "art_style": "simulator_bright",
       "map_style": "plot_base"
     },
     {
-      "title": "Trade Capes for Flight 🦸",
+      "title": "Trade Hero Badges 🛡️",
       "scope": "medium",
       "genre": "Simulator · Superheroes",
       "mechanics": [
@@ -50,352 +50,356 @@
         "Hatch / gacha"
       ],
       "theme": "Superheroes / powers",
-      "hook": "Every cape gives a different flight power. Hatch capes from hero crates, then trade with other players for the one that lets you fly highest.",
+      "hook": "Each badge pinned to your chest gives one power: laser eyes, super speed, freeze breath. Open hero crates, then trade at the plaza for the badge set you want.",
       "core_loop": [
-        "Open hero crates for random capes",
-        "Test each cape on the sky course",
-        "Trade duplicates at the plaza",
-        "Fly higher to reach sky zones with rarer crates",
-        "Show off a full cape set"
+        "Open hero crates for random badges",
+        "Pin up to three badges and try the combo on city missions",
+        "Earn crate keys from missions",
+        "Trade spare badges with other players",
+        "Complete badge sets for a bonus power"
       ],
-      "twist": "Two capes of the same power can be stitched into a rarer one, so even junk capes are worth trading for.",
+      "twist": "Three badges from the same hero team unlock a team ultimate, so common badges become wanted when they finish someone's set.",
       "monetization": [
-        "2x crate luck pass",
-        "Fast open (speed)",
-        "Extra cape closet (storage)",
+        "Extra badge slot (storage)",
+        "Luck boost for crates",
+        "2x mission keys (multiplier)",
         "VIP trade booth"
       ],
       "retention": [
-        "Sky zone unlocks",
-        "Weekly limited cape",
-        "Cape index",
-        "Codes for free crates"
+        "New hero team every update",
+        "Daily mission board",
+        "Badge index with set rewards",
+        "Weekend trade fair"
       ],
-      "why_now": "Trading x Superheroes / powers is a thin gap (score 5.07). Superheroes is the strongest rising theme at 2.67 with Superhero Sim (14,436 CCU) and Destroy Planets for Powers! (8,769 CCU). Trading is rising at 1.25 and Hatch / gacha at 1.53.",
+      "why_now": "Trading x Superheroes is the second gap in the data (score 5.27, thin). Superheroes is rising at 2.51 (Superhero Sim, 16,690 CCU) and Hatch / gacha at 1.41. Trading is rising at 1.19 with OpenCraft [NEW SMP 🌎] (20,955 CCU).",
       "inspired_by": [
         "Superhero Sim",
-        "Destroy Planets for Powers!",
-        "OpenCraft [NEW SMP 🌎]"
+        "OpenCraft [NEW SMP 🌎]",
+        "[✨] MFR Collectible Pets!"
       ],
-      "differentiator": "Hero games hand out powers through training; here the power is an item you trade, so the market is the game.",
+      "differentiator": "Hero games hand you powers by grinding; here powers are tradeable items, so the economy is the game.",
       "art_style": "stylized",
       "map_style": "zone_progression"
     },
     {
-      "title": "Paint Petals for Rare Bugs 🌼",
-      "scope": "small",
-      "genre": "Simulator · Nature",
+      "title": "Paint Bots for Brawls 🤖",
+      "scope": "medium",
+      "genre": "Fighting · Robots",
       "mechanics": [
         "Paint / create",
-        "Collect / index"
+        "Fight / battle"
       ],
-      "theme": "Jungle / nature",
-      "hook": "Paint the flowers in your jungle garden. Each colour mix pulls in a different bug, and the weird mixes bring the rare ones.",
+      "theme": "Robots / mechs",
+      "hook": "Spray-paint your robot's armor before every fight. Red patches add punch, blue adds shield, yellow adds speed, so your paint job is your build.",
       "core_loop": [
-        "Paint petals with your brush",
-        "Wait for bugs to land",
-        "Catch them in your jar",
-        "Unlock new paints and bigger flower beds",
-        "Fill the bug book"
+        "Paint your bot in the garage",
+        "Queue into a short arena brawl",
+        "Win scrap and new paint colors",
+        "Unlock new bot bodies and brushes",
+        "Climb the weekly arena ladder"
       ],
-      "twist": "Bug recipes are hidden. Players share which colours attract which bugs, and a secret rainbow mix brings a once-a-day legend.",
+      "twist": "Paint chips off where you get hit, so a bot's stats change during the fight and repainting between rounds matters.",
       "monetization": [
-        "Rare paint pack",
-        "Auto-catch net",
-        "2x bug spawn pass"
+        "Rare paint colors (VIP)",
+        "2x scrap pass",
+        "Extra garage slots (storage)",
+        "Fast repaint (speed)"
       ],
       "retention": [
-        "Bug book index",
-        "Daily secret colour",
-        "Codes for free paints"
+        "Weekly ladder",
+        "Daily paint challenge",
+        "New bot bodies",
+        "Share-a-design board"
       ],
-      "why_now": "Paint / create x Jungle / nature is a thin gap (score 3.7). Paint / create is rising at 1.54 (up 0.46 this week) with [🔨] Block Building Sandbox [PLOTS] (28,773 CCU) and Draw Your Bodyguard (15,012 CCU). Jungle / nature is at 1.34, led by Chop a Tree and Grow an Egg [🎄] (171,694 CCU). The \"___ for ___\" formula is at 1.8.",
+      "why_now": "Paint / create x Robots / mechs is a gap in the data (score 2.7). Paint / create is rising at 1.5 and up 0.39 this week, led by [🔨] Block Building Sandbox [PLOTS] (31,300 CCU) and Draw Your Bodyguard (27,822 CCU). Fight / battle is rising at 1.17 with Custom Tank Combat (16,115 CCU).",
       "inspired_by": [
         "Draw Your Bodyguard",
-        "Chop a Tree and Grow an Egg [🎄]",
-        "[🎄] Color Mix"
+        "Custom Tank Combat",
+        "[🔨] Block Building Sandbox [PLOTS]"
       ],
-      "differentiator": "Painting games end at the picture; here the colours are bait, so every painting turns into a catch.",
-      "art_style": "simulator_bright",
-      "map_style": "plot_base"
-    },
-    {
-      "title": "Forge Keys for Haunted Doors 🗝️",
-      "scope": "medium",
-      "genre": "Horror · Survival",
-      "mechanics": [
-        "Forge / craft",
-        "Survive"
-      ],
-      "theme": "Horror",
-      "hook": "You're locked inside a haunted manor. Melt scrap into keys at the basement forge and open one cursed door a night before something finds you.",
-      "core_loop": [
-        "Search rooms for scrap metal",
-        "Forge a key shape at the furnace",
-        "Open the next door",
-        "Hide when the lights flicker",
-        "Reach the final door by night 7"
-      ],
-      "twist": "Each door's lock changes every run, so you sketch the key shape from clues around the house before the forge cools.",
-      "monetization": [
-        "Extra forge heat (speed)",
-        "VIP lantern skin",
-        "Revive token"
-      ],
-      "retention": [
-        "Seven-night chapters",
-        "Door lore index",
-        "Weekly cursed door",
-        "Leaderboard for fastest escape"
-      ],
-      "why_now": "Horror is rising at 1.41 with [CHAPTER 2] Horror Stories (50,963 CCU) and THE BLEAK (50,507 CCU). Interiors are the rising map style at 1.52 and Dark / gritty art is at 1.22. Forge / craft is rising at 1.07 with [🎄XMAS] Hideout (14,436 CCU) and [🔨] Loot Monkeys (15,339 CCU).",
-      "inspired_by": [
-        "[CHAPTER 2] Horror Stories",
-        "THE BLEAK",
-        "[🔨] Loot Monkeys"
-      ],
-      "differentiator": "Horror escapes hand you the key; here you make every key yourself under pressure, so crafting is the tension.",
-      "art_style": "dark_gritty",
-      "map_style": "interior"
-    },
-    {
-      "title": "Grow Tea for Dragons 🍵",
-      "scope": "medium",
-      "genre": "Simulator · Fantasy",
-      "mechanics": [
-        "Grow / farm",
-        "Sell / run a shop"
-      ],
-      "theme": "Fantasy / medieval",
-      "hook": "Farm magic tea leaves on a mountain and brew them in your teahouse. Dragons land to drink, and happy dragons pay in gold.",
-      "core_loop": [
-        "Plant and harvest tea bushes",
-        "Brew cups at your kettle",
-        "Serve the dragon that lands",
-        "Collect gold and dragon scales",
-        "Grow rarer teas for bigger dragons"
-      ],
-      "twist": "Each dragon wants a different brew. Serve the right one and it sleeps on your roof, boosting your farm until it wakes.",
-      "monetization": [
-        "2x harvest pass",
-        "Auto-brew kettle",
-        "VIP golden teapot",
-        "Luck boost for rare seeds"
-      ],
-      "retention": [
-        "Dragon guest index",
-        "Offline growing",
-        "Seasonal tea events",
-        "Codes for free seeds"
-      ],
-      "why_now": "Grow / farm and Sell / run a shop are both rising (1.7 and 2.74) and appear together in 4 new games with 179,472 CCU. Fantasy / medieval is at 1.11 with OpenCraft [NEW SMP 🌎] (18,482 CCU) and Grow Wings! (5,434 CCU). The \"___ for ___\" formula is at 1.8.",
-      "inspired_by": [
-        "Chop a Tree and Grow an Egg [🎄]",
-        "OpenCraft [NEW SMP 🌎]",
-        "Grow Wings!"
-      ],
-      "differentiator": "Farm sims sell to faceless buyers; here each customer is a dragon with its own taste and a reward that stays on your roof.",
+      "differentiator": "Robot fighters pick stats from menus; here you paint them on, and damage strips them off mid-fight.",
       "art_style": "stylized",
-      "map_style": "plot_base"
+      "map_style": "arena"
     },
     {
-      "title": "Hatch Songbirds for Concerts 🎶",
-      "scope": "medium",
-      "genre": "Simulator · Music",
+      "title": "Splash Eggs for Rare Pets 🎨",
+      "scope": "small",
+      "genre": "Simulator · Pets",
       "mechanics": [
-        "Hatch / gacha",
-        "Sell / run a shop"
+        "Paint / create",
+        "Hatch / gacha"
       ],
-      "theme": "Music / dance",
-      "hook": "Hatch eggs into singing birds, put them on your stage and sell tickets. Rarer birds hit higher notes and fill bigger crowds.",
+      "theme": "Eggs",
+      "hook": "Throw paint balloons at blank eggs. The colors and patterns you splash decide which pet hatches, and some mixes hatch secret pets.",
       "core_loop": [
-        "Hatch bird eggs",
-        "Place birds in your choir",
-        "Sell tickets for the next show",
-        "Earn cash from the crowd",
-        "Build a bigger stage for more birds"
+        "Pick up blank eggs in your yard",
+        "Splash them with paint balloons",
+        "Hatch the egg and see what the colors made",
+        "Sell duplicate pets for new paints",
+        "Find the secret color recipes"
       ],
-      "twist": "Birds that sing in the same key harmonise for a crowd boost, so players hunt for matching sets, not just the rarest bird.",
+      "twist": "Recipes are hidden: players discover them by trying mixes, and the game shows how many players have found each one.",
       "monetization": [
-        "2x hatch luck",
-        "Fast hatch (speed)",
-        "Extra perch slots (storage)",
-        "VIP front-row seats"
+        "Luck pass for rare hatches",
+        "Auto-splash (speed)",
+        "Extra pet storage",
+        "VIP neon paints"
       ],
       "retention": [
-        "Bird index",
-        "Hourly encore bonus",
-        "Limited holiday birds",
-        "Codes for free eggs"
+        "Recipe index",
+        "Daily mystery color",
+        "New paint packs",
+        "Limited seasonal eggs"
       ],
-      "why_now": "Hatch / gacha (1.53) and Sell / run a shop (2.74) are the top pairing in new games: 5 games with 1,212,836 CCU. Music / dance is rising at 1.14 (up 0.15 this week) with 🕺Trending Emote Dance (14,863 CCU) and [❄️] Jazz Band Simulator (8,222 CCU).",
+      "why_now": "Paint / create x Eggs is a thin gap (score 2.98). Paint / create is rising at 1.5 (Draw Your Bodyguard, 27,822 CCU) and Hatch / gacha at 1.41, led by Chop a Tree and Grow an Egg [🎄] (157,995 CCU) and Throw An Egg Into Space (52,428 CCU).",
       "inspired_by": [
-        "[❄️] Jazz Band Simulator",
-        "🕺Trending Emote Dance",
-        "Chop a Tree and Grow an Egg [🎄]"
+        "Chop a Tree and Grow an Egg [🎄]",
+        "Draw Your Bodyguard",
+        "Throw An Egg Into Space"
       ],
-      "differentiator": "Pet games just stack multipliers; here pets perform, and the right mix of voices matters more than rarity alone.",
+      "differentiator": "Hatch games roll pure luck; here the player's own painting steers the result.",
       "art_style": "simulator_bright",
       "map_style": "plot_base"
     },
     {
-      "title": "Build a Ghost-Proof House 👻",
-      "scope": "large",
+      "title": "Build a Haunted Ferry ⛴️",
+      "scope": "medium",
       "genre": "Horror · Tycoon",
       "mechanics": [
         "Tycoon / base building",
         "Survive"
       ],
       "theme": "Horror",
-      "hook": "Build your block house by day. At night ghosts try to get in. Every wall, lock and light you place decides if you make it to morning.",
+      "hook": "You run a night ferry. Build cabins, a snack bar and lights to earn ticket money, but something comes aboard every crossing.",
       "core_loop": [
-        "Gather blocks in the woods by day",
-        "Build walls, doors and lamps",
-        "Survive the ghost night",
-        "Earn coins for each night survived",
-        "Unlock salt lines, charms and iron doors"
+        "Build rooms on your ferry deck by day",
+        "Sell tickets to passengers at the dock",
+        "Sail the night crossing and survive what boards",
+        "Repair damage and upgrade lights and locks",
+        "Unlock longer, scarier routes"
       ],
-      "twist": "Ghosts learn. If a ghost got in through a window last night, the next one tries the window first, so the best house keeps changing.",
+      "twist": "Passengers are hints: some act strange, and kicking off the wrong one before the crossing decides whether the night goes well.",
       "monetization": [
-        "VIP builder kit",
-        "2x coins pass",
-        "Extra block storage"
+        "VIP captain's cabin",
+        "Fast build (speed)",
+        "2x ticket cash",
+        "Revive flare"
       ],
       "retention": [
-        "Night counter leaderboard",
-        "Weekly blood moon",
-        "Ghost index",
-        "Co-op house with friends"
+        "New routes each update",
+        "Nightly crossing streak",
+        "Passenger log to fill",
+        "Chapter story drops"
       ],
-      "why_now": "Survive + Tycoon / base building is a rising pairing (12 new games, 90,845 CCU). Tycoon / base building is at 1.32 (up 0.24 this week) and Horror at 1.41, led by [CHAPTER 2] Horror Stories (50,963 CCU) and ❄️ Horror One Block [GUNS] (26,370 CCU). Voxel / blocky art is the fastest rising style at 1.87. The \"Build a ___\" formula is at 1.43.",
+      "why_now": "Survive + Tycoon / base building is a strong pair (13 new games, 122,130 CCU). Horror is rising at 1.41 with [CHAPTER 2] Horror Stories (46,505 CCU), the Story subgenre at 1.64, interior maps at 1.55 and dark / gritty art at 1.27. \"Build a ___\" is rising at 1.34 with Build Your House! 🔨 (21,350 CCU).",
       "inspired_by": [
         "[CHAPTER 2] Horror Stories",
-        "❄️ Horror One Block [GUNS]",
-        "Voxel Building Sandbox 🔨"
+        "Anomaly Elevator",
+        "Build Your House! 🔨"
       ],
-      "differentiator": "Night-survival games hand you a fixed base; here you design the house, and ghosts adapt to its weak spots.",
-      "art_style": "voxel_blocky",
-      "map_style": "plot_base"
+      "differentiator": "Horror tycoons are on land; a moving boat means you can't run, only fix and spot the wrong passenger.",
+      "art_style": "dark_gritty",
+      "map_style": "interior"
     },
     {
-      "title": "Draw Manga for Fans ✏️",
+      "title": "Grow Jellyfish for Cash 🪼",
       "scope": "small",
-      "genre": "Simulator · Anime",
+      "genre": "Simulator · Ocean",
       "mechanics": [
-        "Paint / create",
+        "Grow / farm",
         "Sell / run a shop"
       ],
-      "theme": "Anime",
-      "hook": "Draw your own manga pages, print them at your shop and sell them to fans. Better pages bring bigger lines.",
-      "core_loop": [
-        "Draw a page on the canvas",
-        "Print copies at your press",
-        "Sell to fans at the counter",
-        "Earn cash and fan points",
-        "Unlock colour ink, covers and a bigger studio"
-      ],
-      "twist": "Fans vote on pages every hour. The top page on the server gets a huge print run, and everyone sees it on the plaza billboard.",
-      "monetization": [
-        "Colour ink pack",
-        "2x sales pass",
-        "Auto-print press",
-        "VIP studio skin"
-      ],
-      "retention": [
-        "Hourly fan vote",
-        "Page gallery",
-        "Codes for free ink"
-      ],
-      "why_now": "Paint / create is rising at 1.54 (up 0.46 this week) with Draw Your Bodyguard (15,012 CCU). Anime is rising at 2.3, led by Anime Pixel Legends (1,039,179 CCU). Sell / run a shop is the top mechanic at 2.74, and the \"___ for ___\" formula is at 1.8.",
-      "inspired_by": [
-        "Draw Your Bodyguard",
-        "Anime Pixel Legends",
-        "[🎄] Color Mix"
-      ],
-      "differentiator": "Anime games copy anime; this one lets players make their own, and the shop turns drawing into income.",
-      "art_style": "stylized",
-      "map_style": "plot_base"
-    },
-    {
-      "title": "Brawl Pirates for Gold 🏴‍☠️",
-      "scope": "medium",
-      "genre": "Action · Ocean",
-      "mechanics": [
-        "Fight / battle",
-        "Break / mine / dig"
-      ],
       "theme": "Ocean / pirates",
-      "hook": "Swing onto pirate ships one after another. Punch the crew off the deck, smash the chest and sail to the next, tougher ship.",
+      "hook": "Raise glowing jellyfish in tanks on your dock. The bigger they grow, the more the aquarium buyers pay.",
       "core_loop": [
-        "Board the next ship",
-        "Brawl the crew with ragdoll hits",
-        "Smash the treasure chest",
-        "Spend gold on gloves and grapples",
-        "Reach the captain's flagship"
+        "Drop jellyfish seeds into your tanks",
+        "Feed them plankton while they grow",
+        "Sell grown jellyfish at your dock stand",
+        "Buy bigger tanks and rarer seeds",
+        "Unlock deep-sea docks"
       ],
-      "twist": "Knocked-off pirates swim back and climb up behind you, so you keep an eye on the rails while fighting.",
+      "twist": "Jellyfish glow in new colors if tanks sit next to each other, so the layout of your dock changes what you can sell.",
       "monetization": [
-        "VIP captain hat",
-        "2x gold pass",
-        "Fast grapple (speed)",
-        "Extra loot bag (storage)"
+        "2x sale price pass",
+        "Auto-feeder (speed)",
+        "Extra tanks (storage)",
+        "VIP deep-sea seeds"
       ],
       "retention": [
-        "Fleet stages",
-        "Daily ghost ship",
-        "Glove index",
-        "Leaderboard for most ships cleared"
+        "Offline growth",
+        "Daily rare seed",
+        "Glow color index",
+        "Night market events"
       ],
-      "why_now": "Ocean / pirates is rising at 1.28 (up 0.11 this week) with Surf Giant Wave (24,019 CCU). Fight / battle is at 1.15 with [NEW PRISON] Ragdoll Prison (14,989 CCU), and Break / mine / dig is at 1.12. Fight + Hit / swing / launch appears in 18 new games (61,694 CCU). Linear course maps are rising at 1.31.",
+      "why_now": "Grow / farm + Sell / run a shop is a rising pair (4 new games, 168,067 CCU). Grow / farm is rising at 1.63 with Chop a Tree and Grow an Egg [🎄] (157,995 CCU), Sell / run a shop at 2.54, and Ocean / pirates at 1.29 with Surf Giant Wave (32,883 CCU). \"___ for ___\" is rising at 1.73.",
       "inspired_by": [
-        "[NEW PRISON] Ragdoll Prison",
-        "Surf Giant Wave",
-        "Fight 100 Ragdolls"
+        "Chop a Tree and Grow an Egg [🎄]",
+        "คนใต้เนทีฟ - Native Southerner",
+        "Surf Giant Wave"
       ],
-      "differentiator": "Ragdoll brawlers are one arena; this turns it into a run across a fleet, with loot and harder ships each stage.",
-      "art_style": "stylized",
-      "map_style": "linear_course"
-    },
-    {
-      "title": "Sell Bananas to Space Monkeys 🍌",
-      "scope": "large",
-      "genre": "Tycoon · Space",
-      "mechanics": [
-        "Sell / run a shop",
-        "Tycoon / base building",
-        "Grow / farm"
-      ],
-      "theme": "Space",
-      "hook": "Grow bananas on your moon plot and run a snack stand for hungry space monkeys. Feed them fast or they raid your stand.",
-      "core_loop": [
-        "Grow bananas in low-gravity trees",
-        "Stock your stand",
-        "Sell to the monkey queue",
-        "Build banana rockets to deliver to far stands",
-        "Expand to new moons"
-      ],
-      "twist": "Unhappy monkeys sneak in and steal from other players' stands too, so the whole server wins when everyone keeps monkeys fed.",
-      "monetization": [
-        "2x banana cash",
-        "Auto-stocker",
-        "Extra crate storage",
-        "VIP golden banana tree"
-      ],
-      "retention": [
-        "Moon unlocks",
-        "Offline harvest",
-        "Monkey index",
-        "Codes for free seeds"
-      ],
-      "why_now": "Sell / run a shop x Space is the top gap (score 7.11, thin). Sell / run a shop is at 2.74, Space at 2.03 with untitled monkey game (22,903 CCU) and Throw An Egg Into Space (46,248 CCU). Grow / farm + Sell / run a shop is a rising pair (4 new games, 179,472 CCU).",
-      "inspired_by": [
-        "untitled monkey game",
-        "Throw An Egg Into Space",
-        "Chop a Tree and Grow an Egg [🎄]"
-      ],
-      "differentiator": "Monkey games are chase horror; here the monkeys are your customers, and keeping them happy protects the whole server.",
+      "differentiator": "Farm games grow plants on land; this grows sea creatures where tank placement changes the crop.",
       "art_style": "simulator_bright",
       "map_style": "plot_base"
+    },
+    {
+      "title": "Trade Dance Moves for Fans 💃",
+      "scope": "medium",
+      "genre": "Social · Music",
+      "mechanics": [
+        "Trading",
+        "Party / minigames"
+      ],
+      "theme": "Music / dance",
+      "hook": "Dance moves are cards you own. Perform on stage to win fans, and trade moves with other players to build the best routine.",
+      "core_loop": [
+        "Unlock dance moves from fan gifts",
+        "Put four moves into a routine",
+        "Perform in a stage battle against other players",
+        "Win fans and new moves",
+        "Trade spare moves at the backstage market"
+      ],
+      "twist": "The crowd gets bored of moves they saw this round, so everyone wants fresh moves and trading never stops.",
+      "monetization": [
+        "VIP stage outfits",
+        "Extra routine slot (storage)",
+        "2x fans pass",
+        "Rare move packs"
+      ],
+      "retention": [
+        "Daily dance battle",
+        "Move index",
+        "Weekly top dancer board",
+        "New move drops"
+      ],
+      "why_now": "Trading x Music / dance is a gap in the data (score 2.18). Music / dance is rising at 1.24 and up 0.19 this week, with 🕺Trending Emote Dance (19,240 CCU) and [BETA] STARDOL (12,405 CCU). Trading is rising at 1.19.",
+      "inspired_by": [
+        "🕺Trending Emote Dance",
+        "[BETA] STARDOL",
+        "OpenCraft [NEW SMP 🌎]"
+      ],
+      "differentiator": "Dance games let you use every emote; here each move is an owned item worth trading.",
+      "art_style": "stylized",
+      "map_style": "lobby_rounds"
+    },
+    {
+      "title": "Build a Moon Buggy 🛞",
+      "scope": "large",
+      "genre": "Vehicle Sim · Space",
+      "mechanics": [
+        "Tycoon / base building",
+        "Race / drive"
+      ],
+      "theme": "Space",
+      "hook": "Bolt together a buggy from parts in your moon garage, then drive it across craters to reach farther bases and better parts.",
+      "core_loop": [
+        "Collect parts from crater runs",
+        "Build and tune your buggy in the garage",
+        "Drive to the next base before your battery dies",
+        "Sell moon rocks you carry back",
+        "Unlock new moons with rougher ground"
+      ],
+      "twist": "Low gravity flips bad builds, so wheel spread and weight matter as much as engine power.",
+      "monetization": [
+        "Bigger battery (storage)",
+        "2x rock cash",
+        "VIP chrome parts",
+        "Tow drone to save a crashed run"
+      ],
+      "retention": [
+        "New moons each update",
+        "Daily crater route",
+        "Parts index",
+        "Longest-drive leaderboard"
+      ],
+      "why_now": "Race / drive + Tycoon / base building is a rising pair (9 new games, 77,629 CCU). The Vehicle Sim subgenre is rising at 1.51 and up 0.48 this week, led by [🦖 T. REX] Build a Monster Engine (44,618 CCU) and Truck Driver (39,067 CCU). Space is rising at 1.9 and voxel / blocky art at 1.76.",
+      "inspired_by": [
+        "[🦖 T. REX] Build a Monster Engine",
+        "Truck Driver",
+        "🎆Road to Area 51"
+      ],
+      "differentiator": "Road-trip builders drive on Earth roads; here terrain and gravity change by moon, so each build is a new puzzle.",
+      "art_style": "voxel_blocky",
+      "map_style": "zone_progression"
+    },
+    {
+      "title": "Hatch Chess Pieces for Duels ♟️",
+      "scope": "large",
+      "genre": "Strategy · Board game",
+      "mechanics": [
+        "Hatch / gacha",
+        "Fight / battle"
+      ],
+      "theme": "Anime",
+      "hook": "Hatch anime hero chess pieces from eggs. Each piece moves like a normal chess piece but has one special power, and you duel other players on the board.",
+      "core_loop": [
+        "Hatch pieces from eggs",
+        "Set your eight-piece lineup",
+        "Play quick chess duels with powers",
+        "Win coins and eggs",
+        "Level pieces and unlock new boards"
+      ],
+      "twist": "Powers only fire when a piece captures, so classic chess skill still decides who wins.",
+      "monetization": [
+        "Luck boost for eggs",
+        "Extra lineup slot (storage)",
+        "2x duel coins",
+        "VIP board skins"
+      ],
+      "retention": [
+        "Ranked season",
+        "Daily puzzle board",
+        "Piece index",
+        "New anime pieces each update"
+      ],
+      "why_now": "Fight / battle + Hatch / gacha is the second-biggest pair (7 new games, 1,158,953 CCU). Board & Card Games is rising at 1.58, led by Phonk Chess[New Pieces!] (75,073 CCU) and Chess Battle (5,773 CCU). Anime is rising at 2.18 with Anime Pixel Legends (1,149,939 CCU).",
+      "inspired_by": [
+        "Phonk Chess[New Pieces!]",
+        "Chess Battle",
+        "Anime Pixel Legends"
+      ],
+      "differentiator": "Chess games keep pieces fixed; here you collect and level your own pieces.",
+      "art_style": "anime",
+      "map_style": "arena"
+    },
+    {
+      "title": "Tailor Suits for Heroes 🧵",
+      "scope": "medium",
+      "genre": "Tycoon · Superheroes",
+      "mechanics": [
+        "Sell / run a shop",
+        "Paint / create"
+      ],
+      "theme": "Fashion / beauty",
+      "hook": "Run a tailor shop for superheroes. Stitch and color suits to each hero's order, and better suits send them off to win bigger fights.",
+      "core_loop": [
+        "Read the hero's order at the counter",
+        "Cut, stitch and color the suit",
+        "Get paid and tipped by how close you got",
+        "Buy new fabrics and sewing machines",
+        "Unlock famous hero clients"
+      ],
+      "twist": "Heroes return after their fight; their result on the news board depends on your suit and sets your shop's fame.",
+      "monetization": [
+        "Rare fabric packs (VIP)",
+        "Fast sewing machine (speed)",
+        "2x tips pass",
+        "Extra shop floor"
+      ],
+      "retention": [
+        "Daily hero order",
+        "Client index",
+        "News board streaks",
+        "Seasonal suit themes"
+      ],
+      "why_now": "Sell / run a shop is the fastest rising mechanic at 2.54 and Superheroes is rising at 2.51. Fashion / beauty is rising at 1.06 and up 0.25 this week, with PorePop! Removes Blackheads ASMR (18,705 CCU) and [💇‍♀️] Salon Empire! (9,420 CCU). Paint / create is rising at 1.5.",
+      "inspired_by": [
+        "[💇‍♀️] Salon Empire!",
+        "PorePop! Removes Blackheads ASMR",
+        "Superhero Sim"
+      ],
+      "differentiator": "Fashion games dress your own avatar; here you serve hero customers and see their results.",
+      "art_style": "stylized",
+      "map_style": "interior"
     }
   ]
 }
